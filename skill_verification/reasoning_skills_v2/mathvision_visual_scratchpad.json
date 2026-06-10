@@ -1,0 +1,24 @@
+{
+  "name": "MathVision 视觉 scratchpad",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": [
+    "combinatorial geometry",
+    "descriptive geometry",
+    "transformation geometry",
+    "top view",
+    "from above",
+    "from the front",
+    "stacked",
+    "fold",
+    "cut",
+    "cube",
+    "mirror",
+    "tiles",
+    "pieces",
+    "shape",
+    "geometry"
+  ],
+  "tools": ["build_visual_scratchpad"],
+  "action": "遇到几何结构、折叠、拼图、叠放、视图、切割、镜像或计数题时，先不要直接回答。必须先调用 build_visual_scratchpad(image_path) 生成一张单图 scratchpad，再只看这张 scratchpad 做推理。scratchpad 里有 4 个标准视图：original、enhanced、edges、center crop。先检查结构和边界，再回答最终答案。不要把很多候选图一股脑塞给模型，始终只保留这一张紧凑的 scratchpad。"
+}

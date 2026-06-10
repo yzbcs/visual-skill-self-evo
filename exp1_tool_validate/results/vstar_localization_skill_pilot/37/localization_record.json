@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "c",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No visible 'c' character in the image."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

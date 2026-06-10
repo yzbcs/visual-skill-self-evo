@@ -1,0 +1,46 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.8833333333333333,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "repair_operator_1c55220e",
+    "name": "Unnamed Repair",
+    "trigger": "",
+    "failure_pattern": "The model incorrectly identified the relative position of the baby stroller with respect to the person in orange. Despite using detection and comparison tools, the final perception of spatial relationships was flawed, leading to an incorrect answer (A instead of B). This suggests a misjudgment in interpreting the horizontal alignment between objects.",
+    "action_rule": "",
+    "verification": "",
+    "domain": "visual_reasoning",
+    "memory_type": "repair_operator",
+    "source_patches": [
+      "vstarbench_120"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "compare_positions"
+      ],
+      "when_to_use": "When determining left/right spatial relationships between objects",
+      "how_to_use": [
+        "Call detect_objects with the two objects from the question: 'baby stroller' and 'person in orange'",
+        "Use the returned bounding boxes to call compare_positions with dimension=horizontal",
+        "Map the comparison result to the answer choices: if stroller is to the right of the person, return 'B'; otherwise, return 'A'"
+      ]
+    },
+    "failure_signature": "perception_error",
+    "applicable_scope": "general",
+    "trigger_conditions": [],
+    "repair_actions": [],
+    "patch_rules": [],
+    "must_preserve": [],
+    "forbidden_patterns": [],
+    "verification_steps": [],
+    "rollback_advice": "",
+    "support_count": 0,
+    "success_rate": 0.0
+  }
+]

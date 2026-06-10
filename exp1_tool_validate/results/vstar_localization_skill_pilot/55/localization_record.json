@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "d",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      8
+    ],
+    "confidence": "high",
+    "reason": "The letter 'd' is clearly visible on the sign in tile T8, which features a menu board with text including 'δωδόντα' and 'Mini waffles'. The 'd' appears multiple times in the Greek text."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The crop shows a stone floor, part of a signboard, and the legs of a white chair. No person or dress is visible in the image."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

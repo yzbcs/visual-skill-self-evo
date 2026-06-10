@@ -1,0 +1,250 @@
+{
+  "title": "Cube Faces Analysis",
+  "primitives": [
+    {
+      "type": "label",
+      "id": "label1",
+      "text": "In the picture above we see a cube in two different positions.",
+      "x": 40,
+      "y": 30
+    },
+    {
+      "type": "label",
+      "id": "label2",
+      "text": "The six sides of the cube look like this:",
+      "x": 40,
+      "y": 70
+    },
+    {
+      "type": "label",
+      "id": "label3",
+      "text": "Which side is opposite to ?",
+      "x": 40,
+      "y": 110
+    },
+    {
+      "type": "box",
+      "id": "cube1",
+      "x": 200,
+      "y": 80,
+      "w": 200,
+      "h": 200,
+      "label": "first cube"
+    },
+    {
+      "type": "box",
+      "id": "cube2",
+      "x": 500,
+      "y": 80,
+      "w": 200,
+      "h": 200,
+      "label": "second cube"
+    },
+    {
+      "type": "box",
+      "id": "options",
+      "x": 40,
+      "y": 160,
+      "w": 720,
+      "h": 120,
+      "label": "option choices"
+    },
+    {
+      "type": "box",
+      "id": "option_a",
+      "x": 60,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "label": "(A)"
+    },
+    {
+      "type": "box",
+      "id": "option_b",
+      "x": 160,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "label": "(B)"
+    },
+    {
+      "type": "box",
+      "id": "option_c",
+      "x": 260,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "label": "(C)"
+    },
+    {
+      "type": "box",
+      "id": "option_d",
+      "x": 360,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "label": "(D)"
+    },
+    {
+      "type": "box",
+      "id": "option_e",
+      "x": 460,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "label": "(E)"
+    },
+    {
+      "type": "polygon",
+      "id": "face1",
+      "points": [
+        {
+          "x": 70,
+          "y": 200
+        },
+        {
+          "x": 130,
+          "y": 200
+        },
+        {
+          "x": 130,
+          "y": 260
+        },
+        {
+          "x": 70,
+          "y": 260
+        }
+      ],
+      "label": "face pattern 1"
+    },
+    {
+      "type": "polygon",
+      "id": "face2",
+      "points": [
+        {
+          "x": 170,
+          "y": 200
+        },
+        {
+          "x": 230,
+          "y": 200
+        },
+        {
+          "x": 230,
+          "y": 260
+        },
+        {
+          "x": 170,
+          "y": 260
+        }
+      ],
+      "label": "face pattern 2"
+    },
+    {
+      "type": "polygon",
+      "id": "face3",
+      "points": [
+        {
+          "x": 270,
+          "y": 200
+        },
+        {
+          "x": 330,
+          "y": 200
+        },
+        {
+          "x": 330,
+          "y": 260
+        },
+        {
+          "x": 270,
+          "y": 260
+        }
+      ],
+      "label": "face pattern 3"
+    },
+    {
+      "type": "polygon",
+      "id": "face4",
+      "points": [
+        {
+          "x": 370,
+          "y": 200
+        },
+        {
+          "x": 430,
+          "y": 200
+        },
+        {
+          "x": 430,
+          "y": 260
+        },
+        {
+          "x": 370,
+          "y": 260
+        }
+      ],
+      "label": "face pattern 4"
+    },
+    {
+      "type": "polygon",
+      "id": "face5",
+      "points": [
+        {
+          "x": 470,
+          "y": 200
+        },
+        {
+          "x": 530,
+          "y": 200
+        },
+        {
+          "x": 530,
+          "y": 260
+        },
+        {
+          "x": 470,
+          "y": 260
+        }
+      ],
+      "label": "face pattern 5"
+    },
+    {
+      "type": "polygon",
+      "id": "face6",
+      "points": [
+        {
+          "x": 570,
+          "y": 200
+        },
+        {
+          "x": 630,
+          "y": 200
+        },
+        {
+          "x": 630,
+          "y": 260
+        },
+        {
+          "x": 570,
+          "y": 260
+        }
+      ],
+      "label": "face pattern 6"
+    },
+    {
+      "type": "relation",
+      "id": "rel1",
+      "subject": "cube1",
+      "relation": "shows faces",
+      "object": "face1, face2, face3"
+    },
+    {
+      "type": "relation",
+      "id": "rel2",
+      "subject": "cube2",
+      "relation": "shows faces",
+      "object": "face4, face5, face6"
+    }
+  ]
+}

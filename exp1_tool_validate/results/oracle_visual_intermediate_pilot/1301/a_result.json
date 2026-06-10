@@ -1,0 +1,1 @@
+{"answer": "6", "raw": "ANSWER: 6  \nThe king starts at top-left (row 0, col 0) and must reach bottom-right (row 3, col 3) in minimum moves. Since the grid is 4\u00d74 (indices 0\u20133), the minimum number of moves is 3 right + 3 down = 6 moves total, but because diagonal moves are allowed, the minimum is actually max(3,3) = 3 moves", "correct": false}

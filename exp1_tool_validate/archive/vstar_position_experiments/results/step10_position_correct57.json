@@ -1,0 +1,6263 @@
+[
+  {
+    "question_id": "115",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the telephone on the left or right side of the hand lamp?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the telephone",
+      "query_b": "the hand lamp",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1654,
+            289,
+            1758,
+            404
+          ],
+          "label": "the telephone",
+          "confidence": 0.391,
+          "area_ratio": 0.0035452793834296723
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1344,
+              348,
+              1405,
+              460
+            ],
+            "label": "the telephone",
+            "confidence": 0.321
+          },
+          {
+            "bbox": [
+              1654,
+              289,
+              1758,
+              404
+            ],
+            "label": "the telephone",
+            "confidence": 0.391
+          },
+          {
+            "bbox": [
+              1592,
+              287,
+              1772,
+              473
+            ],
+            "label": "the telephone",
+            "confidence": 0.281
+          },
+          {
+            "bbox": [
+              1591,
+              359,
+              1653,
+              459
+            ],
+            "label": "the telephone",
+            "confidence": 0.286
+          },
+          {
+            "bbox": [
+              1650,
+              289,
+              1770,
+              472
+            ],
+            "label": "the telephone",
+            "confidence": 0.221
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1262,
+            315,
+            1359,
+            456
+          ],
+          "label": "the hand lamp",
+          "confidence": 0.458,
+          "area_ratio": 0.004054246331702979
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1345,
+              347,
+              1405,
+              460
+            ],
+            "label": "the hand lamp",
+            "confidence": 0.362
+          },
+          {
+            "bbox": [
+              1650,
+              288,
+              1758,
+              404
+            ],
+            "label": "the hand lamp",
+            "confidence": 0.416
+          },
+          {
+            "bbox": [
+              1262,
+              315,
+              1359,
+              456
+            ],
+            "label": "the hand lamp",
+            "confidence": 0.458
+          },
+          {
+            "bbox": [
+              1594,
+              285,
+              1767,
+              470
+            ],
+            "label": "the hand lamp",
+            "confidence": 0.211
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the telephone 在 the hand lamp 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1706.0,
+            346.5
+          ],
+          "center_b": [
+            1310.5,
+            385.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.17585593597154292
+    }
+  },
+  {
+    "question_id": "117",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the drum on the left or right side of the yellow balloon?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the drum",
+      "query_b": "the yellow balloon",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            124,
+            759,
+            210,
+            829
+          ],
+          "label": "the drum",
+          "confidence": 0.873,
+          "area_ratio": 0.00177659731444592
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              124,
+              759,
+              210,
+              829
+            ],
+            "label": "the drum",
+            "confidence": 0.873
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1140,
+            227,
+            1234,
+            320
+          ],
+          "label": "the yellow balloon",
+          "confidence": 0.747,
+          "area_ratio": 0.0025799026117751217
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1140,
+              227,
+              1234,
+              320
+            ],
+            "label": "the yellow balloon",
+            "confidence": 0.747
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the drum 在 the yellow balloon 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            167.0,
+            794.0
+          ],
+          "center_b": [
+            1187.0,
+            273.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.45152722443559096
+    }
+  },
+  {
+    "question_id": "118",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the motorcycle on the left or right side of the dog?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the motorcycle",
+      "query_b": "the dog",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            622,
+            868,
+            758,
+            966
+          ],
+          "label": "the motorcycle",
+          "confidence": 0.623,
+          "area_ratio": 0.003952550415183867
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              622,
+              868,
+              758,
+              966
+            ],
+            "label": "the motorcycle",
+            "confidence": 0.623
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1327,
+            1186,
+            1425,
+            1264
+          ],
+          "label": "the dog",
+          "confidence": 0.791,
+          "area_ratio": 0.002266903914590747
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1327,
+              1186,
+              1425,
+              1264
+            ],
+            "label": "the dog",
+            "confidence": 0.791
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the motorcycle 在 the dog 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            690.0,
+            917.0
+          ],
+          "center_b": [
+            1376.0,
+            1225.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.30516014234875444
+    }
+  },
+  {
+    "question_id": "119",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the cyclist on the left or right side of the sculpture?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the cyclist",
+      "query_b": "the sculpture",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1266,
+            795,
+            1295,
+            844
+          ],
+          "label": "the cyclist",
+          "confidence": 0.388,
+          "area_ratio": 0.00042103703703703704
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1266,
+              795,
+              1295,
+              844
+            ],
+            "label": "the cyclist",
+            "confidence": 0.388
+          },
+          {
+            "bbox": [
+              822,
+              723,
+              919,
+              855
+            ],
+            "label": "the cyclist",
+            "confidence": 0.327
+          },
+          {
+            "bbox": [
+              1718,
+              816,
+              1744,
+              855
+            ],
+            "label": "the cyclist",
+            "confidence": 0.296
+          },
+          {
+            "bbox": [
+              1883,
+              814,
+              1920,
+              861
+            ],
+            "label": "the cyclist",
+            "confidence": 0.225
+          },
+          {
+            "bbox": [
+              805,
+              721,
+              930,
+              911
+            ],
+            "label": "the cyclist",
+            "confidence": 0.254
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            804,
+            721,
+            930,
+            911
+          ],
+          "label": "the sculpture",
+          "confidence": 0.618,
+          "area_ratio": 0.0070933333333333334
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              804,
+              721,
+              930,
+              911
+            ],
+            "label": "the sculpture",
+            "confidence": 0.618
+          },
+          {
+            "bbox": [
+              647,
+              718,
+              1039,
+              1031
+            ],
+            "label": "the sculpture",
+            "confidence": 0.215
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the cyclist 在 the sculpture 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1280.5,
+            819.5
+          ],
+          "center_b": [
+            867.0,
+            816.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.1837777777777778
+    }
+  },
+  {
+    "question_id": "120",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the baby stroller on the left or right side of the person in orange?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "bbox_overlap:0.733",
+      "query_a": "the baby stroller",
+      "query_b": "the person in orange",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            545,
+            806,
+            583,
+            868
+          ],
+          "label": "the baby stroller",
+          "confidence": 0.462,
+          "area_ratio": 0.000698074074074074
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              545,
+              806,
+              583,
+              868
+            ],
+            "label": "the baby stroller",
+            "confidence": 0.462
+          },
+          {
+            "bbox": [
+              360,
+              764,
+              403,
+              802
+            ],
+            "label": "the baby stroller",
+            "confidence": 0.445
+          },
+          {
+            "bbox": [
+              574,
+              776,
+              618,
+              810
+            ],
+            "label": "the baby stroller",
+            "confidence": 0.317
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            539,
+            801,
+            583,
+            874
+          ],
+          "label": "the person",
+          "confidence": 0.399,
+          "area_ratio": 0.0009517037037037037
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              539,
+              801,
+              583,
+              874
+            ],
+            "label": "the person",
+            "confidence": 0.399
+          },
+          {
+            "bbox": [
+              1286,
+              789,
+              1340,
+              859
+            ],
+            "label": "the person",
+            "confidence": 0.368
+          },
+          {
+            "bbox": [
+              362,
+              755,
+              409,
+              808
+            ],
+            "label": "the person",
+            "confidence": 0.321
+          }
+        ]
+      },
+      "iou": 0.7334993773349938
+    }
+  },
+  {
+    "question_id": "121",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the red backpack on the left or right side of the clock?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the red backpack",
+      "query_b": "the clock",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1751,
+            918,
+            1807,
+            991
+          ],
+          "label": "the red backpack",
+          "confidence": 0.622,
+          "area_ratio": 0.0012112592592592594
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1751,
+              918,
+              1807,
+              991
+            ],
+            "label": "the red backpack",
+            "confidence": 0.622
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            939,
+            627,
+            1014,
+            687
+          ],
+          "label": "the clock",
+          "confidence": 0.772,
+          "area_ratio": 0.0013333333333333333
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              939,
+              627,
+              1014,
+              687
+            ],
+            "label": "the clock",
+            "confidence": 0.772
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the red backpack 在 the clock 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1779.0,
+            954.5
+          ],
+          "center_b": [
+            976.5,
+            657.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.3566666666666667
+    }
+  },
+  {
+    "question_id": "122",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the bell above or below the clock?\n(A) above\n(B) below\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "parse_failed"
+    }
+  },
+  {
+    "question_id": "123",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the orange luggage on the left or right side of the purple umbrella?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the orange luggage",
+      "query_b": "the purple umbrella",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1222,
+            1186,
+            1269,
+            1300
+          ],
+          "label": "the orange luggage",
+          "confidence": 0.583,
+          "area_ratio": 0.0015875555555555556
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1222,
+              1186,
+              1269,
+              1300
+            ],
+            "label": "the orange luggage",
+            "confidence": 0.583
+          },
+          {
+            "bbox": [
+              1224,
+              1237,
+              1267,
+              1299
+            ],
+            "label": "the orange luggage",
+            "confidence": 0.276
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            147,
+            1091,
+            240,
+            1132
+          ],
+          "label": "the purple umbrella",
+          "confidence": 0.577,
+          "area_ratio": 0.0011297777777777777
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              147,
+              1091,
+              240,
+              1132
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.577
+          },
+          {
+            "bbox": [
+              1174,
+              1072,
+              1279,
+              1134
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.416
+          },
+          {
+            "bbox": [
+              144,
+              1089,
+              240,
+              1256
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.227
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the orange luggage 在 the purple umbrella 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1245.5,
+            1243.0
+          ],
+          "center_b": [
+            193.5,
+            1111.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.46755555555555556
+    }
+  },
+  {
+    "question_id": "124",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the dog on the left or right side of the golden tower?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the dog",
+      "query_b": "the golden tower",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            582,
+            815,
+            605,
+            847
+          ],
+          "label": "the dog",
+          "confidence": 0.447,
+          "area_ratio": 0.00021807407407407406
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              582,
+              815,
+              605,
+              847
+            ],
+            "label": "the dog",
+            "confidence": 0.447
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            989,
+            132,
+            1283,
+            709
+          ],
+          "label": "the golden tower",
+          "confidence": 0.412,
+          "area_ratio": 0.05026311111111111
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              891,
+              130,
+              1359,
+              726
+            ],
+            "label": "the golden tower",
+            "confidence": 0.395
+          },
+          {
+            "bbox": [
+              989,
+              132,
+              1283,
+              709
+            ],
+            "label": "the golden tower",
+            "confidence": 0.412
+          },
+          {
+            "bbox": [
+              897,
+              485,
+              994,
+              716
+            ],
+            "label": "the golden tower",
+            "confidence": 0.273
+          },
+          {
+            "bbox": [
+              1322,
+              472,
+              1383,
+              724
+            ],
+            "label": "the golden tower",
+            "confidence": 0.229
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the dog 在 the golden tower 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            593.5,
+            831.0
+          ],
+          "center_b": [
+            1136.0,
+            420.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.2411111111111111
+    }
+  },
+  {
+    "question_id": "125",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the shark doll above or below the banana doll?\n(A) below\n(B) above\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "parse_failed"
+    }
+  },
+  {
+    "question_id": "127",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the seesaw on the left or right side of the red vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "small_center_gap:0.002",
+      "query_a": "the seesaw",
+      "query_b": "the red vehicle",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1670,
+            693,
+            1726,
+            718
+          ],
+          "label": "the seesaw",
+          "confidence": 0.285,
+          "area_ratio": 0.00031821797931583137
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1832,
+              662,
+              2046,
+              797
+            ],
+            "label": "the seesaw",
+            "confidence": 0.27
+          },
+          {
+            "bbox": [
+              1670,
+              693,
+              1726,
+              718
+            ],
+            "label": "the seesaw",
+            "confidence": 0.285
+          },
+          {
+            "bbox": [
+              1833,
+              671,
+              1953,
+              751
+            ],
+            "label": "the seesaw",
+            "confidence": 0.227
+          },
+          {
+            "bbox": [
+              1700,
+              660,
+              1748,
+              681
+            ],
+            "label": "the seesaw",
+            "confidence": 0.22
+          },
+          {
+            "bbox": [
+              1802,
+              737,
+              1909,
+              861
+            ],
+            "label": "the seesaw",
+            "confidence": 0.228
+          },
+          {
+            "bbox": [
+              1832,
+              702,
+              1951,
+              749
+            ],
+            "label": "the seesaw",
+            "confidence": 0.224
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1682,
+            587,
+            1724,
+            616
+          ],
+          "label": "the red vehicle",
+          "confidence": 0.534,
+          "area_ratio": 0.00027684964200477326
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1682,
+              587,
+              1724,
+              616
+            ],
+            "label": "the red vehicle",
+            "confidence": 0.534
+          }
+        ]
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.0017047391749062393
+    }
+  },
+  {
+    "question_id": "128",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the umbrella on the left or right side of the traffic light?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the umbrella",
+      "query_b": "the traffic light",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1611,
+            1047,
+            1746,
+            1112
+          ],
+          "label": "the umbrella",
+          "confidence": 0.763,
+          "area_ratio": 0.0026
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1611,
+              1047,
+              1746,
+              1112
+            ],
+            "label": "the umbrella",
+            "confidence": 0.763
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1343,
+            890,
+            1386,
+            995
+          ],
+          "label": "the traffic light",
+          "confidence": 0.625,
+          "area_ratio": 0.0013377777777777778
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1343,
+              890,
+              1386,
+              995
+            ],
+            "label": "the traffic light",
+            "confidence": 0.625
+          },
+          {
+            "bbox": [
+              1339,
+              880,
+              1426,
+              1226
+            ],
+            "label": "the traffic light",
+            "confidence": 0.223
+          },
+          {
+            "bbox": [
+              1113,
+              1058,
+              1126,
+              1087
+            ],
+            "label": "the traffic light",
+            "confidence": 0.226
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the umbrella 在 the traffic light 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1678.5,
+            1079.5
+          ],
+          "center_b": [
+            1364.5,
+            942.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.13955555555555554
+    }
+  },
+  {
+    "question_id": "129",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the cyclist on the left or right side of the woman's handbag?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "bbox_overlap:0.963",
+      "query_a": "the cyclist",
+      "query_b": "the woman's handbag",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            961,
+            878,
+            1027,
+            1019
+          ],
+          "label": "the cyclist",
+          "confidence": 0.584,
+          "area_ratio": 0.0027573333333333334
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              961,
+              878,
+              1027,
+              1019
+            ],
+            "label": "the cyclist",
+            "confidence": 0.584
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            960,
+            879,
+            1026,
+            1019
+          ],
+          "label": "the woman handbag",
+          "confidence": 0.715,
+          "area_ratio": 0.0027377777777777778
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              960,
+              879,
+              1026,
+              1019
+            ],
+            "label": "the woman handbag",
+            "confidence": 0.715
+          },
+          {
+            "bbox": [
+              962,
+              897,
+              990,
+              943
+            ],
+            "label": "the woman handbag",
+            "confidence": 0.402
+          }
+        ]
+      },
+      "iou": 0.9633707389371162
+    }
+  },
+  {
+    "question_id": "130",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the wristband on the left or right side of the dog?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the wristband",
+      "query_b": "the dog",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            116,
+            915,
+            131,
+            939
+          ],
+          "label": "the wristband",
+          "confidence": 0.488,
+          "area_ratio": 0.000111731843575419
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              116,
+              915,
+              131,
+              939
+            ],
+            "label": "the wristband",
+            "confidence": 0.488
+          },
+          {
+            "bbox": [
+              709,
+              878,
+              727,
+              892
+            ],
+            "label": "the wristband",
+            "confidence": 0.246
+          },
+          {
+            "bbox": [
+              720,
+              899,
+              739,
+              918
+            ],
+            "label": "the wristband",
+            "confidence": 0.21
+          },
+          {
+            "bbox": [
+              586,
+              837,
+              751,
+              1272
+            ],
+            "label": "the wristband",
+            "confidence": 0.219
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            609,
+            1199,
+            776,
+            1283
+          ],
+          "label": "the dog",
+          "confidence": 0.333,
+          "area_ratio": 0.004353817504655494
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              612,
+              1199,
+              701,
+              1267
+            ],
+            "label": "the dog",
+            "confidence": 0.28
+          },
+          {
+            "bbox": [
+              609,
+              1199,
+              776,
+              1283
+            ],
+            "label": "the dog",
+            "confidence": 0.333
+          },
+          {
+            "bbox": [
+              540,
+              1197,
+              812,
+              1320
+            ],
+            "label": "the dog",
+            "confidence": 0.214
+          },
+          {
+            "bbox": [
+              614,
+              1200,
+              699,
+              1250
+            ],
+            "label": "the dog",
+            "confidence": 0.279
+          },
+          {
+            "bbox": [
+              591,
+              1198,
+              700,
+              1280
+            ],
+            "label": "the dog",
+            "confidence": 0.246
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the wristband 在 the dog 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            123.5,
+            927.0
+          ],
+          "center_b": [
+            692.5,
+            1241.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.37933333333333336
+    }
+  },
+  {
+    "question_id": "131",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the dog on the left or right side of the train?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "detection_failed:a=ok;b=no_valid_detection",
+      "query_a": "the dog",
+      "query_b": "the train",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1695,
+            725,
+            1715,
+            753
+          ],
+          "label": "the dog",
+          "confidence": 0.417,
+          "area_ratio": 0.00016592592592592592
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1695,
+              725,
+              1715,
+              753
+            ],
+            "label": "the dog",
+            "confidence": 0.417
+          },
+          {
+            "bbox": [
+              6,
+              25,
+              1615,
+              1356
+            ],
+            "label": "the dog",
+            "confidence": 0.439
+          },
+          {
+            "bbox": [
+              1690,
+              717,
+              1721,
+              758
+            ],
+            "label": "the dog",
+            "confidence": 0.235
+          }
+        ]
+      },
+      "det_b": {
+        "selected": null,
+        "reason": "no_valid_detection",
+        "raw": [
+          {
+            "bbox": [
+              4,
+              10,
+              1628,
+              1359
+            ],
+            "label": "the train",
+            "confidence": 0.865
+          }
+        ]
+      }
+    }
+  },
+  {
+    "question_id": "134",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the trash can on the left or right side of the black chair?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the trash can",
+      "query_b": "the black chair",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1194,
+            752,
+            1238,
+            813
+          ],
+          "label": "the trash can",
+          "confidence": 0.726,
+          "area_ratio": 0.0007952592592592592
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1194,
+              752,
+              1238,
+              813
+            ],
+            "label": "the trash can",
+            "confidence": 0.726
+          },
+          {
+            "bbox": [
+              1066,
+              760,
+              1118,
+              800
+            ],
+            "label": "the trash",
+            "confidence": 0.217
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1312,
+            758,
+            1354,
+            807
+          ],
+          "label": "the black chair",
+          "confidence": 0.407,
+          "area_ratio": 0.0006097777777777778
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1312,
+              758,
+              1354,
+              807
+            ],
+            "label": "the black chair",
+            "confidence": 0.407
+          },
+          {
+            "bbox": [
+              1281,
+              755,
+              1321,
+              803
+            ],
+            "label": "the black chair",
+            "confidence": 0.312
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the trash can 在 the black chair 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1216.0,
+            782.5
+          ],
+          "center_b": [
+            1333.0,
+            782.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.078
+    }
+  },
+  {
+    "question_id": "136",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the dog on the left or right side of the river?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "detection_failed:a=ok;b=no_valid_detection",
+      "query_a": "the dog",
+      "query_b": "the river",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            111,
+            674,
+            191,
+            745
+          ],
+          "label": "the dog",
+          "confidence": 0.294,
+          "area_ratio": 0.001682962962962963
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1829,
+              910,
+              1861,
+              935
+            ],
+            "label": "the dog",
+            "confidence": 0.259
+          },
+          {
+            "bbox": [
+              879,
+              560,
+              1158,
+              734
+            ],
+            "label": "the dog",
+            "confidence": 0.28
+          },
+          {
+            "bbox": [
+              1682,
+              637,
+              1703,
+              671
+            ],
+            "label": "the dog",
+            "confidence": 0.237
+          },
+          {
+            "bbox": [
+              1284,
+              743,
+              1445,
+              840
+            ],
+            "label": "the dog",
+            "confidence": 0.25
+          },
+          {
+            "bbox": [
+              437,
+              631,
+              477,
+              690
+            ],
+            "label": "the dog",
+            "confidence": 0.232
+          },
+          {
+            "bbox": [
+              111,
+              674,
+              191,
+              745
+            ],
+            "label": "the dog",
+            "confidence": 0.294
+          }
+        ]
+      },
+      "det_b": {
+        "selected": null,
+        "reason": "no_valid_detection",
+        "raw": [
+          {
+            "bbox": [
+              3,
+              569,
+              2043,
+              1360
+            ],
+            "label": "the river",
+            "confidence": 0.819
+          }
+        ]
+      }
+    }
+  },
+  {
+    "question_id": "137",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the blue bench on the left or right side of the green door?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the blue bench",
+      "query_b": "the green door",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            527,
+            909,
+            613,
+            998
+          ],
+          "label": "the blue bench",
+          "confidence": 0.89,
+          "area_ratio": 0.002267851851851852
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              527,
+              909,
+              613,
+              998
+            ],
+            "label": "the blue bench",
+            "confidence": 0.89
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1094,
+            705,
+            1146,
+            1046
+          ],
+          "label": "the green door",
+          "confidence": 0.808,
+          "area_ratio": 0.005253925925925926
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1094,
+              705,
+              1146,
+              1046
+            ],
+            "label": "the green door",
+            "confidence": 0.808
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the blue bench 在 the green door 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            570.0,
+            953.5
+          ],
+          "center_b": [
+            1120.0,
+            875.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.24444444444444444
+    }
+  },
+  {
+    "question_id": "138",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the dog on the left or right side of the bicycle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the dog",
+      "query_b": "the bicycle",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            772,
+            957,
+            825,
+            1037
+          ],
+          "label": "the dog",
+          "confidence": 0.887,
+          "area_ratio": 0.0012579735944221926
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              772,
+              957,
+              825,
+              1037
+            ],
+            "label": "the dog",
+            "confidence": 0.887
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            217,
+            718,
+            279,
+            781
+          ],
+          "label": "the bicycle",
+          "confidence": 0.803,
+          "area_ratio": 0.0011588785046728971
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              217,
+              718,
+              279,
+              781
+            ],
+            "label": "the bicycle",
+            "confidence": 0.803
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the dog 在 the bicycle 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            798.5,
+            997.0
+          ],
+          "center_b": [
+            248.0,
+            749.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.24499332443257676
+    }
+  },
+  {
+    "question_id": "139",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the blue truck on the left or right side of the white vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "bbox_overlap:0.818",
+      "query_a": "the blue truck",
+      "query_b": "the white vehicle",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            76,
+            624,
+            1088,
+            1085
+          ],
+          "label": "the blue truck",
+          "confidence": 0.294,
+          "area_ratio": 0.1382317037037037
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              76,
+              624,
+              1088,
+              1085
+            ],
+            "label": "the blue truck",
+            "confidence": 0.294
+          },
+          {
+            "bbox": [
+              1304,
+              624,
+              1336,
+              657
+            ],
+            "label": "the blue truck",
+            "confidence": 0.2
+          },
+          {
+            "bbox": [
+              77,
+              623,
+              1089,
+              1184
+            ],
+            "label": "the blue truck",
+            "confidence": 0.232
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            79,
+            622,
+            1087,
+            1184
+          ],
+          "label": "the white vehicle",
+          "confidence": 0.244,
+          "area_ratio": 0.16785066666666668
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              79,
+              622,
+              1087,
+              1184
+            ],
+            "label": "the white vehicle",
+            "confidence": 0.244
+          },
+          {
+            "bbox": [
+              6,
+              4,
+              2042,
+              1359
+            ],
+            "label": "the white vehicle",
+            "confidence": 0.232
+          },
+          {
+            "bbox": [
+              78,
+              624,
+              1089,
+              1071
+            ],
+            "label": "the white vehicle",
+            "confidence": 0.203
+          }
+        ]
+      },
+      "iou": 0.8176232536861737
+    }
+  },
+  {
+    "question_id": "141",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the green statue on the left or right side of the white statue?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the green statue",
+      "query_b": "the white statue",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            25,
+            971,
+            54,
+            1037
+          ],
+          "label": "the green statue",
+          "confidence": 0.477,
+          "area_ratio": 0.000563355408388521
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              25,
+              971,
+              54,
+              1037
+            ],
+            "label": "the green statue",
+            "confidence": 0.477
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1092,
+            945,
+            1117,
+            1024
+          ],
+          "label": "the white statue",
+          "confidence": 0.711,
+          "area_ratio": 0.0005813097866077999
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1092,
+              945,
+              1117,
+              1024
+            ],
+            "label": "the white statue",
+            "confidence": 0.711
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the green statue 在 the white statue 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            39.5,
+            1004.0
+          ],
+          "center_b": [
+            1104.5,
+            984.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.47019867549668876
+    }
+  },
+  {
+    "question_id": "142",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the man with green shorts on the left or right side of the blue boat?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "small_center_gap:0.022",
+      "query_a": "the man with green shorts",
+      "query_b": "the blue boat",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1019,
+            597,
+            1097,
+            714
+          ],
+          "label": "the man",
+          "confidence": 0.536,
+          "area_ratio": 0.002704
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1019,
+              597,
+              1097,
+              714
+            ],
+            "label": "the man",
+            "confidence": 0.536
+          },
+          {
+            "bbox": [
+              816,
+              635,
+              917,
+              715
+            ],
+            "label": "the man",
+            "confidence": 0.287
+          },
+          {
+            "bbox": [
+              827,
+              668,
+              880,
+              714
+            ],
+            "label": "shorts",
+            "confidence": 0.207
+          },
+          {
+            "bbox": [
+              1038,
+              666,
+              1095,
+              713
+            ],
+            "label": "shorts",
+            "confidence": 0.244
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            763,
+            645,
+            1256,
+            763
+          ],
+          "label": "the blue boat",
+          "confidence": 0.815,
+          "area_ratio": 0.01723674074074074
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              763,
+              645,
+              1256,
+              763
+            ],
+            "label": "the blue boat",
+            "confidence": 0.815
+          }
+        ]
+      },
+      "iou": 0.08692141219031622,
+      "center_gap_ratio": 0.021555555555555557
+    }
+  },
+  {
+    "question_id": "143",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the man with yellow cap on the left or right side of the lamp post?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the man with yellow cap",
+      "query_b": "the lamp post",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            20,
+            1225,
+            63,
+            1346
+          ],
+          "label": "the man",
+          "confidence": 0.62,
+          "area_ratio": 0.0015416296296296296
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              20,
+              1225,
+              63,
+              1346
+            ],
+            "label": "the man",
+            "confidence": 0.62
+          },
+          {
+            "bbox": [
+              27,
+              1228,
+              52,
+              1252
+            ],
+            "label": "yellow cap",
+            "confidence": 0.268
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            53,
+            1059,
+            135,
+            1535
+          ],
+          "label": "the lamp post",
+          "confidence": 0.777,
+          "area_ratio": 0.011565037037037037
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              53,
+              1059,
+              135,
+              1535
+            ],
+            "label": "the lamp post",
+            "confidence": 0.777
+          },
+          {
+            "bbox": [
+              1014,
+              552,
+              1117,
+              1273
+            ],
+            "label": "the lamp post",
+            "confidence": 0.349
+          },
+          {
+            "bbox": [
+              1016,
+              561,
+              1116,
+              1091
+            ],
+            "label": "the lamp post",
+            "confidence": 0.249
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the man with yellow cap 在 the lamp post 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            41.5,
+            1285.5
+          ],
+          "center_b": [
+            94.0,
+            1297.0
+          ]
+        }
+      },
+      "iou": 0.028123184195235327,
+      "center_gap_ratio": 0.035
+    }
+  },
+  {
+    "question_id": "144",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the green handbag on the left or right side of the blue umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the green handbag",
+      "query_b": "the blue umbrella",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            573,
+            879,
+            608,
+            924
+          ],
+          "label": "the green handbag",
+          "confidence": 0.741,
+          "area_ratio": 0.00046749777382012466
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              573,
+              879,
+              608,
+              924
+            ],
+            "label": "the green handbag",
+            "confidence": 0.741
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1334,
+            793,
+            1442,
+            859
+          ],
+          "label": "the blue umbrella",
+          "confidence": 0.396,
+          "area_ratio": 0.002115761353517364
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1334,
+              793,
+              1442,
+              859
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.396
+          },
+          {
+            "bbox": [
+              766,
+              730,
+              1049,
+              778
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.357
+          },
+          {
+            "bbox": [
+              761,
+              727,
+              1051,
+              1042
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.212
+          },
+          {
+            "bbox": [
+              767,
+              728,
+              1049,
+              824
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.218
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the green handbag 在 the blue umbrella 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            590.5,
+            901.5
+          ],
+          "center_b": [
+            1388.0,
+            826.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.35507569011576134
+    }
+  },
+  {
+    "question_id": "145",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the shopping cart on the left or right side of the dog?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the shopping cart",
+      "query_b": "the dog",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1374,
+            898,
+            1444,
+            989
+          ],
+          "label": "the shopping cart",
+          "confidence": 0.465,
+          "area_ratio": 0.0018874074074074073
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1374,
+              898,
+              1444,
+              989
+            ],
+            "label": "the shopping cart",
+            "confidence": 0.465
+          },
+          {
+            "bbox": [
+              172,
+              919,
+              523,
+              1218
+            ],
+            "label": "the shopping cart",
+            "confidence": 0.291
+          },
+          {
+            "bbox": [
+              685,
+              920,
+              909,
+              1048
+            ],
+            "label": "the shopping cart",
+            "confidence": 0.227
+          },
+          {
+            "bbox": [
+              1621,
+              916,
+              1679,
+              967
+            ],
+            "label": "the shopping cart",
+            "confidence": 0.221
+          },
+          {
+            "bbox": [
+              962,
+              914,
+              1307,
+              1080
+            ],
+            "label": "the shopping cart",
+            "confidence": 0.213
+          },
+          {
+            "bbox": [
+              1132,
+              883,
+              1361,
+              1024
+            ],
+            "label": "the shopping cart",
+            "confidence": 0.217
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1524,
+            950,
+            1569,
+            996
+          ],
+          "label": "the dog",
+          "confidence": 0.631,
+          "area_ratio": 0.0006133333333333334
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1524,
+              950,
+              1569,
+              996
+            ],
+            "label": "the dog",
+            "confidence": 0.631
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the shopping cart 在 the dog 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1409.0,
+            943.5
+          ],
+          "center_b": [
+            1546.5,
+            973.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.06111111111111111
+    }
+  },
+  {
+    "question_id": "146",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the switch on the left or right side of the towel?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the switch",
+      "query_b": "the towel",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            511,
+            1137,
+            595,
+            1192
+          ],
+          "label": "the switch",
+          "confidence": 0.247,
+          "area_ratio": 0.0013688888888888889
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              73,
+              811,
+              128,
+              865
+            ],
+            "label": "the switch",
+            "confidence": 0.244
+          },
+          {
+            "bbox": [
+              703,
+              807,
+              741,
+              857
+            ],
+            "label": "the switch",
+            "confidence": 0.237
+          },
+          {
+            "bbox": [
+              515,
+              1144,
+              567,
+              1187
+            ],
+            "label": "the switch",
+            "confidence": 0.206
+          },
+          {
+            "bbox": [
+              511,
+              1137,
+              595,
+              1192
+            ],
+            "label": "the switch",
+            "confidence": 0.247
+          },
+          {
+            "bbox": [
+              516,
+              1145,
+              544,
+              1185
+            ],
+            "label": "the switch",
+            "confidence": 0.23
+          },
+          {
+            "bbox": [
+              1021,
+              1047,
+              1076,
+              1078
+            ],
+            "label": "the switch",
+            "confidence": 0.205
+          },
+          {
+            "bbox": [
+              691,
+              796,
+              755,
+              872
+            ],
+            "label": "the switch",
+            "confidence": 0.227
+          },
+          {
+            "bbox": [
+              55,
+              796,
+              141,
+              879
+            ],
+            "label": "the switch",
+            "confidence": 0.206
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            385,
+            962,
+            442,
+            1164
+          ],
+          "label": "the towel",
+          "confidence": 0.424,
+          "area_ratio": 0.0034115555555555557
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              385,
+              962,
+              442,
+              1164
+            ],
+            "label": "the towel",
+            "confidence": 0.424
+          },
+          {
+            "bbox": [
+              308,
+              964,
+              442,
+              1164
+            ],
+            "label": "the towel",
+            "confidence": 0.378
+          },
+          {
+            "bbox": [
+              309,
+              967,
+              383,
+              1157
+            ],
+            "label": "the towel",
+            "confidence": 0.384
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the switch 在 the towel 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            553.0,
+            1164.5
+          ],
+          "center_b": [
+            413.5,
+            1063.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.093
+    }
+  },
+  {
+    "question_id": "147",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the silver vehicle on the left or right side of the red vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the silver vehicle",
+      "query_b": "the red vehicle",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            74,
+            77,
+            156,
+            119
+          ],
+          "label": "the silver vehicle",
+          "confidence": 0.8,
+          "area_ratio": 0.0010204444444444445
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              74,
+              77,
+              156,
+              119
+            ],
+            "label": "the silver vehicle",
+            "confidence": 0.8
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            574,
+            12,
+            660,
+            49
+          ],
+          "label": "the red vehicle",
+          "confidence": 0.443,
+          "area_ratio": 0.0009428148148148148
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              574,
+              12,
+              660,
+              49
+            ],
+            "label": "the red vehicle",
+            "confidence": 0.443
+          },
+          {
+            "bbox": [
+              74,
+              77,
+              156,
+              119
+            ],
+            "label": "the red vehicle",
+            "confidence": 0.344
+          },
+          {
+            "bbox": [
+              355,
+              182,
+              1707,
+              1328
+            ],
+            "label": "the red vehicle",
+            "confidence": 0.321
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the silver vehicle 在 the red vehicle 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            115.0,
+            98.0
+          ],
+          "center_b": [
+            617.0,
+            30.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.22311111111111112
+    }
+  },
+  {
+    "question_id": "148",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the shovel on the left or right side of the house?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "detection_failed:a=ok;b=no_valid_detection",
+      "query_a": "the shovel",
+      "query_b": "the house",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            552,
+            839,
+            657,
+            1117
+          ],
+          "label": "the shovel",
+          "confidence": 0.675,
+          "area_ratio": 0.008648888888888888
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              552,
+              839,
+              657,
+              1117
+            ],
+            "label": "the shovel",
+            "confidence": 0.675
+          },
+          {
+            "bbox": [
+              1818,
+              678,
+              1873,
+              998
+            ],
+            "label": "the shovel",
+            "confidence": 0.337
+          },
+          {
+            "bbox": [
+              1329,
+              1059,
+              1447,
+              1228
+            ],
+            "label": "the shovel",
+            "confidence": 0.294
+          },
+          {
+            "bbox": [
+              1034,
+              1018,
+              1284,
+              1359
+            ],
+            "label": "the shovel",
+            "confidence": 0.203
+          },
+          {
+            "bbox": [
+              1347,
+              797,
+              1493,
+              1127
+            ],
+            "label": "the shovel",
+            "confidence": 0.213
+          }
+        ]
+      },
+      "det_b": {
+        "selected": null,
+        "reason": "no_valid_detection",
+        "raw": [
+          {
+            "bbox": [
+              48,
+              335,
+              1487,
+              1203
+            ],
+            "label": "the house",
+            "confidence": 0.916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "question_id": "149",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the yellow trash can on the left or right side of the motorcycle?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the yellow trash can",
+      "query_b": "the motorcycle",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            977,
+            1074,
+            1023,
+            1182
+          ],
+          "label": "the yellow trash can",
+          "confidence": 0.507,
+          "area_ratio": 0.0014852017937219731
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              977,
+              1074,
+              1023,
+              1182
+            ],
+            "label": "the yellow trash can",
+            "confidence": 0.507
+          },
+          {
+            "bbox": [
+              939,
+              1071,
+              1035,
+              1182
+            ],
+            "label": "the yellow trash",
+            "confidence": 0.299
+          },
+          {
+            "bbox": [
+              939,
+              1072,
+              986,
+              1176
+            ],
+            "label": "the yellow trash",
+            "confidence": 0.338
+          },
+          {
+            "bbox": [
+              1010,
+              1070,
+              1040,
+              1177
+            ],
+            "label": "the yellow trash",
+            "confidence": 0.202
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            478,
+            1069,
+            564,
+            1148
+          ],
+          "label": "the motorcycle",
+          "confidence": 0.717,
+          "area_ratio": 0.0020310911808669656
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              478,
+              1069,
+              564,
+              1148
+            ],
+            "label": "the motorcycle",
+            "confidence": 0.717
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the yellow trash can 在 the motorcycle 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1000.0,
+            1128.0
+          ],
+          "center_b": [
+            521.0,
+            1108.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.2147982062780269
+    }
+  },
+  {
+    "question_id": "150",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the suitcase on the left or right side of the river?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "detection_failed:a=ok;b=no_valid_detection",
+      "query_a": "the suitcase",
+      "query_b": "the river",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            25,
+            736,
+            74,
+            797
+          ],
+          "label": "the suitcase",
+          "confidence": 0.288,
+          "area_ratio": 0.0008891863751301502
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              25,
+              736,
+              74,
+              797
+            ],
+            "label": "the suitcase",
+            "confidence": 0.288
+          },
+          {
+            "bbox": [
+              104,
+              675,
+              175,
+              775
+            ],
+            "label": "the suitcase",
+            "confidence": 0.252
+          },
+          {
+            "bbox": [
+              616,
+              573,
+              663,
+              646
+            ],
+            "label": "the suitcase",
+            "confidence": 0.237
+          },
+          {
+            "bbox": [
+              824,
+              1057,
+              1301,
+              1206
+            ],
+            "label": "the suitcase",
+            "confidence": 0.215
+          },
+          {
+            "bbox": [
+              1279,
+              972,
+              1559,
+              1188
+            ],
+            "label": "the suitcase",
+            "confidence": 0.205
+          },
+          {
+            "bbox": [
+              616,
+              573,
+              647,
+              609
+            ],
+            "label": "the suitcase",
+            "confidence": 0.239
+          },
+          {
+            "bbox": [
+              621,
+              579,
+              642,
+              607
+            ],
+            "label": "the suitcase",
+            "confidence": 0.273
+          }
+        ]
+      },
+      "det_b": {
+        "selected": null,
+        "reason": "no_valid_detection",
+        "raw": [
+          {
+            "bbox": [
+              5,
+              746,
+              1989,
+              1364
+            ],
+            "label": "the river",
+            "confidence": 0.389
+          },
+          {
+            "bbox": [
+              4,
+              524,
+              1996,
+              1365
+            ],
+            "label": "the river",
+            "confidence": 0.39
+          }
+        ]
+      }
+    }
+  },
+  {
+    "question_id": "152",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the bowl on the left or right side of the faucet?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the bowl",
+      "query_b": "the faucet",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            666,
+            593,
+            756,
+            637
+          ],
+          "label": "the bowl",
+          "confidence": 0.548,
+          "area_ratio": 0.0011733333333333333
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              666,
+              593,
+              756,
+              637
+            ],
+            "label": "the bowl",
+            "confidence": 0.548
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1575,
+            711,
+            1609,
+            767
+          ],
+          "label": "the faucet",
+          "confidence": 0.286,
+          "area_ratio": 0.0005641481481481481
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1575,
+              711,
+              1609,
+              767
+            ],
+            "label": "the faucet",
+            "confidence": 0.286
+          },
+          {
+            "bbox": [
+              744,
+              360,
+              864,
+              405
+            ],
+            "label": "the faucet",
+            "confidence": 0.245
+          },
+          {
+            "bbox": [
+              1090,
+              756,
+              1129,
+              796
+            ],
+            "label": "the faucet",
+            "confidence": 0.205
+          },
+          {
+            "bbox": [
+              1040,
+              1042,
+              1077,
+              1085
+            ],
+            "label": "the faucet",
+            "confidence": 0.214
+          },
+          {
+            "bbox": [
+              1564,
+              700,
+              1620,
+              779
+            ],
+            "label": "the faucet",
+            "confidence": 0.221
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the bowl 在 the faucet 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            711.0,
+            615.0
+          ],
+          "center_b": [
+            1592.0,
+            739.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.39155555555555555
+    }
+  },
+  {
+    "question_id": "155",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the motorcyclist on the left or right side of the truck?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the motorcyclist",
+      "query_b": "the truck",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1564,
+            608,
+            1781,
+            1043
+          ],
+          "label": "the motorcyclist",
+          "confidence": 0.659,
+          "area_ratio": 0.02796888888888889
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1564,
+              608,
+              1781,
+              1043
+            ],
+            "label": "the motorcyclist",
+            "confidence": 0.659
+          },
+          {
+            "bbox": [
+              1050,
+              231,
+              1120,
+              379
+            ],
+            "label": "the motorcyclist",
+            "confidence": 0.431
+          },
+          {
+            "bbox": [
+              0,
+              657,
+              115,
+              993
+            ],
+            "label": "the motorcyclist",
+            "confidence": 0.387
+          },
+          {
+            "bbox": [
+              1219,
+              296,
+              1282,
+              359
+            ],
+            "label": "the motorcyclist",
+            "confidence": 0.376
+          },
+          {
+            "bbox": [
+              1061,
+              327,
+              1137,
+              503
+            ],
+            "label": "the motorcyclist",
+            "confidence": 0.366
+          },
+          {
+            "bbox": [
+              1123,
+              590,
+              1229,
+              889
+            ],
+            "label": "the motorcyclist",
+            "confidence": 0.233
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            579,
+            268,
+            1641,
+            882
+          ],
+          "label": "the truck",
+          "confidence": 0.569,
+          "area_ratio": 0.19320533333333334
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              579,
+              268,
+              1641,
+              882
+            ],
+            "label": "the truck",
+            "confidence": 0.569
+          },
+          {
+            "bbox": [
+              582,
+              348,
+              1444,
+              712
+            ],
+            "label": "the truck",
+            "confidence": 0.222
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the motorcyclist 在 the truck 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1672.5,
+            825.5
+          ],
+          "center_b": [
+            1110.0,
+            575.0
+          ]
+        }
+      },
+      "iou": 0.029086046335293266,
+      "center_gap_ratio": 0.25
+    }
+  },
+  {
+    "question_id": "157",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the sky wheel on the left or right side of the person on the horse?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the sky wheel",
+      "query_b": "the person on the horse",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1937,
+            564,
+            1978,
+            622
+          ],
+          "label": "the sky wheel",
+          "confidence": 0.504,
+          "area_ratio": 0.0005802162366852818
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1937,
+              564,
+              1978,
+              622
+            ],
+            "label": "the sky wheel",
+            "confidence": 0.504
+          },
+          {
+            "bbox": [
+              1127,
+              565,
+              1207,
+              601
+            ],
+            "label": "the sky wheel",
+            "confidence": 0.442
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1613,
+            660,
+            1661,
+            718
+          ],
+          "label": "the person",
+          "confidence": 0.519,
+          "area_ratio": 0.0006792775453876469
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1613,
+              660,
+              1661,
+              718
+            ],
+            "label": "the person",
+            "confidence": 0.519
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the sky wheel 在 the person on the horse 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1957.5,
+            593.0
+          ],
+          "center_b": [
+            1637.0,
+            689.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.10197263760738148
+    }
+  },
+  {
+    "question_id": "158",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the pillar box on the left or right side of the man with the cane?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the pillar box",
+      "query_b": "the man with the cane",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1147,
+            1098,
+            1233,
+            1201
+          ],
+          "label": "the pillar box",
+          "confidence": 0.611,
+          "area_ratio": 0.002630438010393467
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1147,
+              1098,
+              1233,
+              1201
+            ],
+            "label": "the pillar box",
+            "confidence": 0.611
+          },
+          {
+            "bbox": [
+              468,
+              1154,
+              518,
+              1230
+            ],
+            "label": "the pillar box",
+            "confidence": 0.372
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            513,
+            1028,
+            614,
+            1259
+          ],
+          "label": "the man",
+          "confidence": 0.463,
+          "area_ratio": 0.006928285077951003
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              513,
+              1028,
+              614,
+              1259
+            ],
+            "label": "the man",
+            "confidence": 0.463
+          },
+          {
+            "bbox": [
+              751,
+              1028,
+              851,
+              1224
+            ],
+            "label": "the man",
+            "confidence": 0.307
+          },
+          {
+            "bbox": [
+              707,
+              1035,
+              780,
+              1222
+            ],
+            "label": "the man",
+            "confidence": 0.239
+          },
+          {
+            "bbox": [
+              1545,
+              1029,
+              1615,
+              1185
+            ],
+            "label": "the man",
+            "confidence": 0.206
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the pillar box 在 the man with the cane 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1190.0,
+            1149.5
+          ],
+          "center_b": [
+            563.5,
+            1143.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.27906458797327394
+    }
+  },
+  {
+    "question_id": "160",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the blue luggage on the left or right side of the bus?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "bbox_overlap:0.992",
+      "query_a": "the blue luggage",
+      "query_b": "the bus",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            220,
+            432,
+            1790,
+            1041
+          ],
+          "label": "the blue luggage",
+          "confidence": 0.711,
+          "area_ratio": 0.28329777777777776
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              220,
+              432,
+              1790,
+              1041
+            ],
+            "label": "the blue luggage",
+            "confidence": 0.711
+          },
+          {
+            "bbox": [
+              1829,
+              838,
+              1867,
+              872
+            ],
+            "label": "the blue luggage",
+            "confidence": 0.263
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            217,
+            433,
+            1792,
+            1043
+          ],
+          "label": "the bus",
+          "confidence": 0.945,
+          "area_ratio": 0.2846666666666667
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              217,
+              433,
+              1792,
+              1043
+            ],
+            "label": "the bus",
+            "confidence": 0.945
+          }
+        ]
+      },
+      "iou": 0.99193615429379
+    }
+  },
+  {
+    "question_id": "163",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the kid with black shirt on the left or right side of the kid with blue shirt?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "small_center_gap:0.019",
+      "query_a": "the kid with black shirt",
+      "query_b": "the kid with blue shirt",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1084,
+            649,
+            1119,
+            730
+          ],
+          "label": "the kid",
+          "confidence": 0.41,
+          "area_ratio": 0.00084
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1366,
+              615,
+              1431,
+              777
+            ],
+            "label": "the kid",
+            "confidence": 0.312
+          },
+          {
+            "bbox": [
+              1084,
+              649,
+              1119,
+              730
+            ],
+            "label": "the kid",
+            "confidence": 0.41
+          },
+          {
+            "bbox": [
+              1089,
+              665,
+              1112,
+              703
+            ],
+            "label": "shirt",
+            "confidence": 0.232
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1122,
+            671,
+            1166,
+            755
+          ],
+          "label": "the kid",
+          "confidence": 0.67,
+          "area_ratio": 0.0010951111111111112
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1122,
+              671,
+              1166,
+              755
+            ],
+            "label": "the kid",
+            "confidence": 0.67
+          },
+          {
+            "bbox": [
+              1128,
+              686,
+              1161,
+              728
+            ],
+            "label": "shirt",
+            "confidence": 0.202
+          }
+        ]
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.01888888888888889
+    }
+  },
+  {
+    "question_id": "164",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the yellow car on the left or right side of the pool?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the yellow car",
+      "query_b": "the pool",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1579,
+            790,
+            1632,
+            823
+          ],
+          "label": "the yellow car",
+          "confidence": 0.375,
+          "area_ratio": 0.00035831294220610964
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1579,
+              790,
+              1632,
+              823
+            ],
+            "label": "the yellow car",
+            "confidence": 0.375
+          },
+          {
+            "bbox": [
+              1936,
+              681,
+              1966,
+              703
+            ],
+            "label": "the yellow car",
+            "confidence": 0.265
+          },
+          {
+            "bbox": [
+              510,
+              752,
+              533,
+              783
+            ],
+            "label": "the yellow car",
+            "confidence": 0.254
+          },
+          {
+            "bbox": [
+              56,
+              646,
+              76,
+              665
+            ],
+            "label": "the yellow car",
+            "confidence": 0.213
+          },
+          {
+            "bbox": [
+              565,
+              762,
+              588,
+              789
+            ],
+            "label": "the yellow car",
+            "confidence": 0.236
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            682,
+            732,
+            1181,
+            820
+          ],
+          "label": "the pool",
+          "confidence": 0.564,
+          "area_ratio": 0.008996133743942073
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              682,
+              732,
+              1181,
+              820
+            ],
+            "label": "the pool",
+            "confidence": 0.564
+          },
+          {
+            "bbox": [
+              670,
+              730,
+              1201,
+              873
+            ],
+            "label": "the pool",
+            "confidence": 0.268
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the yellow car 在 the pool 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1605.5,
+            806.5
+          ],
+          "center_b": [
+            931.5,
+            776.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.19994067042420646
+    }
+  },
+  {
+    "question_id": "165",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the green bucket on the left or right side of the red tent?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the green bucket",
+      "query_b": "the red tent",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            40,
+            941,
+            91,
+            987
+          ],
+          "label": "the green bucket",
+          "confidence": 0.705,
+          "area_ratio": 0.0006951111111111111
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              40,
+              941,
+              91,
+              987
+            ],
+            "label": "the green bucket",
+            "confidence": 0.705
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            418,
+            362,
+            1216,
+            1088
+          ],
+          "label": "the red tent",
+          "confidence": 0.45,
+          "area_ratio": 0.17165866666666665
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              418,
+              362,
+              1216,
+              1088
+            ],
+            "label": "the red tent",
+            "confidence": 0.45
+          },
+          {
+            "bbox": [
+              423,
+              362,
+              1209,
+              647
+            ],
+            "label": "the red tent",
+            "confidence": 0.388
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the green bucket 在 the red tent 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            65.5,
+            964.0
+          ],
+          "center_b": [
+            817.0,
+            725.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.334
+    }
+  },
+  {
+    "question_id": "166",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the blue bottle on the left or right side of the carton?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the blue bottle",
+      "query_b": "the carton",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            33,
+            876,
+            57,
+            926
+          ],
+          "label": "the blue bottle",
+          "confidence": 0.634,
+          "area_ratio": 0.00035555555555555557
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              33,
+              876,
+              57,
+              926
+            ],
+            "label": "the blue bottle",
+            "confidence": 0.634
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            703,
+            859,
+            823,
+            933
+          ],
+          "label": "the carton",
+          "confidence": 0.395,
+          "area_ratio": 0.002631111111111111
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              703,
+              859,
+              823,
+              933
+            ],
+            "label": "the carton",
+            "confidence": 0.395
+          },
+          {
+            "bbox": [
+              513,
+              719,
+              613,
+              924
+            ],
+            "label": "the carton",
+            "confidence": 0.273
+          },
+          {
+            "bbox": [
+              19,
+              861,
+              69,
+              927
+            ],
+            "label": "the carton",
+            "confidence": 0.251
+          },
+          {
+            "bbox": [
+              125,
+              735,
+              289,
+              941
+            ],
+            "label": "the carton",
+            "confidence": 0.206
+          },
+          {
+            "bbox": [
+              1714,
+              622,
+              2018,
+              1339
+            ],
+            "label": "the carton",
+            "confidence": 0.244
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the blue bottle 在 the carton 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            45.0,
+            901.0
+          ],
+          "center_b": [
+            763.0,
+            896.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.3191111111111111
+    }
+  },
+  {
+    "question_id": "167",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the wheelchair on the left or right side of the lamp post?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the wheelchair",
+      "query_b": "the lamp post",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            351,
+            933,
+            411,
+            964
+          ],
+          "label": "the wheelchair",
+          "confidence": 0.288,
+          "area_ratio": 0.0005511111111111112
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              351,
+              933,
+              411,
+              964
+            ],
+            "label": "the wheelchair",
+            "confidence": 0.288
+          },
+          {
+            "bbox": [
+              1443,
+              892,
+              1507,
+              932
+            ],
+            "label": "the wheelchair",
+            "confidence": 0.21
+          },
+          {
+            "bbox": [
+              147,
+              949,
+              170,
+              979
+            ],
+            "label": "the wheelchair",
+            "confidence": 0.21
+          },
+          {
+            "bbox": [
+              897,
+              999,
+              916,
+              1042
+            ],
+            "label": "the wheelchair",
+            "confidence": 0.215
+          },
+          {
+            "bbox": [
+              944,
+              996,
+              958,
+              1018
+            ],
+            "label": "the wheelchair",
+            "confidence": 0.204
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            115,
+            196,
+            464,
+            1046
+          ],
+          "label": "the lamp post",
+          "confidence": 0.788,
+          "area_ratio": 0.08789629629629629
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              115,
+              196,
+              464,
+              1046
+            ],
+            "label": "the lamp post",
+            "confidence": 0.788
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the wheelchair 在 the lamp post 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            381.0,
+            948.5
+          ],
+          "center_b": [
+            289.5,
+            621.0
+          ]
+        }
+      },
+      "iou": 0.006270015169391538,
+      "center_gap_ratio": 0.04066666666666666
+    }
+  },
+  {
+    "question_id": "168",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the dog on the left or right side of the blue bicycle?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the dog",
+      "query_b": "the blue bicycle",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            252,
+            1171,
+            295,
+            1226
+          ],
+          "label": "the dog",
+          "confidence": 0.333,
+          "area_ratio": 0.0007007407407407407
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              252,
+              1171,
+              295,
+              1226
+            ],
+            "label": "the dog",
+            "confidence": 0.333
+          },
+          {
+            "bbox": [
+              429,
+              1130,
+              460,
+              1170
+            ],
+            "label": "the dog",
+            "confidence": 0.301
+          },
+          {
+            "bbox": [
+              524,
+              1138,
+              647,
+              1541
+            ],
+            "label": "the dog",
+            "confidence": 0.259
+          },
+          {
+            "bbox": [
+              233,
+              1118,
+              300,
+              1227
+            ],
+            "label": "the dog",
+            "confidence": 0.267
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            661,
+            1107,
+            718,
+            1185
+          ],
+          "label": "the blue bicycle",
+          "confidence": 0.311,
+          "area_ratio": 0.0013173333333333333
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              661,
+              1107,
+              718,
+              1185
+            ],
+            "label": "the blue bicycle",
+            "confidence": 0.311
+          },
+          {
+            "bbox": [
+              513,
+              1093,
+              546,
+              1142
+            ],
+            "label": "the blue bicycle",
+            "confidence": 0.306
+          },
+          {
+            "bbox": [
+              526,
+              1139,
+              646,
+              1542
+            ],
+            "label": "the blue bicycle",
+            "confidence": 0.204
+          },
+          {
+            "bbox": [
+              659,
+              1101,
+              740,
+              1190
+            ],
+            "label": "the blue bicycle",
+            "confidence": 0.26
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the dog 在 the blue bicycle 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            273.5,
+            1198.5
+          ],
+          "center_b": [
+            689.5,
+            1146.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.2773333333333333
+    }
+  },
+  {
+    "question_id": "169",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the keyboard on the left or right side of the guitar?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the keyboard",
+      "query_b": "the guitar",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1146,
+            678,
+            1224,
+            697
+          ],
+          "label": "the keyboard",
+          "confidence": 0.325,
+          "area_ratio": 0.0004383318544809228
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1146,
+              678,
+              1224,
+              697
+            ],
+            "label": "the keyboard",
+            "confidence": 0.325
+          },
+          {
+            "bbox": [
+              1213,
+              717,
+              1310,
+              755
+            ],
+            "label": "the keyboard",
+            "confidence": 0.318
+          },
+          {
+            "bbox": [
+              1147,
+              678,
+              1234,
+              722
+            ],
+            "label": "the keyboard",
+            "confidence": 0.304
+          },
+          {
+            "bbox": [
+              1125,
+              446,
+              1467,
+              653
+            ],
+            "label": "the keyboard",
+            "confidence": 0.226
+          },
+          {
+            "bbox": [
+              43,
+              788,
+              1537,
+              1358
+            ],
+            "label": "the keyboard",
+            "confidence": 0.203
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1312,
+            667,
+            1346,
+            731
+          ],
+          "label": "the guitar",
+          "confidence": 0.801,
+          "area_ratio": 0.0006435965690624076
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1312,
+              667,
+              1346,
+              731
+            ],
+            "label": "the guitar",
+            "confidence": 0.801
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the keyboard 在 the guitar 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1185.0,
+            687.5
+          ],
+          "center_b": [
+            1329.0,
+            699.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.06388642413487133
+    }
+  },
+  {
+    "question_id": "170",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the dog on the left or right side of the crosswalk?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the dog",
+      "query_b": "the crosswalk",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1944,
+            995,
+            2017,
+            1046
+          ],
+          "label": "the dog",
+          "confidence": 0.803,
+          "area_ratio": 0.0011040925266903915
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1944,
+              995,
+              2017,
+              1046
+            ],
+            "label": "the dog",
+            "confidence": 0.803
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1325,
+            1070,
+            2044,
+            1361
+          ],
+          "label": "the crosswalk",
+          "confidence": 0.646,
+          "area_ratio": 0.062048932384341636
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1325,
+              1070,
+              2044,
+              1361
+            ],
+            "label": "the crosswalk",
+            "confidence": 0.646
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the dog 在 the crosswalk 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1980.5,
+            1020.5
+          ],
+          "center_b": [
+            1684.5,
+            1215.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.13167259786476868
+    }
+  },
+  {
+    "question_id": "171",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the vehicle on the left or right side of the blue umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the vehicle",
+      "query_b": "the blue umbrella",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            111,
+            577,
+            645,
+            795
+          ],
+          "label": "the vehicle",
+          "confidence": 0.561,
+          "area_ratio": 0.034492444444444444
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              111,
+              577,
+              645,
+              795
+            ],
+            "label": "the vehicle",
+            "confidence": 0.561
+          },
+          {
+            "bbox": [
+              906,
+              565,
+              1479,
+              790
+            ],
+            "label": "the vehicle",
+            "confidence": 0.44
+          },
+          {
+            "bbox": [
+              1068,
+              607,
+              1476,
+              787
+            ],
+            "label": "the vehicle",
+            "confidence": 0.288
+          },
+          {
+            "bbox": [
+              419,
+              580,
+              646,
+              787
+            ],
+            "label": "the vehicle",
+            "confidence": 0.22
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            898,
+            732,
+            921,
+            758
+          ],
+          "label": "the blue umbrella",
+          "confidence": 0.483,
+          "area_ratio": 0.0001771851851851852
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              653,
+              799,
+              687,
+              828
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.472
+          },
+          {
+            "bbox": [
+              898,
+              732,
+              921,
+              758
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.483
+          },
+          {
+            "bbox": [
+              601,
+              1024,
+              649,
+              1054
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.422
+          },
+          {
+            "bbox": [
+              601,
+              1023,
+              650,
+              1089
+            ],
+            "label": "the blue umbrella",
+            "confidence": 0.316
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the vehicle 在 the blue umbrella 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            378.0,
+            686.0
+          ],
+          "center_b": [
+            909.5,
+            745.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.23622222222222222
+    }
+  },
+  {
+    "question_id": "172",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the steel ladder on the left or right side of the wagon?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "left",
+      "query_a": "the steel ladder",
+      "query_b": "the wagon",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            754,
+            710,
+            785,
+            744
+          ],
+          "label": "the steel ladder",
+          "confidence": 0.32,
+          "area_ratio": 0.0002763140647529165
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              754,
+              710,
+              785,
+              744
+            ],
+            "label": "the steel ladder",
+            "confidence": 0.32
+          },
+          {
+            "bbox": [
+              1597,
+              197,
+              1635,
+              354
+            ],
+            "label": "the steel ladder",
+            "confidence": 0.314
+          },
+          {
+            "bbox": [
+              893,
+              551,
+              912,
+              589
+            ],
+            "label": "the steel ladder",
+            "confidence": 0.269
+          },
+          {
+            "bbox": [
+              1088,
+              557,
+              1104,
+              725
+            ],
+            "label": "the steel ladder",
+            "confidence": 0.203
+          },
+          {
+            "bbox": [
+              512,
+              572,
+              810,
+              702
+            ],
+            "label": "the steel ladder",
+            "confidence": 0.21
+          },
+          {
+            "bbox": [
+              399,
+              570,
+              829,
+              704
+            ],
+            "label": "the steel ladder",
+            "confidence": 0.216
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            824,
+            416,
+            878,
+            444
+          ],
+          "label": "the wagon",
+          "confidence": 0.593,
+          "area_ratio": 0.0003963822257176563
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              824,
+              416,
+              878,
+              444
+            ],
+            "label": "the wagon",
+            "confidence": 0.593
+          },
+          {
+            "bbox": [
+              1082,
+              660,
+              1172,
+              694
+            ],
+            "label": "the wagon",
+            "confidence": 0.211
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the steel ladder 在 the wagon 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            769.5,
+            727.0
+          ],
+          "center_b": [
+            851.0,
+            430.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.03204876130554463
+    }
+  },
+  {
+    "question_id": "173",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the red vehicle on the left or right side of the sculpture?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the red vehicle",
+      "query_b": "the sculpture",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1540,
+            974,
+            2005,
+            1208
+          ],
+          "label": "the red vehicle",
+          "confidence": 0.74,
+          "area_ratio": 0.03224
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1540,
+              974,
+              2005,
+              1208
+            ],
+            "label": "the red vehicle",
+            "confidence": 0.74
+          },
+          {
+            "bbox": [
+              1737,
+              552,
+              1830,
+              586
+            ],
+            "label": "the red vehicle",
+            "confidence": 0.278
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            519,
+            462,
+            679,
+            625
+          ],
+          "label": "the sculpture",
+          "confidence": 0.595,
+          "area_ratio": 0.007727407407407408
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              519,
+              462,
+              679,
+              625
+            ],
+            "label": "the sculpture",
+            "confidence": 0.595
+          },
+          {
+            "bbox": [
+              511,
+              459,
+              723,
+              728
+            ],
+            "label": "the sculpture",
+            "confidence": 0.223
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the red vehicle 在 the sculpture 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1772.5,
+            1091.0
+          ],
+          "center_b": [
+            599.0,
+            543.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.5215555555555556
+    }
+  },
+  {
+    "question_id": "174",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the slide on the left or right side of the life buoy?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the slide",
+      "query_b": "the life buoy",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1110,
+            689,
+            1389,
+            846
+          ],
+          "label": "the slide",
+          "confidence": 0.492,
+          "area_ratio": 0.014601
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1110,
+              689,
+              1389,
+              846
+            ],
+            "label": "the slide",
+            "confidence": 0.492
+          },
+          {
+            "bbox": [
+              503,
+              808,
+              649,
+              878
+            ],
+            "label": "the slide",
+            "confidence": 0.285
+          },
+          {
+            "bbox": [
+              394,
+              816,
+              477,
+              869
+            ],
+            "label": "the slide",
+            "confidence": 0.276
+          },
+          {
+            "bbox": [
+              201,
+              811,
+              291,
+              869
+            ],
+            "label": "the slide",
+            "confidence": 0.27
+          },
+          {
+            "bbox": [
+              131,
+              811,
+              255,
+              853
+            ],
+            "label": "the slide",
+            "confidence": 0.252
+          },
+          {
+            "bbox": [
+              300,
+              809,
+              363,
+              867
+            ],
+            "label": "the slide",
+            "confidence": 0.217
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            393,
+            819,
+            478,
+            869
+          ],
+          "label": "the life buoy",
+          "confidence": 0.441,
+          "area_ratio": 0.0014166666666666668
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              393,
+              819,
+              478,
+              869
+            ],
+            "label": "the life buoy",
+            "confidence": 0.441
+          },
+          {
+            "bbox": [
+              299,
+              810,
+              363,
+              867
+            ],
+            "label": "the life buoy",
+            "confidence": 0.402
+          },
+          {
+            "bbox": [
+              202,
+              811,
+              291,
+              868
+            ],
+            "label": "the life buoy",
+            "confidence": 0.312
+          },
+          {
+            "bbox": [
+              400,
+              737,
+              431,
+              769
+            ],
+            "label": "the life buoy",
+            "confidence": 0.336
+          },
+          {
+            "bbox": [
+              413,
+              739,
+              431,
+              768
+            ],
+            "label": "the life buoy",
+            "confidence": 0.298
+          },
+          {
+            "bbox": [
+              400,
+              740,
+              415,
+              765
+            ],
+            "label": "the life buoy",
+            "confidence": 0.227
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the slide 在 the life buoy 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1249.5,
+            767.5
+          ],
+          "center_b": [
+            435.5,
+            844.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.407
+    }
+  },
+  {
+    "question_id": "175",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the green surfboard on the left or right side of the purple umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the green surfboard",
+      "query_b": "the purple umbrella",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            577,
+            553,
+            609,
+            576
+          ],
+          "label": "the green surfboard",
+          "confidence": 0.427,
+          "area_ratio": 0.00021797719532059824
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              577,
+              553,
+              609,
+              576
+            ],
+            "label": "the green surfboard",
+            "confidence": 0.427
+          },
+          {
+            "bbox": [
+              1076,
+              874,
+              1126,
+              917
+            ],
+            "label": "the green surfboard",
+            "confidence": 0.215
+          },
+          {
+            "bbox": [
+              610,
+              389,
+              2044,
+              751
+            ],
+            "label": "the green surfboard",
+            "confidence": 0.227
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1591,
+            711,
+            1649,
+            737
+          ],
+          "label": "the purple umbrella",
+          "confidence": 0.381,
+          "area_ratio": 0.0004466163186731823
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1591,
+              711,
+              1649,
+              737
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.381
+          },
+          {
+            "bbox": [
+              1740,
+              891,
+              2045,
+              1056
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.295
+          },
+          {
+            "bbox": [
+              1687,
+              811,
+              1964,
+              911
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.253
+          },
+          {
+            "bbox": [
+              1318,
+              754,
+              1549,
+              853
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.237
+          },
+          {
+            "bbox": [
+              136,
+              707,
+              388,
+              857
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.218
+          },
+          {
+            "bbox": [
+              45,
+              504,
+              2039,
+              1112
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.339
+          },
+          {
+            "bbox": [
+              720,
+              767,
+              969,
+              944
+            ],
+            "label": "the purple umbrella",
+            "confidence": 0.216
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the green surfboard 在 the purple umbrella 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            593.0,
+            564.5
+          ],
+          "center_b": [
+            1620.0,
+            724.0
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.45624167036872504
+    }
+  },
+  {
+    "question_id": "176",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the broom on the left or right side of the folded chair?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the broom",
+      "query_b": "the folded chair",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            615,
+            624,
+            659,
+            880
+          ],
+          "label": "the broom",
+          "confidence": 0.376,
+          "area_ratio": 0.0033374814814814816
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              615,
+              624,
+              659,
+              880
+            ],
+            "label": "the broom",
+            "confidence": 0.376
+          },
+          {
+            "bbox": [
+              614,
+              540,
+              660,
+              881
+            ],
+            "label": "the broom",
+            "confidence": 0.303
+          },
+          {
+            "bbox": [
+              615,
+              695,
+              658,
+              881
+            ],
+            "label": "the broom",
+            "confidence": 0.278
+          },
+          {
+            "bbox": [
+              614,
+              318,
+              668,
+              882
+            ],
+            "label": "the broom",
+            "confidence": 0.235
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            645,
+            654,
+            774,
+            884
+          ],
+          "label": "the folded chair",
+          "confidence": 0.607,
+          "area_ratio": 0.00879111111111111
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              645,
+              654,
+              774,
+              884
+            ],
+            "label": "the folded chair",
+            "confidence": 0.607
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the broom 在 the folded chair 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            637.0,
+            752.0
+          ],
+          "center_b": [
+            709.5,
+            769.0
+          ]
+        }
+      },
+      "iou": 0.08377018797987822,
+      "center_gap_ratio": 0.03222222222222222
+    }
+  },
+  {
+    "question_id": "177",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the soccer ball on the left or right side of the long bench?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the soccer ball",
+      "query_b": "the long bench",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            341,
+            390,
+            372,
+            423
+          ],
+          "label": "the soccer ball",
+          "confidence": 0.412,
+          "area_ratio": 0.0002557180352455943
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              341,
+              390,
+              372,
+              423
+            ],
+            "label": "the soccer ball",
+            "confidence": 0.412
+          },
+          {
+            "bbox": [
+              1749,
+              664,
+              1767,
+              690
+            ],
+            "label": "the soccer ball",
+            "confidence": 0.269
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            1059,
+            724,
+            1884,
+            957
+          ],
+          "label": "the long bench",
+          "confidence": 0.724,
+          "area_ratio": 0.048050243719535056
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1059,
+              724,
+              1884,
+              957
+            ],
+            "label": "the long bench",
+            "confidence": 0.724
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the soccer ball 在 the long bench 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            356.5,
+            406.5
+          ],
+          "center_b": [
+            1471.5,
+            840.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.41807274090738655
+    }
+  },
+  {
+    "question_id": "179",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the bucket on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "A",
+      "relation": "right",
+      "query_a": "the bucket",
+      "query_b": "the cyclist",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            1461,
+            693,
+            1499,
+            740
+          ],
+          "label": "the bucket",
+          "confidence": 0.683,
+          "area_ratio": 0.0004466116529132283
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              1461,
+              693,
+              1499,
+              740
+            ],
+            "label": "the bucket",
+            "confidence": 0.683
+          },
+          {
+            "bbox": [
+              465,
+              853,
+              510,
+              932
+            ],
+            "label": "the bucket",
+            "confidence": 0.21
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            21,
+            695,
+            634,
+            1112
+          ],
+          "label": "the cyclist",
+          "confidence": 0.408,
+          "area_ratio": 0.06392123030757689
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              21,
+              695,
+              634,
+              1112
+            ],
+            "label": "the cyclist",
+            "confidence": 0.408
+          },
+          {
+            "bbox": [
+              669,
+              683,
+              698,
+              742
+            ],
+            "label": "the cyclist",
+            "confidence": 0.323
+          },
+          {
+            "bbox": [
+              144,
+              768,
+              423,
+              933
+            ],
+            "label": "the cyclist",
+            "confidence": 0.25
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the bucket 在 the cyclist 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            1480.0,
+            716.5
+          ],
+          "center_b": [
+            327.5,
+            903.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.4322955738934734
+    }
+  },
+  {
+    "question_id": "181",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the red balloon above or below the white balloon?\n(A) below\n(B) above\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "parse_failed"
+    }
+  },
+  {
+    "question_id": "182",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Which one is closer to the camera, the black vehicle or the silver vehicle?\n(A) black vehicle\n(B) silver vehicle\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "parse_failed"
+    }
+  },
+  {
+    "question_id": "183",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Which one is closer to the camera, the water bottle or the vehicle?\n(A) water bottle\n(B) vehicle\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "A",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "parse_failed"
+    }
+  },
+  {
+    "question_id": "186",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "question": "Is the blue mask on the left or right side of the black mask?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": true,
+    "status": "BOTH_OK",
+    "tool_accepted": false,
+    "tool_info": {
+      "accepted": false,
+      "reason": "bbox_overlap:0.942",
+      "query_a": "the blue mask",
+      "query_b": "the black mask",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            644,
+            346,
+            703,
+            441
+          ],
+          "label": "the blue mask",
+          "confidence": 0.854,
+          "area_ratio": 0.0016607407407407408
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              644,
+              346,
+              703,
+              441
+            ],
+            "label": "the blue mask",
+            "confidence": 0.854
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            642,
+            345,
+            704,
+            441
+          ],
+          "label": "the black mask",
+          "confidence": 0.643,
+          "area_ratio": 0.0017635555555555555
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              642,
+              345,
+              704,
+              441
+            ],
+            "label": "the black mask",
+            "confidence": 0.643
+          },
+          {
+            "bbox": [
+              1328,
+              377,
+              1371,
+              421
+            ],
+            "label": "the black mask",
+            "confidence": 0.238
+          }
+        ]
+      },
+      "iou": 0.9417002688172043
+    }
+  },
+  {
+    "question_id": "187",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the street lamp on the left or right side of the blue van?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "right",
+      "query_a": "the street lamp",
+      "query_b": "the blue van",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            847,
+            728,
+            869,
+            908
+          ],
+          "label": "the street lamp",
+          "confidence": 0.763,
+          "area_ratio": 0.0011733333333333333
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              847,
+              728,
+              869,
+              908
+            ],
+            "label": "the street lamp",
+            "confidence": 0.763
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            70,
+            888,
+            204,
+            961
+          ],
+          "label": "the blue van",
+          "confidence": 0.789,
+          "area_ratio": 0.00289837037037037
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              70,
+              888,
+              204,
+              961
+            ],
+            "label": "the blue van",
+            "confidence": 0.789
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the street lamp 在 the blue van 右边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            858.0,
+            818.0
+          ],
+          "center_b": [
+            137.0,
+            924.5
+          ]
+        }
+      },
+      "iou": 0.0,
+      "center_gap_ratio": 0.3204444444444444
+    }
+  },
+  {
+    "question_id": "190",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "question": "Is the white chair on the left or right side of the street?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "final_pred": "B",
+    "final_correct": false,
+    "status": "HURT",
+    "tool_accepted": true,
+    "tool_info": {
+      "accepted": true,
+      "reason": "ok",
+      "prediction": "B",
+      "relation": "left",
+      "query_a": "the white chair",
+      "query_b": "the street",
+      "det_a": {
+        "selected": {
+          "bbox": [
+            809,
+            953,
+            849,
+            1023
+          ],
+          "label": "the white chair",
+          "confidence": 0.384,
+          "area_ratio": 0.0007662835249042146
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              809,
+              953,
+              849,
+              1023
+            ],
+            "label": "the white chair",
+            "confidence": 0.384
+          },
+          {
+            "bbox": [
+              1604,
+              993,
+              1670,
+              1090
+            ],
+            "label": "the white chair",
+            "confidence": 0.318
+          },
+          {
+            "bbox": [
+              904,
+              943,
+              950,
+              997
+            ],
+            "label": "the white chair",
+            "confidence": 0.214
+          },
+          {
+            "bbox": [
+              1512,
+              968,
+              1610,
+              1066
+            ],
+            "label": "the white chair",
+            "confidence": 0.209
+          },
+          {
+            "bbox": [
+              1603,
+              946,
+              1672,
+              1090
+            ],
+            "label": "the white chair",
+            "confidence": 0.237
+          }
+        ]
+      },
+      "det_b": {
+        "selected": {
+          "bbox": [
+            4,
+            936,
+            2040,
+            1258
+          ],
+          "label": "the street",
+          "confidence": 0.416,
+          "area_ratio": 0.1794176245210728
+        },
+        "reason": "ok",
+        "raw": [
+          {
+            "bbox": [
+              4,
+              936,
+              2040,
+              1258
+            ],
+            "label": "the street",
+            "confidence": 0.416
+          },
+          {
+            "bbox": [
+              4,
+              941,
+              1311,
+              1258
+            ],
+            "label": "the street",
+            "confidence": 0.392
+          }
+        ]
+      },
+      "compare": {
+        "result": {
+          "left_right": "the white chair 在 the street 左边"
+        },
+        "confidence": 1.0,
+        "debug": {
+          "center_a": [
+            829.0,
+            988.0
+          ],
+          "center_b": [
+            1022.0,
+            1097.0
+          ]
+        }
+      },
+      "iou": 0.004270949004868882,
+      "center_gap_ratio": 0.07922824302134647
+    }
+  }
+]

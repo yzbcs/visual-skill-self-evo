@@ -1,0 +1,1 @@
+Strip of paper folded three times. Each fold creates a symmetric angle. Given α = 70° at the fold vertex, find β. Each fold reflects the angle, so after 3 folds the angle relationship involves the reflection pattern.

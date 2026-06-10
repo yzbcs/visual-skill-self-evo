@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "How many people are in the oil painting?\n(A) 4 people\n(B) 0 people\n(C) 2 people\n(D) 1 person",
+    "secondary": "",
+    "attribute": "unknown"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      6
+    ],
+    "confidence": "high",
+    "reason": "The oil painting is located in tile T6, and it clearly depicts two figures (a person holding a child), matching option (C)."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows an indoor scene with a window, pipes, and furniture, but no oil painting is visible. Therefore, the target object (the oil painting) and the people within it cannot be identified in this crop."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

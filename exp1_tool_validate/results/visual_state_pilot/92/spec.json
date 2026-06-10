@@ -1,0 +1,93 @@
+{
+  "title": "Mouse and Cheese Path Problem",
+  "primitives": [
+    {
+      "type": "box",
+      "id": "grid",
+      "x": 150,
+      "y": 150,
+      "w": 450,
+      "h": 450,
+      "label": "3x3 grid"
+    },
+    {
+      "type": "polygon",
+      "id": "mouse",
+      "points": [
+        {
+          "x": 225,
+          "y": 225
+        },
+        {
+          "x": 275,
+          "y": 225
+        },
+        {
+          "x": 250,
+          "y": 200
+        },
+        {
+          "x": 225,
+          "y": 225
+        }
+      ],
+      "label": "mouse",
+      "fill": "none"
+    },
+    {
+      "type": "polygon",
+      "id": "cheese",
+      "points": [
+        {
+          "x": 600,
+          "y": 600
+        },
+        {
+          "x": 675,
+          "y": 575
+        },
+        {
+          "x": 650,
+          "y": 650
+        },
+        {
+          "x": 600,
+          "y": 600
+        }
+      ],
+      "label": "cheese",
+      "fill": "none"
+    },
+    {
+      "type": "arrow",
+      "id": "right-arrow",
+      "from_id": "start",
+      "to_id": "end-right",
+      "label": "right"
+    },
+    {
+      "type": "point",
+      "id": "start",
+      "x": 250,
+      "y": 250
+    },
+    {
+      "type": "point",
+      "id": "end-right",
+      "x": 350,
+      "y": 250
+    },
+    {
+      "type": "point",
+      "id": "end-down",
+      "x": 250,
+      "y": 350
+    },
+    {
+      "type": "point",
+      "id": "cheese-pos",
+      "x": 625,
+      "y": 625
+    }
+  ]
+}

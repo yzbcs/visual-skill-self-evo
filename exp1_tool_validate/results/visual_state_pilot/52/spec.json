@@ -1,0 +1,160 @@
+{
+  "title": "Labyrinth with Points and Paths",
+  "primitives": [
+    {
+      "type": "point",
+      "id": "O",
+      "x": 400,
+      "y": 390,
+      "label": "O"
+    },
+    {
+      "type": "point",
+      "id": "A",
+      "x": 180,
+      "y": 620,
+      "label": "A"
+    },
+    {
+      "type": "point",
+      "id": "B",
+      "x": 650,
+      "y": 600,
+      "label": "B"
+    },
+    {
+      "type": "point",
+      "id": "C",
+      "x": 400,
+      "y": 150,
+      "label": "C"
+    },
+    {
+      "type": "point",
+      "id": "D",
+      "x": 320,
+      "y": 600,
+      "label": "D"
+    },
+    {
+      "type": "point",
+      "id": "E",
+      "x": 500,
+      "y": 520,
+      "label": "E"
+    },
+    {
+      "type": "line",
+      "id": "outer_circle",
+      "points": [
+        {
+          "x": 70,
+          "y": 400
+        },
+        {
+          "x": 730,
+          "y": 400
+        },
+        {
+          "x": 70,
+          "y": 400
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "inner_circle",
+      "points": [
+        {
+          "x": 300,
+          "y": 400
+        },
+        {
+          "x": 500,
+          "y": 400
+        },
+        {
+          "x": 300,
+          "y": 400
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "path_O_to_E",
+      "points": [
+        {
+          "x": 400,
+          "y": 390
+        },
+        {
+          "x": 500,
+          "y": 450
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "path_E_to_B",
+      "points": [
+        {
+          "x": 500,
+          "y": 450
+        },
+        {
+          "x": 650,
+          "y": 550
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "path_E_to_D",
+      "points": [
+        {
+          "x": 500,
+          "y": 450
+        },
+        {
+          "x": 320,
+          "y": 550
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "path_A_to_outer",
+      "points": [
+        {
+          "x": 180,
+          "y": 620
+        },
+        {
+          "x": 100,
+          "y": 500
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "path_C_to_outer",
+      "points": [
+        {
+          "x": 400,
+          "y": 150
+        },
+        {
+          "x": 600,
+          "y": 100
+        }
+      ],
+      "style": "solid"
+    }
+  ]
+}

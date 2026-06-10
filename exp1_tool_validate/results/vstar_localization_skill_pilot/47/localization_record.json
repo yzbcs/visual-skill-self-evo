@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "f",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      2
+    ],
+    "confidence": "high",
+    "reason": "The letter 'f' is clearly visible in the 'First Canadian Place' sign located in the top-center tile (T2)."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows a sign for 'First Canadian Place' and does not contain a fire hydrant at all."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

@@ -1,0 +1,1 @@
+Girl figure composed of triangle shapes. Each triangle has 3 straight sides. Check: head, hair, bow, dress top, dress bottom, arms, legs for triangles. Count ALL distinct triangles including overlapping ones.

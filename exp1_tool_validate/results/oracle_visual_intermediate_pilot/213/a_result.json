@@ -1,0 +1,1 @@
+{"answer": "D", "raw": "ANSWER: D  \nThe shaded region is a quadrilateral formed by intersections of lines from vertices to midpoints/other vertices. Using coordinate geometry: place A(0,0), B(1,0), C(1,1), D(0,1), M(0.5,0). Lines: AC (y=x), BD (y=1\u2212x), DM (from (0,1) to (0.5,0): y = \u22122x + 1), and CM (from (1,1) to (0.5,0):", "correct": true}

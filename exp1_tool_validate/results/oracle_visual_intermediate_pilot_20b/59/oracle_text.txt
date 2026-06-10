@@ -1,0 +1,1 @@
+Cube shown in two orientations. Six faces with distinct patterns visible. Position 1 shows front+top+right faces. Position 2 shows front+top+left faces. Adjacent faces known → opposite face deducible by elimination.

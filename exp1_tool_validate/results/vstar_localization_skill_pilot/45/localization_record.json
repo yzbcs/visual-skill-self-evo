@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "h",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      9
+    ],
+    "confidence": "high",
+    "reason": "a blue sign with the letter 'h' is clearly visible in the bottom-right tile (T9)."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The handbag is not visible in the cropped image. Only a grassy area, a blue sign, and part of a pathway are shown."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

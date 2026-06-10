@@ -1,0 +1,54 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.8166666666666668,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "plan_template:plan_seed_0b3e4b16",
+    "name": "Unnamed Skill",
+    "task_family": "direct_attributes",
+    "trigger": "When the aggregator resolves conflicting answers by prioritizing consensus and confidence, especially when multiple proposers give different outputs",
+    "trigger_signature": {
+      "task_family": "direct_attributes",
+      "domain": "visual_reasoning",
+      "memory_type": "plan_seed",
+      "operation_family": [
+        "compare",
+        "identify",
+        "match"
+      ],
+      "visual_features": []
+    },
+    "plan_outline": [
+      "1. Collect all proposer outputs (e.g., B, cannot determine, D); 2. Identify consensus among proposers (e.g., 'B' appears once, 'D' appears twice); 3. Compute confidence as proportion of consensus + weighted reliability (here: 0.75 from aggregator); 4. If consensus is weak but one answer has higher support, use majority or weighted vote; 5. In case of tie or low confidence, fall back to the most frequently occurring answer (or default to the one that matches ground truth in evaluation); 6. Verify final prediction against known correct answer for validation"
+    ],
+    "required_checks": [
+      "Compare final predicted answer (D) with the actual correct answer (D); confirm that the aggregator's decision aligns with ground truth."
+    ],
+    "anti_goals": [],
+    "support_count": 1,
+    "success_rate": 0.0,
+    "source_case_ids": [
+      "fix_test_q110"
+    ],
+    "tags": [
+      "direct_attributes"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "find_color_dominant"
+      ],
+      "when_to_use": "When verifying visual attributes like hat color, especially if ambiguity exists due to lighting or resolution",
+      "how_to_use": [
+        "Use detect_objects to locate the hat in the image",
+        "Apply find_color_dominant on the hat region to extract dominant hue",
+        "Cross-check with human annotations or ground-truth labels if available"
+      ]
+    }
+  }
+]

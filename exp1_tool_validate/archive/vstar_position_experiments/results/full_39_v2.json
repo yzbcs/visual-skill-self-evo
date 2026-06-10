@@ -1,0 +1,682 @@
+[
+  {
+    "question_id": "4",
+    "category": "direct_attributes",
+    "question": "What is the pose of the woman with yellow backpack?\n(A) walking\n(B) running\n(C) squatting\n(D) standing\nAnswer with the o",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "pose",
+      "target": "the woman with yellow backpack"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 2 object(s) for \"the woman with yellow backpack\"\n  * the the woman bbox=[1234, 199, 1327, 412] conf=0.74\n  * yellow backpack bbox=[1269, 306, 1326, 383] conf=0.24\nBest detection at bbox [1234, 199, 1327, 412] (confidence: 0.74)",
+    "tool_elapsed": 27.4
+  },
+  {
+    "question_id": "15",
+    "category": "direct_attributes",
+    "question": "What is the color of the suitcase?\n(A) red\n(B) gray\n(C) black\n(D) brown\nAnswer with the option's letter from the given c",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the suitcase"
+    },
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "enhanced_pred": "D",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 6 object(s) for \"the suitcase\"\n  * the the suitcase bbox=[1308, 1047, 1344, 1116] conf=0.27\n  * the the suitcase bbox=[1309, 1098, 1326, 1117] conf=0.23\n  * the the suitcase bbox=[1309, 1085, 1381, 1119] conf=0.27\nDominant color in detected region: red (RGB: {'R': 116, 'G': 108, 'B': 92}, Hex: #746C5C)",
+    "tool_elapsed": 2.2
+  },
+  {
+    "question_id": "18",
+    "category": "direct_attributes",
+    "question": "What is the material of the stool?\n(A) bamboo\n(B) steel\n(C) plastic\n(D) wood\nAnswer with the option's letter from the gi",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "material",
+      "target": "the stool"
+    },
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "enhanced_pred": "D",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 8 object(s) for \"the stool\"\n  * the the stool bbox=[564, 1117, 664, 1202] conf=0.26\n  * the the stool bbox=[1724, 833, 1816, 893] conf=0.26\n  * the the stool bbox=[352, 471, 1284, 1380] conf=0.24\nBest detection at bbox [352, 471, 1284, 1380] (confidence: 0.24)",
+    "tool_elapsed": 1.8
+  },
+  {
+    "question_id": "23",
+    "category": "direct_attributes",
+    "question": "What is the color of the pink-haired woman's handbag?\n(A) brown\n(B) white\n(C) red\n(D) pink\nAnswer with the option's lett",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "color",
+      "target": "the pink-haired woman's handbag"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 2 object(s) for \"the pink-haired woman's handbag\"\n  * the the pink - haired woman handbag bbox=[1130, 1063, 1162, 1115] conf=0.35\n  * the the pink - haired woman handbag bbox=[1129, 1046, 1189, 1122] conf=0.44\nDominant color in detected region: red (RGB: {'R': 128, 'G': 108, 'B': 111}, Hex: #806C6F)",
+    "tool_elapsed": 1.6
+  },
+  {
+    "question_id": "25",
+    "category": "direct_attributes",
+    "question": "What is the color of the bicycle?\n(A) black\n(B) red\n(C) white\n(D) yellow\nAnswer with the option's letter from the given ",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the bicycle"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 7 object(s) for \"the bicycle\"\n  * the the bicycle bbox=[621, 919, 723, 987] conf=0.28\n  * the the bicycle bbox=[1746, 858, 1776, 911] conf=0.24\n  * the the bicycle bbox=[1930, 864, 2025, 916] conf=0.28\nDominant color in detected region: red (RGB: {'R': 131, 'G': 103, 'B': 97}, Hex: #836761)",
+    "tool_elapsed": 2.0
+  },
+  {
+    "question_id": "31",
+    "category": "direct_attributes",
+    "question": "What is the color of the telephone?\n(A) green\n(B) white\n(C) orange\n(D) blue\nAnswer with the option's letter from the giv",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "color",
+      "target": "the telephone"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 2 object(s) for \"the telephone\"\n  * the the telephone bbox=[440, 929, 494, 1235] conf=0.29\n  * the the telephone bbox=[440, 931, 494, 981] conf=0.23\nDominant color in detected region: red (RGB: {'R': 101, 'G': 102, 'B': 106}, Hex: #65666A)",
+    "tool_elapsed": 2.0
+  },
+  {
+    "question_id": "34",
+    "category": "direct_attributes",
+    "question": "What is the color of the helmet?\n(A) green\n(B) blue\n(C) red\n(D) white\nAnswer with the option's letter from the given cho",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "color",
+      "target": "the helmet"
+    },
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the helmet\"\n  * the the helmet bbox=[1780, 933, 1982, 989] conf=0.21\n  * the the helmet bbox=[903, 259, 2046, 959] conf=0.26\n  * the the helmet bbox=[1194, 259, 2045, 584] conf=0.21\nDominant color in detected region: red (RGB: {'R': 153, 'G': 140, 'B': 122}, Hex: #998C7A)",
+    "tool_elapsed": 2.0
+  },
+  {
+    "question_id": "37",
+    "category": "direct_attributes",
+    "question": "What is the color of the clock?\n(A) black\n(B) yellow\n(C) green\n(D) red\nAnswer with the option's letter from the given ch",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "color",
+      "target": "the clock"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "D",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 4 object(s) for \"the clock\"\n  * the the clock bbox=[678, 798, 949, 1126] conf=0.30\n  * the the clock bbox=[1194, 555, 1256, 634] conf=0.27\n  * the the clock bbox=[1145, 544, 1205, 632] conf=0.22\nDominant color in detected region: red (RGB: {'R': 114, 'G': 102, 'B': 77}, Hex: #72664D)",
+    "tool_elapsed": 2.1
+  },
+  {
+    "question_id": "44",
+    "category": "direct_attributes",
+    "question": "What is the color of the toothbrush?\n(A) green\n(B) blue\n(C) yellow\n(D) red\nAnswer with the option's letter from the give",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the toothbrush"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "D",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 1 object(s) for \"the toothbrush\"\n  * the the toothbrush bbox=[1006, 576, 1018, 602] conf=0.23\nDominant color in detected region: red (RGB: {'R': 188, 'G': 182, 'B': 168}, Hex: #BCB6A8)",
+    "tool_elapsed": 2.1
+  },
+  {
+    "question_id": "45",
+    "category": "direct_attributes",
+    "question": "What is the color of the handbag?\n(A) brown\n(B) black\n(C) red\n(D) white\nAnswer with the option's letter from the given c",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the handbag"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the handbag\"\n  * the the handbag bbox=[1608, 884, 1628, 904] conf=0.29\n  * the the handbag bbox=[1592, 871, 1611, 895] conf=0.38\n  * the the handbag bbox=[1625, 846, 1642, 885] conf=0.25\nDominant color in detected region: red (RGB: {'R': 99, 'G': 85, 'B': 75}, Hex: #63554B)",
+    "tool_elapsed": 2.2
+  },
+  {
+    "question_id": "51",
+    "category": "direct_attributes",
+    "question": "What is the color of the helmet?\n(A) red\n(B) yellow\n(C) white\n(D) blue\nAnswer with the option's letter from the given ch",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "color",
+      "target": "the helmet"
+    },
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 2 object(s) for \"the helmet\"\n  * the the helmet bbox=[775, 842, 1716, 1128] conf=0.65\n  * the the helmet bbox=[1032, 969, 1057, 1004] conf=0.28\nDominant color in detected region: red (RGB: {'R': 123, 'G': 131, 'B': 108}, Hex: #7B836C)",
+    "tool_elapsed": 1.9
+  },
+  {
+    "question_id": "57",
+    "category": "direct_attributes",
+    "question": "What is the color of the bicycle?\n(A) yellow\n(B) white\n(C) red\n(D) black\nAnswer with the option's letter from the given ",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "color",
+      "target": "the bicycle"
+    },
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 5 object(s) for \"the bicycle\"\n  * the the bicycle bbox=[1119, 1236, 1146, 1300] conf=0.43\n  * the the bicycle bbox=[1076, 1205, 1112, 1265] conf=0.33\n  * the the bicycle bbox=[1053, 1205, 1080, 1263] conf=0.33\nDominant color in detected region: red (RGB: {'R': 126, 'G': 97, 'B': 70}, Hex: #7E6146)",
+    "tool_elapsed": 0.3
+  },
+  {
+    "question_id": "58",
+    "category": "direct_attributes",
+    "question": "What is the color of the flag?\n(A) red and yellow\n(B) blue and yellow\n(C) blue and red\n(D) green and white\nAnswer with t",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "color",
+      "target": "the flag"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_summary": "Detected 6 object(s) for \"the flag\"\n  * the the flag bbox=[1858, 1068, 1925, 1204] conf=0.29\n  * the the flag bbox=[973, 810, 1049, 977] conf=0.30\n  * the the flag bbox=[971, 808, 1050, 1044] conf=0.22\nDominant color in detected region: red (RGB: {'R': 121, 'G': 136, 'B': 76}, Hex: #79884C)",
+    "tool_elapsed": 1.8
+  },
+  {
+    "question_id": "69",
+    "category": "direct_attributes",
+    "question": "How many people are in the oil painting?\n(A) 4 people\n(B) 0 people\n(C) 2 people\n(D) 1 person\nAnswer with the option's le",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "count",
+      "target": "people are in the oil painting"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Count result: 12 (total detected: 12)",
+    "tool_elapsed": 2.5
+  },
+  {
+    "question_id": "72",
+    "category": "direct_attributes",
+    "question": "What is the color of the woman's dress?\n(A) pink\n(B) red\n(C) black\n(D) white\nAnswer with the option's letter from the gi",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "color",
+      "target": "the woman's dress"
+    },
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 4 object(s) for \"the woman's dress\"\n  * the the woman bbox=[1553, 1326, 1592, 1407] conf=0.26\n  * the the woman bbox=[1551, 1317, 1594, 1410] conf=0.57\n  * dress bbox=[1555, 1333, 1590, 1388] conf=0.39\nDominant color in detected region: red (RGB: {'R': 118, 'G': 91, 'B': 77}, Hex: #765B4D)",
+    "tool_elapsed": 1.8
+  },
+  {
+    "question_id": "77",
+    "category": "direct_attributes",
+    "question": "What is the color of the baby carriage?\n(A) red\n(B) blue\n(C) black\n(D) green\nAnswer with the option's letter from the gi",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "color",
+      "target": "the baby carriage"
+    },
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_summary": "Detected 5 object(s) for \"the baby carriage\"\n  * the the baby carriage bbox=[695, 851, 1176, 1167] conf=0.30\n  * the the baby carriage bbox=[700, 1013, 1035, 1165] conf=0.33\n  * the the baby carriage bbox=[697, 992, 1173, 1167] conf=0.29\nDominant color in detected region: red (RGB: {'R': 101, 'G': 91, 'B': 75}, Hex: #655B4B)",
+    "tool_elapsed": 1.8
+  },
+  {
+    "question_id": "78",
+    "category": "direct_attributes",
+    "question": "What is the color of the watch?\n(A) blue\n(B) silver\n(C) white\n(D) black\nAnswer with the option's letter from the given c",
+    "ground_truth": "C",
+    "parsed": {
+      "type": "color",
+      "target": "the watch"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "D",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the watch\"\n  * the the watch bbox=[446, 809, 465, 840] conf=0.45\n  * the the watch bbox=[439, 803, 473, 847] conf=0.25\n  * the the watch bbox=[425, 187, 2039, 1345] conf=0.29\nDominant color in detected region: red (RGB: {'R': 188, 'G': 153, 'B': 150}, Hex: #BC9996)",
+    "tool_elapsed": 2.2
+  },
+  {
+    "question_id": "80",
+    "category": "direct_attributes",
+    "question": "What is the color of the flute?\n(A) black\n(B) white\n(C) yellow\n(D) silver\nAnswer with the option's letter from the given",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "color",
+      "target": "the flute"
+    },
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 2 object(s) for \"the flute\"\n  * the the flute bbox=[1350, 1047, 1444, 1314] conf=0.33\n  * the the flute bbox=[1366, 1075, 1412, 1289] conf=0.31\nDominant color in detected region: red (RGB: {'R': 137, 'G': 130, 'B': 120}, Hex: #898278)",
+    "tool_elapsed": 2.1
+  },
+  {
+    "question_id": "81",
+    "category": "direct_attributes",
+    "question": "What is the color of the flag?\n(A) red\n(B) yellow\n(C) white\n(D) blue\nAnswer with the option's letter from the given choi",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "color",
+      "target": "the flag"
+    },
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 2 object(s) for \"the flag\"\n  * the the flag bbox=[8, 692, 109, 731] conf=0.24\n  * the the flag bbox=[3, 233, 2013, 603] conf=0.23\nDominant color in detected region: red (RGB: {'R': 138, 'G': 150, 'B': 152}, Hex: #8A9698)",
+    "tool_elapsed": 2.2
+  },
+  {
+    "question_id": "82",
+    "category": "direct_attributes",
+    "question": "What is the color of the soda can?\n(A) silver\n(B) red\n(C) white\n(D) green\nAnswer with the option's letter from the given",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the soda can"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the soda can\"\n  * the the soda bbox=[187, 1091, 238, 1166] conf=0.36\n  * the the soda bbox=[150, 1139, 178, 1168] conf=0.27\n  * the the soda bbox=[1082, 547, 1136, 605] conf=0.26\nDominant color in detected region: red (RGB: {'R': 59, 'G': 53, 'B': 55}, Hex: #3B3537)",
+    "tool_elapsed": 2.1
+  },
+  {
+    "question_id": "99",
+    "category": "direct_attributes",
+    "question": "What is the color of the dog?\n(A) gray\n(B) yellow\n(C) brown\n(D) black and white\nAnswer with the option's letter from the",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the dog"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the dog\"\n  * the the dog bbox=[213, 778, 253, 819] conf=0.35\n  * the the dog bbox=[275, 787, 305, 823] conf=0.25\n  * the the dog bbox=[1349, 1000, 1424, 1079] conf=0.24\nDominant color in detected region: red (RGB: {'R': 135, 'G': 111, 'B': 101}, Hex: #876F65)",
+    "tool_elapsed": 4.4
+  },
+  {
+    "question_id": "110",
+    "category": "direct_attributes",
+    "question": "What is the color of the hat?\n(A) black\n(B) pink\n(C) yellow\n(D) white\nAnswer with the option's letter from the given cho",
+    "ground_truth": "D",
+    "parsed": {
+      "type": "color",
+      "target": "the hat"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the hat\"\n  * the the hat bbox=[576, 1297, 597, 1313] conf=0.45\n  * the the hat bbox=[802, 1236, 819, 1248] conf=0.24\n  * the the hat bbox=[564, 1297, 597, 1325] conf=0.20\nDominant color in detected region: red (RGB: {'R': 168, 'G': 142, 'B': 130}, Hex: #A88E82)",
+    "tool_elapsed": 2.1
+  },
+  {
+    "question_id": "120",
+    "category": "relative_position",
+    "question": "Is the baby stroller on the left or right side of the person in orange?\n(A) left\n(B) right\nAnswer with the option's lett",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the baby stroller",
+      "target_b": "the person in orange"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 4 object(s) for \"the baby stroller\"\n  * the the baby stroller bbox=[545, 805, 584, 869] conf=0.48\n  * the the baby stroller bbox=[574, 776, 618, 809] conf=0.28\n  * the the baby stroller bbox=[360, 764, 403, 802] conf=0.38\nDetected 3 object(s) for \"the person in orange\"\n  * the the person bbox=[538, 801, 583, 875] conf=0.42\n  * the the person bbox=[1286, 789, 1340, 860] conf=0.35\n  * the the person bbox=[362, 755, 409, 808] conf=0.29\nPosition: the baby stroller 在 the person in orange 右边",
+    "tool_elapsed": 3.5
+  },
+  {
+    "question_id": "130",
+    "category": "relative_position",
+    "question": "Is the wristband on the left or right side of the dog?\n(A) right\n(B) left\nAnswer with the option's letter from the given",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the wristband",
+      "target_b": "the dog"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 2 object(s) for \"the wristband\"\n  * the the wristband bbox=[115, 915, 132, 939] conf=0.51\n  * the the wrist bbox=[586, 837, 752, 1270] conf=0.20\nDetected 4 object(s) for \"the dog\"\n  * the the dog bbox=[614, 1200, 700, 1255] conf=0.37\n  * the the dog bbox=[613, 1200, 778, 1283] conf=0.28\n  * the the dog bbox=[584, 835, 753, 1262] conf=0.25\nPosition: the wristband 在 the dog 左边",
+    "tool_elapsed": 3.3
+  },
+  {
+    "question_id": "132",
+    "category": "relative_position",
+    "question": "Is the soccer ball on the left or right side of the water dispenser?\n(A) left\n(B) right\nAnswer with the option's letter ",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the soccer ball",
+      "target_b": "the water dispenser"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 1 object(s) for \"the soccer ball\"\n  * the the soccer ball bbox=[1218, 854, 1236, 873] conf=0.63\nDetected 2 object(s) for \"the water dispenser\"\n  * the the water dispenser bbox=[304, 1085, 350, 1108] conf=0.29\n  * the the water dispenser bbox=[42, 738, 367, 1125] conf=0.23\nPosition: the soccer ball 在 the water dispenser 右边",
+    "tool_elapsed": 3.3
+  },
+  {
+    "question_id": "135",
+    "category": "relative_position",
+    "question": "Is the person with white trousers on the left or right side of the person in blue?\n(A) right\n(B) left\nAnswer with the op",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the person with white trousers",
+      "target_b": "the person in blue"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 2 object(s) for \"the person with white trousers\"\n  * the the person bbox=[203, 394, 234, 457] conf=0.64\n  * trousers bbox=[207, 417, 232, 451] conf=0.29\nDetected 4 object(s) for \"the person in blue\"\n  * the the person bbox=[301, 375, 331, 419] conf=0.32\n  * the the person bbox=[64, 391, 100, 448] conf=0.25\n  * the the person bbox=[171, 384, 204, 441] conf=0.23\nPosition: the person with white trousers 在 the person in blue 左边",
+    "tool_elapsed": 3.1
+  },
+  {
+    "question_id": "138",
+    "category": "relative_position",
+    "question": "Is the dog on the left or right side of the bicycle?\n(A) right\n(B) left\nAnswer with the option's letter from the given c",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the dog",
+      "target_b": "the bicycle"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 1 object(s) for \"the dog\"\n  * the the dog bbox=[771, 957, 825, 1037] conf=0.88\nDetected 1 object(s) for \"the bicycle\"\n  * the the bicycle bbox=[217, 718, 280, 781] conf=0.78\nPosition: the dog 在 the bicycle 右边",
+    "tool_elapsed": 3.5
+  },
+  {
+    "question_id": "149",
+    "category": "relative_position",
+    "question": "Is the yellow trash can on the left or right side of the motorcycle?\n(A) left\n(B) right\nAnswer with the option's letter ",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the yellow trash can",
+      "target_b": "the motorcycle"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 3 object(s) for \"the yellow trash can\"\n  * the the yellow trash can bbox=[977, 1074, 1023, 1183] conf=0.51\n  * the the yellow trash bbox=[939, 1071, 1034, 1182] conf=0.27\n  * the the yellow trash bbox=[939, 1072, 986, 1176] conf=0.27\nDetected 1 object(s) for \"the motorcycle\"\n  * the the motorcycle bbox=[478, 1069, 565, 1148] conf=0.75\nPosition: the yellow trash can 在 the motorcycle 右边",
+    "tool_elapsed": 3.5
+  },
+  {
+    "question_id": "151",
+    "category": "relative_position",
+    "question": "Is the red chair on the left or right side of the road?\n(A) left\n(B) right\nAnswer with the option's letter from the give",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the red chair",
+      "target_b": "the road"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 3 object(s) for \"the red chair\"\n  * the the red chair bbox=[1218, 879, 1243, 918] conf=0.48\n  * the the red chair bbox=[1585, 876, 1641, 941] conf=0.28\n  * the the red chair bbox=[1606, 895, 1637, 937] conf=0.23\nDetected 1 object(s) for \"the road\"\n  * the the road bbox=[318, 818, 2043, 1360] conf=0.69\nPosition: the red chair 在 the road 右边",
+    "tool_elapsed": 1.8
+  },
+  {
+    "question_id": "152",
+    "category": "relative_position",
+    "question": "Is the bowl on the left or right side of the faucet?\n(A) right\n(B) left\nAnswer with the option's letter from the given c",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the bowl",
+      "target_b": "the faucet"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 1 object(s) for \"the bowl\"\n  * the the bowl bbox=[667, 595, 756, 637] conf=0.60\nDetected 4 object(s) for \"the faucet\"\n  * the the faucet bbox=[744, 361, 864, 405] conf=0.29\n  * the the faucet bbox=[1575, 712, 1609, 767] conf=0.28\n  * the the faucet bbox=[1040, 1028, 1138, 1229] conf=0.26\nPosition: the bowl 在 the faucet 左边",
+    "tool_elapsed": 3.7
+  },
+  {
+    "question_id": "153",
+    "category": "relative_position",
+    "question": "Is the white truck on the left or right side of the red truck?\n(A) left\n(B) right\nAnswer with the option's letter from t",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the white truck",
+      "target_b": "the red truck"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 2 object(s) for \"the white truck\"\n  * the the white truck bbox=[778, 318, 825, 334] conf=0.37\n  * the the white truck bbox=[302, 584, 410, 643] conf=0.33\nDetected 5 object(s) for \"the red truck\"\n  * the the red truck bbox=[684, 260, 713, 292] conf=0.30\n  * the the red truck bbox=[1160, 240, 1298, 312] conf=0.24\n  * the the red truck bbox=[48, 313, 73, 326] conf=0.28\nPosition: the white truck 在 the red truck 左边",
+    "tool_elapsed": 2.9
+  },
+  {
+    "question_id": "154",
+    "category": "relative_position",
+    "question": "Is the pillar box on the left or right side of the telephone booth?\n(A) right.\n(B) left.\nAnswer with the option's letter",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the pillar box",
+      "target_b": "the telephone booth"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 5 object(s) for \"the pillar box\"\n  * the the pillar box bbox=[553, 1059, 581, 1107] conf=0.36\n  * the the pillar box bbox=[897, 900, 946, 963] conf=0.34\n  * the the pillar box bbox=[1045, 28, 1182, 469] conf=0.28\nDetected 2 object(s) for \"the telephone booth\"\n  * the the telephone booth bbox=[481, 936, 526, 1028] conf=0.56\n  * the the telephone booth bbox=[553, 1058, 586, 1107] conf=0.21\nPosition: the pillar box 在 the telephone booth 右边",
+    "tool_elapsed": 3.7
+  },
+  {
+    "question_id": "156",
+    "category": "relative_position",
+    "question": "Is the baby carriage on the left or right side of the cone?\n(A) right\n(B) left\nAnswer with the option's letter from the ",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the baby carriage",
+      "target_b": "the cone"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 4 object(s) for \"the baby carriage\"\n  * the the baby carriage bbox=[374, 1083, 1650, 1313] conf=0.36\n  * the the baby carriage bbox=[890, 1059, 976, 1102] conf=0.35\n  * the the baby carriage bbox=[410, 1069, 440, 1094] conf=0.22\nDetected 3 object(s) for \"the cone\"\n  * the the cone bbox=[281, 1080, 296, 1100] conf=0.46\n  * the the cone bbox=[500, 1080, 514, 1096] conf=0.22\n  * the the cone bbox=[275, 1074, 301, 1106] conf=0.30\nPosition: the baby carriage 在 the cone 右边",
+    "tool_elapsed": 3.9
+  },
+  {
+    "question_id": "159",
+    "category": "relative_position",
+    "question": "Is the motorcycle on the left or right side of the street?\n(A) left\n(B) right\nAnswer with the option's letter from the g",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the motorcycle",
+      "target_b": "the street"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the motorcycle\"\n  * the the motorcycle bbox=[1243, 1321, 1271, 1361] conf=0.39\n  * the the motorcycle bbox=[1204, 1287, 1236, 1327] conf=0.35\n  * the the motorcycle bbox=[1245, 1295, 1274, 1360] conf=0.33\nDetected 3 object(s) for \"the street\"\n  * the the street bbox=[607, 1304, 1361, 2045] conf=0.52\n  * the the street bbox=[426, 1299, 1360, 2044] conf=0.28\n  * the the street bbox=[5, 1302, 1360, 2044] conf=0.26\nPosition: the motorcycle 在 the street 右边",
+    "tool_elapsed": 3.8
+  },
+  {
+    "question_id": "168",
+    "category": "relative_position",
+    "question": "Is the dog on the left or right side of the blue bicycle?\n(A) left\n(B) right\nAnswer with the option's letter from the gi",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the dog",
+      "target_b": "the blue bicycle"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 3 object(s) for \"the dog\"\n  * the the dog bbox=[526, 1140, 645, 1541] conf=0.53\n  * the the dog bbox=[429, 1130, 460, 1171] conf=0.29\n  * the the dog bbox=[251, 1170, 295, 1226] conf=0.28\nDetected 4 object(s) for \"the blue bicycle\"\n  * the the blue bicycle bbox=[661, 1108, 718, 1186] conf=0.34\n  * the the blue bicycle bbox=[513, 1093, 546, 1142] conf=0.29\n  * the the blue bicycle bbox=[527, 1139, 645, 1542] conf=0.20\nPosition: the dog 在 the blue bicycle 左边",
+    "tool_elapsed": 3.7
+  },
+  {
+    "question_id": "178",
+    "category": "relative_position",
+    "question": "Is the baby carriage on the left or right side of the cyclist?\n(A) left\n(B) right\nAnswer with the option's letter from t",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the baby carriage",
+      "target_b": "the cyclist"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 5 object(s) for \"the baby carriage\"\n  * the the baby carriage bbox=[1046, 663, 1158, 705] conf=0.28\n  * the the baby carriage bbox=[172, 663, 261, 707] conf=0.27\n  * the the baby carriage bbox=[926, 673, 1016, 707] conf=0.25\nDetected 1 object(s) for \"the cyclist\"\n  * the the cyclist bbox=[1788, 629, 1837, 736] conf=0.63\nPosition: the baby carriage 在 the cyclist 左边",
+    "tool_elapsed": 5.3
+  },
+  {
+    "question_id": "179",
+    "category": "relative_position",
+    "question": "Is the bucket on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the give",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the bucket",
+      "target_b": "the cyclist"
+    },
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_summary": "Detected 3 object(s) for \"the bucket\"\n  * the the bucket bbox=[1461, 693, 1499, 740] conf=0.68\n  * the the bucket bbox=[465, 854, 510, 932] conf=0.23\n  * the the bucket bbox=[1009, 740, 1039, 772] conf=0.23\nDetected 4 object(s) for \"the cyclist\"\n  * the the cyclist bbox=[20, 697, 634, 1112] conf=0.36\n  * the the cyclist bbox=[335, 766, 424, 863] conf=0.22\n  * the the cyclist bbox=[143, 770, 424, 933] conf=0.34\nPosition: the bucket 在 the cyclist 右边",
+    "tool_elapsed": 5.3
+  },
+  {
+    "question_id": "184",
+    "category": "relative_position",
+    "question": "Is the scooter on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the giv",
+    "ground_truth": "A",
+    "parsed": {
+      "type": "position",
+      "target_a": "the scooter",
+      "target_b": "the cyclist"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "BOTH_OK",
+    "tool_summary": "Detected 4 object(s) for \"the scooter\"\n  * the the scooter bbox=[1819, 393, 1856, 450] conf=0.49\n  * the the scooter bbox=[1355, 402, 1379, 450] conf=0.25\n  * the the scooter bbox=[1820, 419, 1853, 450] conf=0.26\nDetected 2 object(s) for \"the cyclist\"\n  * the the cyclist bbox=[1686, 355, 1744, 518] conf=0.55\n  * the the cyclist bbox=[1635, 365, 1682, 523] conf=0.39\nPosition: the scooter 在 the cyclist 右边",
+    "tool_elapsed": 3.3
+  },
+  {
+    "question_id": "189",
+    "category": "relative_position",
+    "question": "Is the red suitcase on the left or right side of the red stool?\n(A) right\n(B) left\nAnswer with the option's letter from ",
+    "ground_truth": "B",
+    "parsed": {
+      "type": "position",
+      "target_a": "the red suitcase",
+      "target_b": "the red stool"
+    },
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_summary": "Detected 6 object(s) for \"the red suitcase\"\n  * the the red suitcase bbox=[571, 834, 593, 858] conf=0.36\n  * the the red suitcase bbox=[846, 796, 1155, 1025] conf=0.31\n  * the the red suitcase bbox=[1195, 788, 1535, 1063] conf=0.29\nDetected 6 object(s) for \"the red stool\"\n  * the the red stool bbox=[1061, 908, 1096, 978] conf=0.32\n  * the the red stool bbox=[571, 834, 593, 857] conf=0.32\n  * the the red stool bbox=[846, 796, 1154, 1025] conf=0.29\nPosition: the red suitcase 在 the red stool 右边",
+    "tool_elapsed": 5.2
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "bowl on the left or right side",
+    "secondary": "faucet?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      3
+    ],
+    "confidence": "high",
+    "reason": "The bowl is clearly visible on the right side of the food cart, in tile T3, next to the person's hand and the faucet."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows green foliage, a person's head, and part of a structure, but no bowl or faucet is visible."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

@@ -1,0 +1,183 @@
+{
+  "92": {
+    "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/92/input.jpg",
+    "image_size": {
+      "width": 359,
+      "height": 352
+    },
+    "horizontal_grid_lines": [
+      53,
+      143,
+      234,
+      324
+    ],
+    "vertical_grid_lines": [
+      67,
+      158,
+      248,
+      339
+    ],
+    "cell_rows": 3,
+    "cell_cols": 3,
+    "node_rows": 4,
+    "node_cols": 4,
+    "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/92/grid_structure_overlay.jpg",
+    "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+  },
+  "1301": {
+    "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/1301/input.jpg",
+    "image_size": {
+      "width": 229,
+      "height": 281
+    },
+    "horizontal_grid_lines": [
+      18,
+      68,
+      116,
+      166,
+      216,
+      265
+    ],
+    "vertical_grid_lines": [
+      18,
+      68,
+      116,
+      166,
+      216
+    ],
+    "cell_rows": 5,
+    "cell_cols": 4,
+    "node_rows": 6,
+    "node_cols": 5,
+    "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/1301/grid_structure_overlay.jpg",
+    "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+  },
+  "766": {
+    "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/766/input.jpg",
+    "image_size": {
+      "width": 175,
+      "height": 176
+    },
+    "horizontal_grid_lines": [
+      13,
+      64,
+      114,
+      164
+    ],
+    "vertical_grid_lines": [
+      14,
+      64,
+      114,
+      164
+    ],
+    "cell_rows": 3,
+    "cell_cols": 3,
+    "node_rows": 4,
+    "node_cols": 4,
+    "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/766/grid_structure_overlay.jpg",
+    "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+  },
+  "1564": {
+    "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/1564/input.jpg",
+    "image_size": {
+      "width": 337,
+      "height": 336
+    },
+    "horizontal_grid_lines": [
+      26,
+      84,
+      142,
+      200,
+      258,
+      317
+    ],
+    "vertical_grid_lines": [
+      22,
+      80,
+      139,
+      196,
+      255,
+      314
+    ],
+    "cell_rows": 5,
+    "cell_cols": 5,
+    "node_rows": 6,
+    "node_cols": 6,
+    "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/1564/grid_structure_overlay.jpg",
+    "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+  },
+  "1787": {
+    "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/1787/input.jpg",
+    "image_size": {
+      "width": 1848,
+      "height": 288
+    },
+    "horizontal_grid_lines": [
+      60,
+      94,
+      128,
+      162,
+      197
+    ],
+    "vertical_grid_lines": [
+      136,
+      170,
+      204,
+      238,
+      272,
+      500,
+      534,
+      568,
+      602,
+      636,
+      864,
+      898,
+      932,
+      966,
+      1000,
+      1228,
+      1262,
+      1296,
+      1330,
+      1364,
+      1592,
+      1626,
+      1660,
+      1694,
+      1728
+    ],
+    "cell_rows": 4,
+    "cell_cols": 24,
+    "node_rows": 5,
+    "node_cols": 25,
+    "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/1787/grid_structure_overlay.jpg",
+    "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+  },
+  "823": {
+    "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/823/input.jpg",
+    "image_size": {
+      "width": 1390,
+      "height": 822
+    },
+    "horizontal_grid_lines": [
+      465,
+      640,
+      690,
+      739,
+      788
+    ],
+    "vertical_grid_lines": [
+      560,
+      624,
+      690,
+      754,
+      820
+    ],
+    "cell_rows": 4,
+    "cell_cols": 4,
+    "node_rows": 5,
+    "node_cols": 5,
+    "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe/823/grid_structure_overlay.jpg",
+    "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+  }
+}

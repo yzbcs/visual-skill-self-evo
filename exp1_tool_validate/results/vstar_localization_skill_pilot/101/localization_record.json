@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "l",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No object resembling the letter 'l' is visible in any of the tiles."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

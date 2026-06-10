@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Vision Skill 实验报告 — 31 轮边界探索</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f5f5; color: #333; padding: 20px; }
+h1 { text-align: center; font-size: 22px; margin-bottom: 6px; }
+.subtitle { text-align: center; color: #888; margin-bottom: 25px; font-size: 13px; }
+.section { background: #fff; border-radius: 8px; padding: 18px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.section h2 { font-size: 16px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid #e0e0e0; }
+.section h3 { font-size: 14px; margin: 10px 0 6px; color: #555; }
+
+/* Thesis */
+.thesis { background: #e3f2fd; border-left: 4px solid #1976d2; padding: 12px; border-radius: 4px; font-size: 13px; line-height: 1.6; }
+
+/* Cards */
+.cards { display: grid; gap: 10px; margin-bottom: 12px; }
+.cards-6 { grid-template-columns: repeat(3, 1fr); }
+.cards-5 { grid-template-columns: repeat(5, 1fr); }
+.cards-4 { grid-template-columns: repeat(4, 1fr); }
+.card { background: #fafafa; border: 1px solid #e0e0e0; border-radius: 6px; padding: 10px; text-align: center; }
+.card.pos { border-color: #4caf50; background: #f1f8f1; }
+.card.neg { border-color: #f44336; background: #fef1f0; }
+.card.neutral { border-color: #ff9800; background: #fff8e1; }
+.card .label { font-size: 11px; color: #888; margin-bottom: 3px; }
+.card .value { font-size: 22px; font-weight: bold; }
+.card .detail { font-size: 10px; color: #999; margin-top: 3px; }
+
+/* Table */
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th, td { padding: 5px 7px; text-align: center; border-bottom: 1px solid #eee; }
+th { background: #f5f5f5; font-weight: 600; font-size: 11px; }
+td:first-child { text-align: left; }
+.ok { color: #4caf50; font-weight: bold; }
+.bad { color: #f44336; }
+.warn { color: #ff9800; }
+.heldout td { border-left: 3px solid #ff9800; }
+
+/* Bar chart */
+.bar-chart { margin: 8px 0; }
+.bar-row { display: flex; align-items: center; margin: 5px 0; }
+.bar-label { width: 180px; font-size: 11px; text-align: right; padding-right: 8px; color: #555; flex-shrink: 0; }
+.bar-container { flex: 1; background: #f0f0f0; border-radius: 4px; height: 24px; position: relative; }
+.bar-fill { height: 100%; border-radius: 4px; min-width: 20px; }
+.bar-text { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font-size: 10px; color: #fff; font-weight: bold; white-space: nowrap; }
+.bar-out { font-size: 11px; font-weight: bold; margin-left: 6px; flex-shrink: 0; }
+
+/* Degradation */
+.degradation { text-align: center; margin: 10px 0; padding: 10px; background: #fff3e0; border-radius: 6px; font-family: monospace; font-size: 13px; color: #e65100; line-height: 1.8; }
+
+/* Insight box */
+.insight { background: #f3e5f5; border-left: 4px solid #9c27b0; padding: 10px; border-radius: 4px; font-size: 12px; color: #555; margin-top: 8px; }
+
+/* Takeaway */
+.takeaway { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 12px; border-radius: 4px; }
+.takeaway li { margin: 3px 0; font-size: 12px; line-height: 1.5; }
+.takeaway li strong { color: #1b5e20; }
+
+/* Failure */
+.failure { background: #fce4ec; border-left: 4px solid #e91e63; padding: 10px; border-radius: 4px; margin: 5px 0; font-size: 12px; }
+.failure strong { color: #c62828; }
+
+@media (max-width: 900px) {
+  .cards-5, .cards-6 { grid-template-columns: repeat(2, 1fr); }
+  .cards-4 { grid-template-columns: repeat(2, 1fr); }
+  .bar-label { width: 130px; font-size: 10px; }
+}
+</style>
+</head>
+<body>
+
+<h1>Vision Skill 实验报告：31 轮边界探索</h1>
+<div class="subtitle">6 种 skill 形式 | 2 个 benchmark | model: qwen3-vl-flash / qwen3.5-35b-a3b | 2026-04 ~ 2026-05</div>
+
+<!-- Thesis -->
+<div class="section">
+  <div class="thesis">
+    <strong>一句话总结：</strong>我们在 MathVision-Mini 和 VStar 上测试了 6 种 skill 形式 + ACE-Skill 范式 ablation，跑了 31 轮实验。Domain vision skill 没有可迁移证据。唯一正信号是 answer-first behavioral policy (net +2/20)。ACE-Skill 工具调用范式从 Skill-only 10/11 退化到 FC+Jupyter+模板 2/11。Benchmark 选择比 skill 设计更重要。
+  </div>
+</div>
+
+<!-- Overview cards -->
+<div class="section">
+  <h2>0️⃣ 总览：6 种 Skill 形式核心指标</h2>
+  <div class="cards cards-6">
+    <div class="card neg">
+      <div class="label">Executable Skill</div>
+      <div class="value">3 POC</div>
+      <div class="detail">Q23/Q90/Q92 各1题</div>
+      <div class="detail">✗ 不可迁移</div>
+    </div>
+    <div class="card neg">
+      <div class="label">Visual Intermediate</div>
+      <div class="value">0 rescue</div>
+      <div class="detail">Step13/19/20b/21</div>
+      <div class="detail">✗ oracle 也救不了</div>
+    </div>
+    <div class="card neg">
+      <div class="label">Prompt Skill Card</div>
+      <div class="value">0 可信</div>
+      <div class="detail">Step23e ablation</div>
+      <div class="detail">✗ 不相关 card 更好</div>
+    </div>
+    <div class="card neutral">
+      <div class="label">GraphIR</div>
+      <div class="value">0/3</div>
+      <div class="detail">holdout 全败</div>
+      <div class="detail">⚠ 格式好 grounding 差</div>
+    </div>
+    <div class="card pos">
+      <div class="label">Behavioral Policy</div>
+      <div class="value">+2/20</div>
+      <div class="detail">Step26 answer-first</div>
+      <div class="detail">✅ 唯一正信号</div>
+    </div>
+    <div class="card neg">
+      <div class="label">ACE-Skill 范式</div>
+      <div class="value">2/11</div>
+      <div class="detail">FC+Jupyter+模板</div>
+      <div class="detail">✗ 负优化</div>
+    </div>
+  </div>
+</div>
+
+<!-- VStar -->
+<div class="section">
+  <h2>1️⃣ VStar 定位增强：Crop 丢上下文</h2>
+  <div class="cards cards-4">
+    <div class="card">
+      <div class="label">Baseline</div>
+      <div class="value">81.2%</div>
+      <div class="detail">155/191</div>
+    </div>
+    <div class="card neg">
+      <div class="label">Crop Rescue</div>
+      <div class="value">0/35</div>
+      <div class="detail">baseline-wrong helped</div>
+    </div>
+    <div class="card neg">
+      <div class="label">Crop Hurt</div>
+      <div class="value">4/40</div>
+      <div class="detail">baseline-correct hurt</div>
+    </div>
+    <div class="card">
+      <div class="label">Early Skill Net</div>
+      <div class="value">+1</div>
+      <div class="detail">57→58/76</div>
+    </div>
+  </div>
+  <div class="insight">定位一旦不准，下游没有纠错空间。Relative-position 题需要 A/B 物体和原图上下文，crop 把关系裁掉。</div>
+</div>
+
+<!-- Visual Intermediate -->
+<div class="section">
+  <h2>2️⃣ 视觉中间图：从弱到强，一致失败</h2>
+  <table>
+    <thead>
+      <tr><th>实验</th><th>方案</th><th>Rescue</th><th>Hurt</th><th>结论</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Step13</td><td>crop/zoom/edge/quadrant</td><td class="bad">0/4</td><td>-</td><td>图像变换不够</td></tr>
+      <tr><td>Step19 R1-R3</td><td>VLM→JSON→render→verify</td><td class="bad">不稳定</td><td>-</td><td>仅 Q90 稳定，R3 C≤B</td></tr>
+      <tr><td>Step20b</td><td><strong>Oracle 中间图</strong></td><td class="bad">0</td><td class="bad">3</td><td>即使完美图也 hurt</td></tr>
+      <tr><td>Step21</td><td>composite sheet</td><td class="bad">0</td><td class="bad">2-3</td><td>sheet 太大太杂</td></tr>
+    </tbody>
+  </table>
+  <div class="insight">Step20b 是关键上界测试。人工 oracle 图，严格口径 rescue=0 且 hurt=3。否定"中间图够好 VLM 就会用好"的假设。</div>
+</div>
+
+<!-- Skill Card Ablation -->
+<div class="section">
+  <h2>3️⃣ Prompt Skill Card：Ablation 推翻一切 (Step23e)</h2>
+  <div class="cards cards-4">
+    <div class="card">
+      <div class="label">A — Baseline</div>
+      <div class="value">0/3</div>
+      <div class="detail">parse_none 3/3</div>
+    </div>
+    <div class="card">
+      <div class="label">G — Generic Card</div>
+      <div class="value">0/3</div>
+      <div class="detail">parse_none 3/3</div>
+    </div>
+    <div class="card pos">
+      <div class="label">R — 不相关 Card</div>
+      <div class="value">3/3 ✓</div>
+      <div class="detail">stacking_order</div>
+    </div>
+    <div class="card neg">
+      <div class="label">B — 相关 Card</div>
+      <div class="value">0/3</div>
+      <div class="detail">grid_path_count</div>
+    </div>
+  </div>
+  <div class="insight">不相关的 stacking_order card 答对了，相关的 grid_path_count card 反而全失败。测量结果被 prompt sensitivity 主导，不是 skill 内容。</div>
+</div>
+
+<!-- Behavioral Policy -->
+<div class="section">
+  <h2>4️⃣ Behavioral Policy：唯一正信号 (Step26)</h2>
+  <div class="cards cards-3" style="grid-template-columns: repeat(3, 1fr);">
+    <div class="card">
+      <div class="label">A — Step-by-step</div>
+      <div class="value">2/20</div>
+      <div class="detail">parse_none 18/20, avg 7588</div>
+    </div>
+    <div class="card pos">
+      <div class="label">B — Answer-first</div>
+      <div class="value">4/20</div>
+      <div class="detail">parse_none 0/20, avg 389</div>
+    </div>
+    <div class="card">
+      <div class="label">C — Answer-only</div>
+      <div class="value">2/20</div>
+      <div class="detail">parse_none 7/20, avg 97</div>
+    </div>
+  </div>
+  <div class="insight">B vs A: rescue=3, hurt=1, net=<strong>+2</strong>。长推理是模型没收敛的信号，不是更强。</div>
+</div>
+
+<!-- ACE-Skill Ablation -->
+<div class="section">
+  <h2>5️⃣ ACE-Skill 范式 Ablation：工具越完善，结果越差</h2>
+
+  <div class="degradation">
+    Skill-only (方法论): <strong>10/11</strong> &rarr; 文本提示: <strong>9/11</strong> &rarr; FC: <strong>4/11</strong> &rarr; FC+Jupyter+模板: <strong style="color:#b71c1c">2/11</strong>
+  </div>
+
+  <h3>全局准确率</h3>
+  <div class="cards cards-5">
+    <div class="card">
+      <div class="label">A — Baseline</div>
+      <div class="value">7/11</div>
+      <div class="detail">63.6%</div>
+    </div>
+    <div class="card pos">
+      <div class="label">B — Skill-only</div>
+      <div class="value">10/11</div>
+      <div class="detail">90.9% ★ 最佳</div>
+    </div>
+    <div class="card pos">
+      <div class="label">C — Skill+被动工具</div>
+      <div class="value">10/11</div>
+      <div class="detail">90.9%</div>
+    </div>
+    <div class="card neg">
+      <div class="label">D-V2 — FC+subprocess</div>
+      <div class="value">4/11</div>
+      <div class="detail">代码成功 28%</div>
+    </div>
+    <div class="card neg" style="border-color:#b71c1c; background:#fce4ec;">
+      <div class="label">D-V3 — FC+Jupyter+模板</div>
+      <div class="value">2/11</div>
+      <div class="detail">代码成功 100% ✗</div>
+    </div>
+  </div>
+
+  <h3>工具使用与代码质量</h3>
+  <div class="bar-chart">
+    <div class="bar-row">
+      <div class="bar-label">Phase 3 V1 (文本解析)</div>
+      <div class="bar-container">
+        <div class="bar-fill" style="width:27%; background:#ff9800;"><span class="bar-text">3/11</span></div>
+      </div>
+      <div class="bar-out" style="color:#ff9800;">27% 使用</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Phase 3 V2 (FC+subprocess)</div>
+      <div class="bar-container">
+        <div class="bar-fill" style="width:100%; background:#f44336;"><span class="bar-text">11/11 (39 calls)</span></div>
+      </div>
+      <div class="bar-out" style="color:#f44336;">100% 使用, 28% 成功</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Phase 3 V3 (FC+Jupyter+模板)</div>
+      <div class="bar-container">
+        <div class="bar-fill" style="width:100%; background:#9c27b0;"><span class="bar-text">11/11 (38 calls)</span></div>
+      </div>
+      <div class="bar-out" style="color:#9c27b0;">100% 使用, 100% 成功, 2/11 正确</div>
+    </div>
+  </div>
+
+  <h3>Phase 3 V3 逐题（FC + Jupyter + 代码模板）</h3>
+  <table>
+    <thead>
+      <tr><th>QID</th><th>角色</th><th>GT</th><th>A</th><th>B</th><th>C</th><th>D-V3</th><th>代码</th><th>Turns</th></tr>
+    </thead>
+    <tbody>
+      <tr class="heldout"><td>29</td><td>held_out</td><td>10</td><td class="bad">9</td><td class="ok">10</td><td class="bad">11</td><td class="bad">25</td><td>4/4</td><td>5</td></tr>
+      <tr class="heldout"><td>526</td><td>held_out</td><td>21</td><td class="ok">21</td><td class="ok">21</td><td class="ok">21</td><td class="bad">433</td><td>5/5</td><td>5</td></tr>
+      <tr class="heldout"><td>1781</td><td>held_out</td><td>3</td><td class="ok">3</td><td class="ok">3</td><td class="ok">3</td><td class="bad">err</td><td>4/4</td><td>5</td></tr>
+      <tr class="heldout"><td>819</td><td>held_out</td><td>4</td><td class="ok">4</td><td class="ok">4</td><td class="ok">4</td><td class="bad">A</td><td>3/3</td><td>5</td></tr>
+      <tr><td>1301</td><td>debug</td><td>4</td><td class="bad">1</td><td class="bad">1</td><td class="ok">4</td><td class="bad">C</td><td>5/5</td><td>5</td></tr>
+      <tr><td>195</td><td>dev</td><td>3</td><td class="bad">4</td><td class="ok">3</td><td class="ok">3</td><td class="bad">225</td><td>4/4</td><td>5</td></tr>
+      <tr><td>417</td><td>dev</td><td>1</td><td class="ok">1</td><td class="ok">1</td><td class="ok">1</td><td class="bad">8</td><td>3/3</td><td>5</td></tr>
+      <tr><td>27</td><td>dev</td><td>A</td><td class="bad">E</td><td class="ok">A</td><td class="ok">A</td><td class="bad">D</td><td>2/2</td><td>3</td></tr>
+      <tr><td>1813</td><td>neg_ctrl</td><td>4</td><td class="ok">4</td><td class="ok">4</td><td class="ok">4</td><td class="ok">4</td><td>3/3</td><td>5</td></tr>
+      <tr><td>418</td><td>neg_ctrl</td><td>60</td><td class="ok">60</td><td class="ok">60</td><td class="ok">60</td><td class="bad">2</td><td>4/4</td><td>5</td></tr>
+      <tr><td>1709</td><td>stress</td><td>7</td><td class="ok">7</td><td class="ok">7</td><td class="ok">7</td><td class="ok">7</td><td>1/1</td><td>2</td></tr>
+    </tbody>
+  </table>
+  <div class="insight">代码执行 100% 成功但只有 2/11 正确。瓶颈不在工程，在模型推理能力。MathVision 不是工具驱动型 benchmark。</div>
+</div>
+
+<!-- Reflections -->
+<div class="section">
+  <h2>🤕 反思：5 个失败</h2>
+  <div class="failure"><strong>失败一</strong>：把"有视觉结构"误认为"可产生技能"。Q23/Q90 给了正反馈，stress test 证明只是表面相似。</div>
+  <div class="failure"><strong>失败二</strong>：视觉中间图被高估。Step20b oracle 实验即使完美图也 rescue=0 且 hurt=3。</div>
+  <div class="failure"><strong>失败三</strong>：Prompt skill card 太容易假阳性。Step23e 不相关 card 答对，相关 card 失败。</div>
+  <div class="failure"><strong>失败四</strong>：没更早做 train/test split。单题 POC 成立但 held-out transfer 为零。</div>
+  <div class="failure"><strong>失败五</strong>：在非工具驱动 benchmark 上强推工具调用。10/11 → 2/11，负优化。</div>
+</div>
+
+<!-- Takeaway -->
+<div class="section">
+  <h2>💡 TakeAway</h2>
+  <div class="takeaway">
+    <ol>
+      <li>MathVision/VStar 上 <strong>31 轮实验没有可信的 transferable domain vision skill</strong></li>
+      <li>Executable skill 是最健康形态，但退化成<strong>孤例 solver</strong>（Q23/Q90/Q92）</li>
+      <li>Visual intermediate / oracle image <strong>不是可靠上界</strong>，rescue=0 且 hurt=3</li>
+      <li>Prompt-only skill card <strong>不能作为 skill claim</strong>，必须做 irrelevant card ablation</li>
+      <li>轨迹中最有价值的是 <strong>answer-first behavioral policy</strong>，net +2/20</li>
+      <li>Skill-only modestly 有效（7/11→10/11），但<strong>工具调用一致降分</strong>（→ 2/11）</li>
+      <li><strong>Benchmark 选择比 skill 设计更重要</strong>，ACE-Skill 成功在工具驱动型任务上</li>
+      <li>模型代码能力是硬约束，<strong>100% 代码成功但 2/11 正确</strong>，瓶颈在推理</li>
+      <li><strong>下一步转向 TIR-Bench</strong>：工具驱动型 benchmark + train/test split + ablation</li>
+    </ol>
+  </div>
+</div>
+
+</body>
+</html>

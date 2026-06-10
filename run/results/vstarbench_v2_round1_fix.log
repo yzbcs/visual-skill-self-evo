@@ -1,0 +1,10 @@
+Benchmark: vstarbench_39
+Model: qwen3-vl-flash
+轮数: 1, 起始: 1
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+共 39 题
+
+############################################################
+# Round1: use_skills=False, max_workers=3
+############################################################

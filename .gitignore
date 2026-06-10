@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+
+# Local runtime/cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+jupyter_gateway.log
+
+# Nested repository metadata should not be committed into this project repo.
+**/.git/
+
+# Large benchmark datasets exceed practical GitHub repository size limits.
+data/benchmarks/
+ace_skill_repo/benchmark/

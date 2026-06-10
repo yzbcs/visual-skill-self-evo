@@ -1,0 +1,253 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+/home/sun/miniconda/lib/python3.13/site-packages/flaml/__init__.py:20: UserWarning: flaml.automl is not available. Please install flaml[automl] to enable AutoML functionalities.
+  warnings.warn("flaml.automl is not available. Please install flaml[automl] to enable AutoML functionalities.")
+共 39 题
+  direct_attributes: 22
+  relative_position: 17
+  轮数: 3, 并行: 3
+
+############################################################
+# Round1: use_skills=False
+############################################################
+[EpisodeCase] recorded: case_Round1_vstarbench_4_1779205902119
+[EpisodeCase] recorded: case_Round1_vstarbench_15_1779205909450
+[EpisodeCase] recorded: case_Round1_vstarbench_18_1779205911306
+  [Round1] Q4: A vs GT=C ❌ (26s)
+  [Round1] Q15: A vs GT=D ❌ (33s)
+  [Round1] Q18: D vs GT=C ❌ (36s)
+[EpisodeCase] recorded: case_Round1_vstarbench_23_1779205941390
+  [Round1] Q23: E vs GT=B ❌ (43s)
+  [Round1] Q25: E vs GT=D ❌ (39s)
+[EpisodeCase] recorded: case_Round1_vstarbench_31_1779205959361
+[EpisodeCase] recorded: case_Round1_vstarbench_34_1779205967001
+  [Round1] Q31: E vs GT=C ❌ (51s)
+  [Round1] Q34: C vs GT=A ❌ (22s)
+[EpisodeCase] recorded: case_Round1_vstarbench_37_1779205982523
+[EpisodeCase] recorded: case_Round1_vstarbench_45_1779205990761
+  [Round1] Q44: D vs GT=D ✅ (18s)
+  [Round1] Q37: D vs GT=C ❌ (55s)
+[EpisodeCase] recorded: case_Round1_vstarbench_57_1779206026416
+  [Round1] Q45: C vs GT=D ❌ (59s)
+  [Round1] Q51: E vs GT=A ❌ (47s)
+  [Round1] Q57: C vs GT=C ✅ (26s)
+[EpisodeCase] recorded: case_Round1_vstarbench_58_1779206052029
+[EpisodeCase] recorded: case_Round1_vstarbench_72_1779206054112
+  [Round1] Q72: B vs GT=C ❌ (26s)
+  [Round1] Q58: B vs GT=B ✅ (29s)
+[EpisodeCase] recorded: case_Round1_vstarbench_69_1779206068666
+  [Round1] Q69: C vs GT=C ✅ (47s)
+[EpisodeCase] recorded: case_Round1_vstarbench_78_1779206087752
+  [Round1] Q77: C vs GT=C ✅ (23s)
+  [Round1] Q78: D vs GT=C ❌ (33s)
+[EpisodeCase] recorded: case_Round1_vstarbench_80_1779206108239
+  [Round1] Q81: A vs GT=A ✅ (29s)
+[EpisodeCase] recorded: case_Round1_vstarbench_82_1779206117571
+  [Round1] Q80: E vs GT=A ❌ (39s)
+  [Round1] Q82: B vs GT=D ❌ (37s)
+  [Round1] Q120: B vs GT=B ✅ (21s)
+[EpisodeCase] recorded: case_Round1_vstarbench_99_1779206172655
+  [Round1] Q110: D vs GT=D ✅ (50s)
+  [Round1] Q130: B vs GT=B ✅ (20s)
+[EpisodeCase] recorded: case_Round1_vstarbench_132_1779206185796
+  [Round1] Q99: D vs GT=D ✅ (72s)
+[EpisodeCase] recorded: case_Round1_vstarbench_135_1779206191952
+  [Round1] Q132: B vs GT=B ✅ (23s)
+  [Round1] Q135: B vs GT=B ✅ (27s)
+  [Round1] Q138: A vs GT=A ✅ (20s)
+  [Round1] Q149: B vs GT=B ✅ (17s)
+[EpisodeCase] recorded: case_Round1_vstarbench_153_1779206225884
+  [Round1] Q151: B vs GT=B ✅ (22s)
+  [Round1] Q152: A vs GT=A ✅ (18s)
+  [Round1] Q153: B vs GT=B ✅ (23s)
+[EpisodeCase] recorded: case_Round1_vstarbench_156_1779206239757
+[EpisodeCase] recorded: case_Round1_vstarbench_154_1779206240438
+[EpisodeCase] recorded: case_Round1_vstarbench_159_1779206247612
+  [Round1] Q156: A vs GT=A ✅ (23s)
+  [Round1] Q154: A vs GT=A ✅ (25s)
+  [Round1] Q159: A vs GT=A ✅ (23s)
+[EpisodeCase] recorded: case_Round1_vstarbench_178_1779206263071
+[EpisodeCase] recorded: case_Round1_vstarbench_168_1779206266050
+  [Round1] Q178: A vs GT=B ❌ (21s)
+  [Round1] Q168: E vs GT=B ❌ (28s)
+  [Round1] Q179: A vs GT=A ✅ (26s)
+[EpisodeCase] recorded: case_Round1_vstarbench_184_1779206294926
+  [Round1] Q184: A vs GT=A ✅ (34s)
+  [Round1] Q189: B vs GT=B ✅ (48s)
+
+Round1 结果: 23/39 = 59.0% (wall: 439s)
+  Repair: 25 次, 修复成功: 11
+  direct_attributes: 8/22 = 36.4%
+  relative_position: 15/17 = 88.2%
+  技能库: 44 个, 含 tool_guidance: 32
+
+############################################################
+# Round2: use_skills=True
+############################################################
+/home/sun/miniconda/lib/python3.13/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+  [Turn 1] detect_objects: {'query': 'stool'}  [Turn 1] detect_objects: {'query': 'suitcase'}
+
+/home/sun/miniconda/lib/python3.13/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+  [Turn 1] detect_objects: {'query': 'suitcase'}
+  [Turn 1] detect_objects: {'query': 'woman with yellow backpack'}
+  [Turn 1] detect_objects: {'query': 'suitcase'}
+  [Turn 1] detect_objects: {'query': 'woman with yellow backpack'}
+  [Turn 1] detect_objects: {'query': 'woman with yellow backpack'}
+  [Turn 1] detect_objects: {'query': 'stool'}
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+  [Turn 1] zoom: {'region': [0, 695, 1000, 998], 'scale': 2}
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▉         | 18/199 [00:00<00:01, 167.46it/s]Loading weights:  22%|██▏       | 44/199 [00:00<00:00, 216.92it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s][ALoading weights:  39%|███▉      | 78/199 [00:00<00:00, 268.56it/s]
+Loading weights:  19%|█▉        | 38/199 [00:00<00:00, 340.04it/s][ALoading weights:  55%|█████▌    | 110/199 [00:00<00:00, 270.23it/s]
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s][A[ALoading weights:  69%|██████▉   | 138/199 [00:00<00:00, 258.24it/s]
+Loading weights:  37%|███▋      | 73/199 [00:00<00:00, 250.04it/s][A
+
+Loading weights:  15%|█▍        | 29/199 [00:00<00:00, 264.01it/s][A[ALoading weights:  84%|████████▍ | 168/199 [00:00<00:00, 259.57it/s]
+Loading weights:  51%|█████▏    | 102/199 [00:00<00:00, 264.52it/s][A
+
+Loading weights:  29%|██▊       | 57/199 [00:00<00:00, 270.35it/s][A[ALoading weights:  98%|█████████▊| 196/199 [00:00<00:00, 265.64it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 257.57it/s]
+
+
+Loading weights:  43%|████▎     | 86/199 [00:00<00:00, 274.01it/s][A[A
+Loading weights:  67%|██████▋   | 134/199 [00:00<00:00, 274.24it/s][Afinal text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+
+
+Loading weights:  58%|█████▊    | 115/199 [00:00<00:00, 276.59it/s][A[A
+Loading weights:  82%|████████▏ | 164/199 [00:00<00:00, 277.75it/s][A
+
+Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 295.15it/s][A[A
+Loading weights:  97%|█████████▋| 193/199 [00:00<00:00, 276.67it/s][ALoading weights: 100%|██████████| 199/199 [00:00<00:00, 234.24it/s]
+
+
+Loading weights:  90%|█████████ | 180/199 [00:00<00:00, 226.25it/s][A[A[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 261.90it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 33/199 [00:00<00:00, 318.86it/s]Loading weights:  43%|████▎     | 85/199 [00:00<00:00, 413.57it/s]Loading weights:  64%|██████▍   | 127/199 [00:00<00:00, 414.00it/s]  [TOOL PATH] tool_calls: 1, content[:80]: The image provided is heavily corrupted at the bottom, with a large blue pixelat
+Loading weights:  85%|████████▍ | 169/199 [00:00<00:00, 393.99it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 408.92it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 420.30it/s][transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:  43%|████▎     | 86/199 [00:00<00:00, 353.42it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s][ALoading weights:  62%|██████▏   | 124/199 [00:00<00:00, 362.63it/s]
+Loading weights:  14%|█▍        | 28/199 [00:00<00:00, 255.21it/s][ALoading weights:  81%|████████  | 161/199 [00:00<00:00, 348.77it/s]
+Loading weights:  33%|███▎      | 65/199 [00:00<00:00, 319.17it/s][ALoading weights:  99%|█████████▉| 197/199 [00:00<00:00, 331.60it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 345.60it/s]
+
+Loading weights:  50%|████▉     | 99/199 [00:00<00:00, 328.33it/s][A
+Loading weights:  71%|███████▏  | 142/199 [00:00<00:00, 366.84it/s][A[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:  96%|█████████▋| 192/199 [00:00<00:00, 413.51it/s][ALoading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 368.86it/s]
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s][ALoading weights:  17%|█▋        | 34/199 [00:00<00:00, 311.33it/s]
+Loading weights:  17%|█▋        | 34/199 [00:00<00:00, 323.77it/s][ALoading weights:  33%|███▎      | 66/199 [00:00<00:00, 231.36it/s]
+Loading weights:  34%|███▎      | 67/199 [00:00<00:00, 257.82it/s][A[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:  51%|█████     | 101/199 [00:00<00:00, 271.45it/s]
+Loading weights:  47%|████▋     | 94/199 [00:00<00:00, 239.49it/s][ALoading weights:  65%|██████▌   | 130/199 [00:00<00:00, 273.20it/s]
+Loading weights:  64%|██████▍   | 127/199 [00:00<00:00, 268.33it/s][ALoading weights:  86%|████████▌ | 171/199 [00:00<00:00, 316.54it/s]
+Loading weights:  80%|████████  | 160/199 [00:00<00:00, 287.11it/s][ALoading weights: 100%|██████████| 199/199 [00:00<00:00, 297.00it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 293.29it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.

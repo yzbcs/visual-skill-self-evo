@@ -1,0 +1,1611 @@
+[
+  {
+    "question_id": "4",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "pose",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            592,
+            140,
+            653,
+            298
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 4.3
+  },
+  {
+    "question_id": "15",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 2.7
+  },
+  {
+    "question_id": "18",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "material",
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            695,
+            402,
+            738,
+            467
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 4.1
+  },
+  {
+    "question_id": "23",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            547,
+            698,
+            602,
+            750
+          ]
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            572,
+            710,
+            598,
+            745
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 7.0
+  },
+  {
+    "question_id": "25",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            825,
+            630,
+            847,
+            659
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 3.8
+  },
+  {
+    "question_id": "31",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            497,
+            615,
+            550,
+            823
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 12.1
+  },
+  {
+    "question_id": "34",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            370,
+            145,
+            480,
+            260
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            240,
+            510,
+            320,
+            580
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 14.7
+  },
+  {
+    "question_id": "37",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "{",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            500,
+            26,
+            847,
+            291
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            500,
+            326,
+            684,
+            591
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            684,
+            230,
+            847,
+            591
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            270,
+            326,
+            484,
+            591
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            500,
+            326,
+            684,
+            591
+          ],
+          "padding_ratio": 0.05
+        }
+      }
+    ],
+    "num_calls": 6,
+    "elapsed": 28.4
+  },
+  {
+    "question_id": "44",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "{",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            865,
+            547,
+            995,
+            762
+          ]
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            456,
+            572,
+            578,
+            780
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            45,
+            416,
+            165,
+            708
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            865,
+            547,
+            995,
+            762
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            456,
+            572,
+            578,
+            780
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            215,
+            614,
+            395,
+            822
+          ]
+        }
+      }
+    ],
+    "num_calls": 6,
+    "elapsed": 18.1
+  },
+  {
+    "question_id": "45",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            770,
+            608,
+            812,
+            684
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            775,
+            608,
+            792,
+            660
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 7.1
+  },
+  {
+    "question_id": "51",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            378,
+            612,
+            840,
+            825
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 8.7
+  },
+  {
+    "question_id": "57",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            580,
+            712,
+            660,
+            940
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 4.2
+  },
+  {
+    "question_id": "58",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "qtype": "color",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 5.6
+  },
+  {
+    "question_id": "69",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "count",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 4.3
+  },
+  {
+    "question_id": "72",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            745,
+            869,
+            802,
+            937
+          ]
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 8.1
+  },
+  {
+    "question_id": "77",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "{",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            415,
+            487,
+            462,
+            520
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            420,
+            490,
+            455,
+            515
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            410,
+            485,
+            465,
+            525
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            415,
+            487,
+            460,
+            520
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            410,
+            485,
+            465,
+            525
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            415,
+            487,
+            460,
+            520
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 6,
+    "elapsed": 15.5
+  },
+  {
+    "question_id": "78",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "skill_pred": "D",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            156,
+            452,
+            190,
+            478
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 5.5
+  },
+  {
+    "question_id": "80",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            664,
+            732,
+            741,
+            968
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 10.1
+  },
+  {
+    "question_id": "81",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            497,
+            1126,
+            650
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            497,
+            150,
+            650
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 13.4
+  },
+  {
+    "question_id": "82",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 8.6
+  },
+  {
+    "question_id": "99",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            100,
+            571,
+            300,
+            697
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            150,
+            620,
+            250,
+            697
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 14.5
+  },
+  {
+    "question_id": "110",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "crop",
+        "args": {
+          "region": [
+            382,
+            907,
+            405,
+            971
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 3.3
+  },
+  {
+    "question_id": "120",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            150,
+            530,
+            320,
+            640
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            270,
+            550,
+            310,
+            600
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 17.2
+  },
+  {
+    "question_id": "130",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            364,
+            405,
+            786,
+            640
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 9.3
+  },
+  {
+    "question_id": "132",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1,
+          "overlap": 0.05
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            250,
+            490,
+            400,
+            560
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            650,
+            490,
+            800,
+            560
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 22.2
+  },
+  {
+    "question_id": "135",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "overlap": 0.05,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            0,
+            250,
+            200,
+            300
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            100,
+            250,
+            200,
+            300
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 21.1
+  },
+  {
+    "question_id": "138",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            100,
+            495,
+            500,
+            820
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            500,
+            495,
+            900,
+            820
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 30.4
+  },
+  {
+    "question_id": "149",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            430,
+            745,
+            520,
+            860
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 16.7
+  },
+  {
+    "question_id": "151",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            750,
+            634,
+            820,
+            695
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 19.4
+  },
+  {
+    "question_id": "152",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            430,
+            510,
+            600,
+            990
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 13.7
+  },
+  {
+    "question_id": "153",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            0,
+            450,
+            1125,
+            646
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            921,
+            450,
+            2047,
+            646
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 25.3
+  },
+  {
+    "question_id": "154",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            220,
+            675,
+            300,
+            760
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 13.2
+  },
+  {
+    "question_id": "156",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            92,
+            760,
+            350,
+            810
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            700,
+            760,
+            950,
+            810
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 18.5
+  },
+  {
+    "question_id": "159",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            750,
+            614,
+            1365,
+            700
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 7.9
+  },
+  {
+    "question_id": "168",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            486,
+            510,
+            700,
+            600
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 9.2
+  },
+  {
+    "question_id": "178",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            250,
+            547,
+            500,
+            613
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            500,
+            547,
+            750,
+            613
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 13.8
+  },
+  {
+    "question_id": "179",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            310,
+            584,
+            400,
+            642
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            700,
+            592,
+            740,
+            642
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 16.3
+  },
+  {
+    "question_id": "184",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            150,
+            476,
+            350,
+            620
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 13.1
+  },
+  {
+    "question_id": "189",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 1
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            375,
+            602,
+            584,
+            792
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            584,
+            602,
+            792,
+            792
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "grid_crop",
+        "args": {
+          "cols": 2,
+          "rows": 2
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "padding_ratio": 0.1,
+          "region": [
+            750,
+            625,
+            950,
+            800
+          ]
+        }
+      }
+    ],
+    "num_calls": 5,
+    "elapsed": 19.4
+  }
+]

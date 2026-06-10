@@ -1,0 +1,1 @@
+{"answer": "E", "raw": "ANSWER: E  \nCard 5 is at the bottom (largest dark area, fully visible), so it\u2019s collected last. Card 2 is under card 3 but above card 1 (since card 1 is top-left and partially covered by card 3, but card 2 is below card 3 and to the left of card 5). Looking at overlaps: card 3 is on top of cards 1 a", "correct": true}

@@ -1,0 +1,1 @@
+Seven sticks in a pile. Stick 2 is at the bottom. Stick 6 is at the top. From top to bottom the order is: 6, 1, 7, 4, 3, 5, 2. The question asks which stick is in the middle position.

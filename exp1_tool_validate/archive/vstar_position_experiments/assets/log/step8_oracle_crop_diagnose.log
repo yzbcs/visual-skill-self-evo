@@ -1,0 +1,67 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+/home/sun/miniconda/lib/python3.13/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+============================================================
+Exp1 Step8: Oracle Crop 诊断 — 检测框质量检查
+============================================================
+Total: 39 questions
+Extracted 39 records
+/home/sun/miniconda/lib/python3.13/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  41%|████      | 82/199 [00:00<00:00, 801.38it/s]Loading weights:  82%|████████▏ | 163/199 [00:00<00:00, 768.70it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 845.09it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+/home/sun/miniconda/lib/python3.13/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/sun/miniconda/lib/python3.13/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/sun/miniconda/lib/python3.13/site-packages/groundingdino/models/GroundingDINO/transformer.py:862: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+[ 1/39] ID=  4 [pose    ] query="the woman with yellow backpack" → 1 objects  14.1s
+[ 2/39] ID= 15 [color   ] query="the suitcase" → 0 objects  8.5s
+[ 3/39] ID= 18 [material] query="the stool" → 0 objects  8.7s
+[ 4/39] ID= 23 [color   ] query="the pink-haired woman's handbag" → 1 objects  9.4s
+[ 5/39] ID= 25 [color   ] query="the bicycle" → 0 objects  8.8s
+[ 6/39] ID= 31 [color   ] query="the telephone" → 0 objects  8.7s
+[ 7/39] ID= 34 [color   ] query="the helmet" → 0 objects  9.1s
+[ 8/39] ID= 37 [color   ] query="the clock" → 0 objects  8.2s
+[ 9/39] ID= 44 [color   ] query="the toothbrush" → 0 objects  7.9s
+[10/39] ID= 45 [color   ] query="the handbag" → 1 objects  8.4s
+[11/39] ID= 51 [color   ] query="the helmet" → 1 objects  10.5s
+[12/39] ID= 57 [color   ] query="the bicycle" → 3 objects  8.5s
+[13/39] ID= 58 [color   ] query="the flag" → 0 objects  7.4s
+[14/39] ID= 69 [count   ] query="people are in the oil painting" → 2 objects  8.9s
+[15/39] ID= 72 [color   ] query="the woman's dress" → 3 objects  8.8s
+[16/39] ID= 77 [color   ] query="the baby carriage" → 0 objects  7.6s
+[17/39] ID= 78 [color   ] query="the watch" → 1 objects  8.3s
+[18/39] ID= 80 [color   ] query="the flute" → 0 objects  8.6s
+[19/39] ID= 81 [color   ] query="the flag" → 0 objects  10.0s
+[20/39] ID= 82 [color   ] query="the soda can" → 1 objects  8.4s
+[21/39] ID= 99 [color   ] query="the dog" → 0 objects  9.3s
+[22/39] ID=110 [color   ] query="the hat" → 1 objects  8.7s
+[23/39] ID=120 [position] query="the baby stroller . the person in orange" → 2 objects  10.1s
+[24/39] ID=130 [position] query="the wristband . the dog" → 2 objects  8.2s
+[25/39] ID=132 [position] query="the soccer ball . the water dispenser" → 1 objects  8.8s
+[26/39] ID=135 [position] query="the person with white trousers . the per" → 1 objects  9.4s
+[27/39] ID=138 [position] query="the dog . the bicycle" → 2 objects  8.4s
+[28/39] ID=149 [position] query="the yellow trash can . the motorcycle" → 2 objects  8.4s
+[29/39] ID=151 [position] query="the red chair . the road" → 2 objects  8.1s
+[30/39] ID=152 [position] query="the bowl . the faucet" → 1 objects  10.2s
+[31/39] ID=153 [position] query="the white truck . the red truck" → 1 objects  5.0s
+[32/39] ID=154 [position] query="the pillar box . the telephone booth" → 2 objects  8.5s
+[33/39] ID=156 [position] query="the baby carriage . the cone" → 1 objects  8.7s
+[34/39] ID=159 [position] query="the motorcycle . the street" → 3 objects  10.1s

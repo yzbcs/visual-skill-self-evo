@@ -1,0 +1,237 @@
+{
+  "n_rounds": 3,
+  "q92_detail": {
+    "a_ok": 0,
+    "g_ok": 0,
+    "r_ok": 3,
+    "b_ok": 0,
+    "a_none": 3,
+    "g_none": 3,
+    "r_none": 0,
+    "b_none": 3
+  },
+  "raw_rounds": [
+    {
+      "92_A": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell, and cheese in the bottom-right cell (specifically, the bottom-right cell — but note: the cheese is drawn in the bottom-right cell,"
+      },
+      "92_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell and cheese in the bottom-right cell (specifically, the bottom-right cell — looking at the image: mouse is in top-left cell, cheese "
+      },
+      "92_R": {
+        "pred": "6",
+        "correct": true,
+        "parse_none": false,
+        "raw": "ANSWER: 6"
+      },
+      "92_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (3 rows, 3 columns), with a mouse in the top-left cell and cheese in the bottom-right cell.\n\nLet’s first label the grid positions. Let’s use (row, col) with row 0 at top, colum"
+      },
+      "90_A": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the order in which the cards are collected **from top to bottom**, we need to figure out which card is on top, then the one beneath it, etc.\n\nThe image shows five squares labeled 1 throug"
+      },
+      "90_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the order in which the cards are collected from top to bottom, we need to figure out which card is on top (i.e., covers parts of others), then the next one down, etc.\n\nWe have 5 square ca"
+      },
+      "90_R": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the stacking order (i.e., the order in which cards are collected from top to bottom), we need to identify which card is on top of which — i.e., for any two cards, if card A covers part of"
+      },
+      "90_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The problem describes five square cards placed on top of each other, and the image shows their overlapping arrangement. We are told the cards are collected *up from top to bottom*, meaning we remove t"
+      },
+      "126_A": {
+        "pred": "2",
+        "correct": false,
+        "parse_none": false,
+        "raw": "ANSWER: 2"
+      },
+      "126_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The ribbon is shown as a single continuous loop with multiple layers, and the scissors are positioned to cut through all layers at one point. When you cut a single continuous ribbon (even if it's fold"
+      },
+      "126_R": {
+        "pred": "2",
+        "correct": false,
+        "parse_none": false,
+        "raw": "ANSWER: 2"
+      },
+      "126_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The image shows a single continuous ribbon that is folded multiple times, and a pair of scissors cutting straight down through the entire stack along a vertical dashed line.\n\nTo find how many pieces t"
+      }
+    },
+    {
+      "92_A": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell, and cheese in the bottom-right cell (specifically, the bottom-right cell — but note: the cheese is drawn in the bottom-right cell,"
+      },
+      "92_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell and cheese in the bottom-right cell (specifically, the bottom-right cell — looking at the image: the mouse is in the top-left cell,"
+      },
+      "92_R": {
+        "pred": "6",
+        "correct": true,
+        "parse_none": false,
+        "raw": "ANSWER: 6"
+      },
+      "92_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (3 rows, 3 columns), with a mouse in the top-left cell and cheese in the bottom-right cell.\n\nLet’s first assign coordinates. Let’s use (row, col) with row 0 at top, column 0 at"
+      },
+      "90_A": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the order in which the cards are collected from top to bottom, we need to figure out the stacking order — i.e., which card is on top, which is second, etc.\n\nThe image shows five squares l"
+      },
+      "90_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the order in which the cards are collected from top to bottom, we need to figure out which card is on top (i.e., covers parts of others), then the next one under it, etc.\n\nWe are told: \"T"
+      },
+      "90_R": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the stacking order (i.e., the order in which the cards are collected from top to bottom), we need to identify which card is on top of which — i.e., for any two cards, if card A covers par"
+      },
+      "90_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The problem describes five square cards placed on top of each other, and the image shows their overlapping arrangement. We are told the cards are collected *up from top to bottom*, meaning we collect "
+      },
+      "126_A": {
+        "pred": "2",
+        "correct": false,
+        "parse_none": false,
+        "raw": "ANSWER: 2"
+      },
+      "126_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The ribbon is shown as a single continuous loop with multiple layers, and the scissors are positioned at one point, cutting through all layers at that location.\n\nWhen you cut a single continuous ribbo"
+      },
+      "126_R": {
+        "pred": "2",
+        "correct": false,
+        "parse_none": false,
+        "raw": "ANSWER: 2"
+      },
+      "126_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The image shows a single continuous ribbon that is folded multiple times, and a pair of scissors cutting straight down through the entire stack along a vertical dashed line.\n\nWhen you cut a folded rib"
+      }
+    },
+    {
+      "92_A": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell, and cheese in the bottom-right cell (specifically, the bottom-right cell — but note: the cheese is drawn in the bottom-right cell,"
+      },
+      "92_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell, and cheese in the bottom-right cell (specifically, the bottom-right cell — but looking at the image: the cheese is in the bottom-r"
+      },
+      "92_R": {
+        "pred": "6",
+        "correct": true,
+        "parse_none": false,
+        "raw": "ANSWER: 6"
+      },
+      "92_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "We are given a 3×3 grid (3 rows, 3 columns), with a mouse in the top-left cell and cheese in the bottom-right cell.\n\nLet’s first assign coordinates. Let’s use (row, col) with row 0 at top, column 0 at"
+      },
+      "90_A": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the order in which the cards are collected from top to bottom, we need to figure out the stacking order — i.e., which card is on top, which is second, etc.\n\nThe image shows five squares l"
+      },
+      "90_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the order in which the cards are collected from top to bottom, we need to figure out the stacking order — i.e., which card is on top, then the next, etc.\n\nWe are told: \"The cards are coll"
+      },
+      "90_R": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "To determine the stacking order (i.e., the order in which cards are collected from top to bottom), we need to identify which card is on top of which — i.e., for any two cards, if card A covers part of"
+      },
+      "90_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The problem describes five square cards placed on top of each other, and the image shows their overlapping arrangement. We are told the cards are collected *up from top to bottom*, meaning we collect "
+      },
+      "126_A": {
+        "pred": "2",
+        "correct": false,
+        "parse_none": false,
+        "raw": "ANSWER: 2"
+      },
+      "126_G": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The ribbon is shown as a single continuous loop with multiple layers, and the scissors are positioned at one point, cutting through all the layers at that location.\n\nWhen you cut a single continuous r"
+      },
+      "126_R": {
+        "pred": "2",
+        "correct": false,
+        "parse_none": false,
+        "raw": "ANSWER: 2"
+      },
+      "126_B": {
+        "pred": null,
+        "correct": false,
+        "parse_none": true,
+        "raw": "The image shows a single continuous ribbon that is folded multiple times, and a pair of scissors cutting straight down through the entire stack along a vertical dashed line.\n\nWhen you cut a folded rib"
+      }
+    }
+  ]
+}

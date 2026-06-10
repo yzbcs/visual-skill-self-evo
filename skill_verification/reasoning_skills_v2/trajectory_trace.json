@@ -1,0 +1,9 @@
+{
+  "name": "运动轨迹追踪",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": "物体滚动、旋转、轨迹的几何问题",
+  "tools": ["trace_rolling_object"],
+  "action": "解决运动轨迹问题：1. 识别运动物体的形状边数（如等边三角形=3，正方形=4）；2. 识别路径的形状边数（如正方形路径=4）；3. 使用 trace_rolling_object 工具计算；4. 分步骤追踪关键点位置，记录物体每个角在每个位置的状态；5. 根据最终角度判断朝向。\n\ntrace_rolling_object(sides_count=物体边数, path_sides=路径边数, roll_count=滚动圈数) 返回最终角度。",
+  "example": "等边三角形滚正方形一圈：trace_rolling_object(3, 4, 1) 返回 final_angle=120（即朝上）"
+}

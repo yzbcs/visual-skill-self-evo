@@ -1,0 +1,9 @@
+{
+  "name": "单位换算确认",
+  "domain": "mathvista",
+  "skill_type": "reasoning",
+  "trigger": "物理计算题（弹簧、力学、电学等），需要单位换算",
+  "action": "解决物理计算题：1. 先识别题目要求的最终单位（如：米、厘米、保留几位小数）；2. 在计算过程中保留精确值；3. 最终答案严格按题目要求的单位输出；4. 如果答案是小数，确认小数位数要求；5. 检查：0.01155 m 和 1.2 m 是完全不同的数量级，不要混淆单位。",
+  "applicable_questions": ["spring", "force", "distance", "velocity", "unit", "meter", "cm"],
+  "expected_improvement": "修复因单位问题导致的计算错误"
+}

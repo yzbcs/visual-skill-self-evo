@@ -1,0 +1,84 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+Q92: type=NUM, gt=6
+Q90: type=MC, gt=E
+Q126: type=NUM, gt=12
+
+############################################################
+ROUND 1/3
+############################################################
+  Q92 A: ? (pred=None, gt=6)
+  Q92 G: ? (pred=None, gt=6)
+  Q92 R: Y (pred=6, gt=6)
+  Q92 B: ? (pred=None, gt=6)
+  Q90 A: ? (pred=None, gt=E)
+  Q90 G: ? (pred=None, gt=E)
+  Q90 R: ? (pred=None, gt=E)
+  Q90 B: ? (pred=None, gt=E)
+  Q126 A: N (pred=2, gt=12)
+  Q126 G: ? (pred=None, gt=12)
+  Q126 R: N (pred=2, gt=12)
+  Q126 B: ? (pred=None, gt=12)
+
+############################################################
+ROUND 2/3
+############################################################
+  Q92 A: ? (pred=None, gt=6)
+  Q92 G: ? (pred=None, gt=6)
+  Q92 R: Y (pred=6, gt=6)
+  Q92 B: ? (pred=None, gt=6)
+  Q90 A: ? (pred=None, gt=E)
+  Q90 G: ? (pred=None, gt=E)
+  Q90 R: ? (pred=None, gt=E)
+  Q90 B: ? (pred=None, gt=E)
+  Q126 A: N (pred=2, gt=12)
+  Q126 G: ? (pred=None, gt=12)
+  Q126 R: N (pred=2, gt=12)
+  Q126 B: ? (pred=None, gt=12)
+
+############################################################
+ROUND 3/3
+############################################################
+  Q92 A: ? (pred=None, gt=6)
+  Q92 G: ? (pred=None, gt=6)
+  Q92 R: Y (pred=6, gt=6)
+  Q92 B: ? (pred=None, gt=6)
+  Q90 A: ? (pred=None, gt=E)
+  Q90 G: ? (pred=None, gt=E)
+  Q90 R: ? (pred=None, gt=E)
+  Q90 B: ? (pred=None, gt=E)
+  Q126 A: N (pred=2, gt=12)
+  Q126 G: ? (pred=None, gt=12)
+  Q126 R: N (pred=2, gt=12)
+  Q126 B: ? (pred=None, gt=12)
+
+============================================================
+AGGREGATE (3 rounds)
+============================================================
+
+  QID   GT │     A     G     R     B │  A?  G?  R?  B?
+-----------------------------------------------------------------
+Q  92    6 │  0/3  0/3  3/3  0/3 │   3   3   0   3
+Q  90    E │  0/3  0/3  0/3  0/3 │   3   3   3   3
+Q 126   12 │  0/3  0/3  0/3  0/3 │   0   3   0   3
+
+============================================================
+Q92 ABLATION DETAIL
+============================================================
+
+Round │        A        G        R        B
+--------------------------------------------------
+    1 │     NONE     NONE      ✓ 6     NONE
+    2 │     NONE     NONE      ✓ 6     NONE
+    3 │     NONE     NONE      ✓ 6     NONE
+
+Format rescue (Q92 parse_none → parsed):
+  A: 3/3 none  G: 3/3  R: 0/3  B: 3/3
+
+Reasoning rescue (Q92 correct):
+  A: 0/3  G: 0/3  R: 3/3  B: 0/3
+
+Content advantage analysis:
+  G (0/3) ≥ B (0/3): FORMAT/GENERIC EFFECT, NOT CONTENT
+
+Saved: /home/sun/image_skill_thinker/exp1_tool_validate/results/reasoning_skill_ablation_23e/step23e_summary.json

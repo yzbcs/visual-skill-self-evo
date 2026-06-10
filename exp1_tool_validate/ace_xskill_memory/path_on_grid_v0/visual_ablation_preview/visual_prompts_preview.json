@@ -1,0 +1,70 @@
+[
+  {
+    "qid": "1301",
+    "group": "C",
+    "question": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, including that adjacent diagonally.)\n<image1>",
+    "options": [],
+    "answer": "4",
+    "image_hash": "786fd50b223b73bd",
+    "prompt_hash": "465ae55377aa",
+    "skill_injected": "adapted_1301.md",
+    "selected_experiences": [
+      "E1"
+    ],
+    "skill_source": "adapted",
+    "prompt_text": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, including that adjacent diagonally.)\nPlease give the answer first on its own line as \"ANSWER: <answer>\",\nthen write at most one short sentence of justification.\n\n---\n# Adapted Skill \u2014 Q1301 (King Moves, Shortest Paths)\n\n## Task type: count_shortest_paths  |  path_set=shortest\n\n## What to extract (from the image)\n- Coordinate mode: **cell/square**, because the question says the king travels from square to square.\n- Grid: count ACTUAL cell rows and cell cols from the visible square bands.\n- Start: top-left square = (1,1)\n- Target: bottom-right square = (cell_rows, cell_cols)\n- allowed_moves: **ALL 8 directions** (king moves = any adjacent square)\n  \u2014 The phrase \"any adjacent square\" means 8-directional movement.\n  \u2014 Expand immediately to: right, down, left, up, up_right, down_right, up_left, down_left\n- blocked_cells: typically none for king-move grids\n- task: count shortest paths (minimum number of moves)\n\n## Critical visual gate: extract cell rows/cols FIRST\nDo NOT assume any fixed size and do NOT use node/intersection counts.\nIf a tool is available, run a grid-line/projection check and inspect the overlay.\n\nRequired intermediate state before solving:\n```\nGRID_CHECK:\ncoordinate_mode = cell\nhorizontal_grid_lines = <count or list>\nvertical_grid_lines = <count or list>\ncell_rows = horizontal_grid_lines - 1\ncell_cols = vertical_grid_lines - 1\nstart_square = (1,1)\ntarget_square = (cell_rows, cell_cols)\n```\n\nIf the visual count is uncertain, zoom/crop the grid and recount before answering.\n\n## King shortest-path formula\nGiven start (r1,c1) and target (r2,c2):\n- row_diff = abs(r2 - r1)\n- col_diff = abs(c2 - c1)\n- shorter = min(row_diff, col_diff)\n- longer = max(row_diff, col_diff)\n- **shortest path length = longer**\n- **number of shortest paths = C(longer, shorter)**\n  (choose which of the longer-direction moves are diagonal vs orthogonal)\n\n## Key instruction\nFor this empty king-move grid, compute:\n- row_diff = cell_rows - 1\n- col_diff = cell_cols - 1\n- shortest path length = max(row_diff, col_diff)\n- answer = C(max(row_diff, col_diff), min(row_diff, col_diff))\n\nYou may cross-check with BFS + DP on the shortest-path DAG.\n\n## What to avoid\n- Partial move expansion (3 moves only) \u2192 solver returns wrong count.\n- Using path_set=\"all\" \u2192 overcounts.\n- Using node/intersection dimensions for a square-movement problem.\n- Assuming a fixed grid size without visually counting cell rows/cols.\n- Using blocked-cell validation for non-obstacle grids.\n\n\nANSWER: <your answer here>\nReason: <short justification>"
+  },
+  {
+    "qid": "1301",
+    "group": "D",
+    "question": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, including that adjacent diagonally.)\n<image1>",
+    "options": [],
+    "answer": "4",
+    "image_hash": "786fd50b223b73bd",
+    "prompt_hash": "4016080c2eb2",
+    "skill_injected": "irrelevant_stacking_order_skill.md",
+    "selected_experiences": [],
+    "skill_source": "irrelevant",
+    "prompt_text": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, including that adjacent diagonally.)\nPlease give the answer first on its own line as \"ANSWER: <answer>\",\nthen write at most one short sentence of justification.\n\n---\n[Skill Reference \u2014 unrelated domain]\n# Skill: Stacking Order / Arrangement\n\n## When to Use\nTrigger this skill when the question asks about:\n- Determining the order of items in a stack or pile\n- Which item is on top / at the bottom / in the middle\n- Physical arrangement or stacking sequence\n- Layer ordering based on visual overlap\n\n## Workflow\n1. Identify all items mentioned in the problem.\n2. Note any explicit ordering constraints (e.g., \"A is on top of B\").\n3. Build a directed graph of above/below relationships.\n4. Topological sort to determine final stacking order.\n5. Answer the question about position in the stack.\n\n## Example\n\"If circle is on top of square, and square is on top of triangle,\nthen from bottom to top: triangle \u2192 square \u2192 circle.\"\n\n## Output Policy\nANSWER: <your answer here>\nReason: <short explanation>\n\n\nANSWER: <your answer here>\nReason: <short justification>"
+  },
+  {
+    "qid": "739",
+    "group": "C",
+    "question": "Six cars are parked on a parking. Someone wants to move from $S$ to $F$. His route must be as short as possible. Which of the following routes is the shortest?\n<image1>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "All routes are equal"
+    ],
+    "answer": "B",
+    "image_hash": "8f2402bd67f47f12",
+    "prompt_hash": "4ad602f32cf6",
+    "skill_injected": "adapted_739.md",
+    "selected_experiences": [
+      "NEG_E4"
+    ],
+    "skill_source": "adapted",
+    "prompt_text": "Six cars are parked on a parking. Someone wants to move from $S$ to $F$. His route must be as short as possible. Which of the following routes is the shortest?\n  (A) A\n  (B) B\n  (C) C\n  (D) D\n  (E) All routes are equal\n\nPlease give the answer first on its own line as \"ANSWER: <answer>\",\nthen write at most one short sentence of justification.\n\n---\n# DO NOT USE \u2014 path_on_grid skill does not apply to Q739\n\n## Reason: not an obstacle-grid path problem; it's a drawn-route length comparison\n\nQ739 shows a parking lot grid with pre-drawn candidate routes (A, B, C, D).\nThe question asks: which route is the shortest?\nThis is a **geometric length comparison** of pre-drawn paths, NOT a\ntraversable-grid pathfinding problem with obstacles.\n\nThe path_on_grid skill's E3/E4 blocked-cell validation does NOT apply here\nbecause the routes are drawn on the grid surface \u2014 they are not constrained\nby obstacle avoidance in the way an obstacle-grid solver would navigate.\n\n## What applies instead\nRoute-length comparison skill:\n1. Measure/compare geometric length of each drawn route.\n2. Count steps or grid cells traversed by each labeled route.\n3. Pick the shortest (minimum steps / minimum cells).\n\n## Why path_on_grid misleads\nE3/E4 blocked-cell validation was designed for navigating around obstacles.\nApplying it to Q739 causes the model to second-guess drawn routes as if they\nwere obstacle-avoiding BFS solutions, leading to wrong answer selection.\n\n## Classification\n- type: route_length_comparison\n- convertible: false for path_on_grid skill\n- correct framing: geometric length of pre-drawn routes\n- prior misclassification: treated as obstacle-grid route validation\n\n\nANSWER: <your answer here>\nReason: <short justification>"
+  },
+  {
+    "qid": "739",
+    "group": "D",
+    "question": "Six cars are parked on a parking. Someone wants to move from $S$ to $F$. His route must be as short as possible. Which of the following routes is the shortest?\n<image1>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "All routes are equal"
+    ],
+    "answer": "B",
+    "image_hash": "8f2402bd67f47f12",
+    "prompt_hash": "1327bf87fbd8",
+    "skill_injected": "irrelevant_stacking_order_skill.md",
+    "selected_experiences": [],
+    "skill_source": "irrelevant",
+    "prompt_text": "Six cars are parked on a parking. Someone wants to move from $S$ to $F$. His route must be as short as possible. Which of the following routes is the shortest?\n  (A) A\n  (B) B\n  (C) C\n  (D) D\n  (E) All routes are equal\n\nPlease give the answer first on its own line as \"ANSWER: <answer>\",\nthen write at most one short sentence of justification.\n\n---\n[Skill Reference \u2014 unrelated domain]\n# Skill: Stacking Order / Arrangement\n\n## When to Use\nTrigger this skill when the question asks about:\n- Determining the order of items in a stack or pile\n- Which item is on top / at the bottom / in the middle\n- Physical arrangement or stacking sequence\n- Layer ordering based on visual overlap\n\n## Workflow\n1. Identify all items mentioned in the problem.\n2. Note any explicit ordering constraints (e.g., \"A is on top of B\").\n3. Build a directed graph of above/below relationships.\n4. Topological sort to determine final stacking order.\n5. Answer the question about position in the stack.\n\n## Example\n\"If circle is on top of square, and square is on top of triangle,\nthen from bottom to top: triangle \u2192 square \u2192 circle.\"\n\n## Output Policy\nANSWER: <your answer here>\nReason: <short explanation>\n\n\nANSWER: <your answer here>\nReason: <short justification>"
+  }
+]

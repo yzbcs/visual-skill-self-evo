@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Exp1 工具调用验证实验 — 结果总览</title>
+<style>
+body { font-family: -apple-system, "Segoe UI", sans-serif; background: #0d1117; color: #e6edf3; margin: 0; padding: 20px; }
+h1 { text-align: center; font-size: 22px; margin-bottom: 4px; }
+h2 { font-size: 16px; color: #8b949e; text-align: center; margin-top: 0; font-weight: normal; }
+.section { max-width: 900px; margin: 24px auto; background: #161b22; border-radius: 10px; padding: 20px; border: 1px solid #30363d; }
+.section h3 { margin: 0 0 16px 0; font-size: 15px; color: #58a6ff; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: #21262d; color: #8b949e; padding: 8px 12px; text-align: center; font-weight: 600; }
+td { padding: 8px 12px; text-align: center; border-top: 1px solid #21262d; }
+tr:hover td { background: #1c2128; }
+.highlight { color: #3fb950; font-weight: 700; }
+.best { background: #1a3a1a; }
+.bar-group { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.bar-label { width: 180px; text-align: right; font-size: 13px; color: #8b949e; flex-shrink: 0; }
+.bar-track { flex: 1; height: 28px; background: #21262d; border-radius: 4px; position: relative; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 4px; display: flex; align-items: center; justify-content: flex-end; padding-right: 8px; font-size: 12px; font-weight: 600; color: #fff; min-width: 40px; transition: width 0.5s; }
+.bar-value { font-size: 13px; font-weight: 700; width: 120px; text-align: left; flex-shrink: 0; color: #e6edf3; }
+.green { background: #238636; }
+.blue { background: #1f6feb; }
+.orange { background: #d29922; }
+.red { background: #da3633; }
+.purple { background: #8957e5; }
+.cyan { background: #1b8c8c; }
+.gray { background: #484f58; }
+.net-pos { color: #3fb950; }
+.net-neg { color: #da3633; }
+.insight-box { background: #1c2128; border-left: 3px solid #d29922; padding: 12px 16px; margin: 12px 0; font-size: 13px; color: #8b949e; }
+.insight-box strong { color: #d29922; }
+</style>
+</head>
+<body>
+<h1>Exp1: 工具调用验证实验</h1>
+<h2>VStarBench 39 题 | qwen3-vl-flash | 20 轮迭代 | 最优: 17/39 = 43.6%</h2>
+
+<!-- 全条件正确率对比 -->
+<div class="section">
+<h3>全条件正确率对比</h3>
+<div class="bar-group">
+  <span class="bar-label">Baseline (无技能无工具)</span>
+  <div class="bar-track"><div class="bar-fill blue" style="width:38.5%"></div></div>
+  <span class="bar-value">15/39 (38.5%)</span>
+</div>
+<div class="bar-group">
+  <span class="bar-label">纯工具 (无技能)</span>
+  <div class="bar-track"><div class="bar-fill red" style="width:25.6%"></div></div>
+  <span class="bar-value">10/39 (25.6%)</span>
+</div>
+<div class="bar-group">
+  <span class="bar-label">纯文字技能 v1 (详细策略)</span>
+  <div class="bar-track"><div class="bar-fill red" style="width:30.8%"></div></div>
+  <span class="bar-value">12/39 (30.8%)</span>
+</div>
+<div class="bar-group">
+  <span class="bar-label">纯文字技能 v2 (排除法)</span>
+  <div class="bar-track"><div class="bar-fill orange" style="width:35.9%"></div></div>
+  <span class="bar-value">14/39 (35.9%)</span>
+</div>
+<div class="bar-group">
+  <span class="bar-label">纯文字技能 v3 (物理特征)</span>
+  <div class="bar-track"><div class="bar-fill orange" style="width:33.3%"></div></div>
+  <span class="bar-value">13/39 (33.3%)</span>
+</div>
+<div class="bar-group">
+  <span class="bar-label">工具+技能驱动 ★</span>
+  <div class="bar-track"><div class="bar-fill green" style="width:43.6%"></div></div>
+  <span class="bar-value highlight">17/39 (43.6%) ★</span>
+</div>
+</div>
+
+<!-- 按类别 -->
+<div class="section">
+<h3>按类别正确率</h3>
+<table>
+<tr><th>方案</th><th>总分</th><th>direct_attributes (22)</th><th>relative_position (17)</th></tr>
+<tr class="best"><td><strong>工具+技能 ★</strong></td><td><strong>17/39</strong></td><td>6/22 (27.3%)</td><td class="highlight">11/17 (64.7%)</td></tr>
+<tr><td>Baseline</td><td>15/39</td><td class="highlight">8/22 (36.4%)</td><td>7/17 (41.2%)</td></tr>
+<tr><td>纯文字技能 v1</td><td>12/39</td><td style="color:#da3633">2/22 (9.1%)</td><td>10/17 (58.8%)</td></tr>
+<tr><td>纯文字技能 v2</td><td>14/39</td><td>4/22 (18.2%)</td><td>10/17 (58.8%)</td></tr>
+<tr><td>纯文字技能 v3</td><td>13/39</td><td>4/22 (18.2%)</td><td>9/17 (52.9%)</td></tr>
+<tr><td>纯工具</td><td>10/39</td><td>5/22 (22.7%)</td><td>5/17 (29.4%)</td></tr>
+</table>
+</div>
+
+<!-- 核心结论 -->
+<div class="section">
+<h3>核心结论</h3>
+<div class="insight-box">
+<strong>结论 1: 工具+技能仅有边际效果</strong><br>
+最优方案比 baseline 只多对了 2 题（Net = +2）。位置题受益于几何计算（+4），属性题受限于检测精度（-2）。
+</div>
+<div class="insight-box">
+<strong>结论 2: 纯工具和纯文字技能都无效</strong><br>
+纯工具: -12.9%，纯文字技能三次尝试: -7.7% ~ -2.6%，全部不如 baseline。模型自己的视觉判断是这 39 题上最强的基线。
+</div>
+<div class="insight-box">
+<strong>结论 3: 文字技能只能纠正推理错误，不能改善视觉感知</strong><br>
+位置技能有效是因为纠正了推理 bug（左右坐标系混淆）。属性题的错误在视觉感知层面，三种文字技能写法全部让属性题变差。
+</div>
+<div class="insight-box">
+<strong>结论 4: VStarBench 不是验证"技能+工具"框架的最佳 benchmark</strong><br>
+VStarBench 太吃视觉定位能力，导致工具和文字技能都难以发挥价值。应换定位需求更弱的 benchmark。
+</div>
+</div>
+
+<!-- 工具+技能方案详情 -->
+<div class="section">
+<h3>工具+技能最优方案详情 (Round 16)</h3>
+<table>
+<tr><th>指标</th><th>值</th></tr>
+<tr><td>正确率</td><td><strong>17/39 = 43.6%</strong></td></tr>
+<tr><td>Helped / Hurt / Net</td><td>10 / 8 / <span class="net-pos">+2</span></td></tr>
+<tr><td>工具调用总数</td><td>82 次</td></tr>
+<tr><td>detect_objects</td><td>52 次</td></tr>
+<tr><td>compare_positions</td><td>20 次</td></tr>
+<tr><td>crop</td><td>5 次</td></tr>
+<tr><td>find_color_dominant</td><td>4 次</td></tr>
+<tr><td>count_objects</td><td>1 次</td></tr>
+</table>
+</div>
+
+</body>
+</html>

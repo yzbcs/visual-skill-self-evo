@@ -1,0 +1,284 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+Q35: rotation_trigger=False
+Q99: rotation_trigger=False
+Q1301: rotation_trigger=False
+Q210: rotation_trigger=False
+Q231: rotation_trigger=True [ROTATION]
+Q126: rotation_trigger=False
+Q213: rotation_trigger=False
+Q286: rotation_trigger=False
+Q59: rotation_trigger=True [ROTATION]
+Q4: rotation_trigger=False
+Q41: rotation_trigger=False
+Q1011: rotation_trigger=True [ROTATION]
+Q104: rotation_trigger=True [ROTATION]
+Q11: rotation_trigger=True [ROTATION]
+Q114: rotation_trigger=True [ROTATION]
+Q115: rotation_trigger=True [ROTATION]
+Q1039: rotation_trigger=False
+Q105: rotation_trigger=False
+Q1060: rotation_trigger=False
+Q107: rotation_trigger=False
+
+############################################################
+ROUND 1/3
+############################################################
+
+  Q35 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=4, b=4, c=None, gt=3)
+
+  Q99 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=D, b=E, c=None, gt=C)
+
+  Q1301 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=6, b=None, c=None, gt=4)
+
+  Q210 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=None, b=None, c=None, gt=20)
+
+  Q231 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=N B=N C=N  (a=D, b=None, c=None, gt=C)
+
+  Q126 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=6, b=1, c=None, gt=12)
+
+  Q213 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=None, b=None, c=None, gt=D)
+
+  Q286 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=D, b=None, c=None, gt=E)
+
+  Q59 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=N B=N C=N  (a=None, b=None, c=None, gt=C)
+
+  Q4 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=2, b=1, c=None, gt=6)
+
+  Q41 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=7, b=10, c=None, gt=5)
+
+  Q1011 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=N B=N C=N  (a=E, b=E, c=E, gt=A)
+
+  Q104 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=N B=N C=N  (a=10, b=None, c=10, gt=2)
+
+  Q11 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=Y B=N C=N  (a=7, b=None, c=None, gt=7)  B-HURT,C-HURT
+
+  Q114 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=N B=N C=N  (a=13, b=None, c=13, gt=8)
+
+  Q115 (round 1)...
+    simple_sheet: (612, 1316)
+    rotation_sheet: (916, 660)
+    A=N B=N C=N  (a=None, b=1, c=None, gt=3)
+
+  Q1039 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=1, b=5, c=None, gt=4)
+
+  Q105 (round 1)...
+    simple_sheet: (612, 1316)
+    A=Y B=N C=-  (a=D, b=C, c=None, gt=D)  B-HURT
+
+  Q1060 (round 1)...
+    simple_sheet: (612, 1316)
+    A=Y B=Y C=-  (a=2, b=2, c=None, gt=2)
+
+  Q107 (round 1)...
+    simple_sheet: (612, 1316)
+    A=N B=N C=-  (a=B, b=B, c=None, gt=D)
+
+############################################################
+ROUND 2/3
+############################################################
+
+  Q35 (round 2)...
+    A=N B=N C=-  (a=4, b=4, c=None, gt=3)
+
+  Q99 (round 2)...
+    A=N B=N C=-  (a=D, b=E, c=None, gt=C)
+
+  Q1301 (round 2)...
+    A=N B=N C=-  (a=6, b=None, c=None, gt=4)
+
+  Q210 (round 2)...
+    A=N B=N C=-  (a=None, b=None, c=None, gt=20)
+
+  Q231 (round 2)...
+    A=N B=N C=N  (a=D, b=None, c=None, gt=C)
+
+  Q126 (round 2)...
+    A=N B=N C=-  (a=6, b=1, c=None, gt=12)
+
+  Q213 (round 2)...
+    A=N B=N C=-  (a=None, b=None, c=None, gt=D)
+
+  Q286 (round 2)...
+    A=N B=N C=-  (a=D, b=None, c=None, gt=E)
+
+  Q59 (round 2)...
+    A=N B=N C=N  (a=None, b=None, c=None, gt=C)
+
+  Q4 (round 2)...
+    A=N B=N C=-  (a=2, b=1, c=None, gt=6)
+
+  Q41 (round 2)...
+    A=N B=N C=-  (a=7, b=10, c=None, gt=5)
+
+  Q1011 (round 2)...
+    A=N B=N C=N  (a=E, b=E, c=E, gt=A)
+
+  Q104 (round 2)...
+    A=N B=N C=N  (a=10, b=None, c=10, gt=2)
+
+  Q11 (round 2)...
+    A=Y B=N C=N  (a=7, b=None, c=None, gt=7)  B-HURT,C-HURT
+
+  Q114 (round 2)...
+    A=N B=N C=N  (a=13, b=None, c=13, gt=8)
+
+  Q115 (round 2)...
+    A=N B=N C=N  (a=None, b=1, c=None, gt=3)
+
+  Q1039 (round 2)...
+    A=N B=N C=-  (a=1, b=5, c=None, gt=4)
+
+  Q105 (round 2)...
+    A=N B=N C=-  (a=C, b=C, c=None, gt=D)
+
+  Q1060 (round 2)...
+    A=Y B=Y C=-  (a=2, b=2, c=None, gt=2)
+
+  Q107 (round 2)...
+    A=N B=N C=-  (a=B, b=B, c=None, gt=D)
+
+############################################################
+ROUND 3/3
+############################################################
+
+  Q35 (round 3)...
+    A=N B=N C=-  (a=4, b=4, c=None, gt=3)
+
+  Q99 (round 3)...
+    A=N B=N C=-  (a=D, b=E, c=None, gt=C)
+
+  Q1301 (round 3)...
+    A=N B=N C=-  (a=6, b=None, c=None, gt=4)
+
+  Q210 (round 3)...
+    A=N B=N C=-  (a=None, b=None, c=None, gt=20)
+
+  Q231 (round 3)...
+    A=N B=N C=N  (a=D, b=None, c=None, gt=C)
+
+  Q126 (round 3)...
+    A=N B=N C=-  (a=6, b=1, c=None, gt=12)
+
+  Q213 (round 3)...
+    A=N B=N C=-  (a=None, b=None, c=None, gt=D)
+
+  Q286 (round 3)...
+    A=N B=N C=-  (a=D, b=None, c=None, gt=E)
+
+  Q59 (round 3)...
+    A=N B=N C=N  (a=None, b=None, c=None, gt=C)
+
+  Q4 (round 3)...
+    A=N B=N C=-  (a=2, b=1, c=None, gt=6)
+
+  Q41 (round 3)...
+    A=N B=N C=-  (a=7, b=10, c=None, gt=5)
+
+  Q1011 (round 3)...
+    A=N B=N C=N  (a=E, b=E, c=E, gt=A)
+
+  Q104 (round 3)...
+    A=N B=N C=N  (a=10, b=None, c=10, gt=2)
+
+  Q11 (round 3)...
+    A=Y B=N C=N  (a=7, b=None, c=None, gt=7)  B-HURT,C-HURT
+
+  Q114 (round 3)...
+    A=N B=N C=N  (a=13, b=None, c=13, gt=8)
+
+  Q115 (round 3)...
+    A=N B=N C=N  (a=None, b=1, c=None, gt=3)
+
+  Q1039 (round 3)...
+    A=N B=N C=-  (a=1, b=5, c=None, gt=4)
+
+  Q105 (round 3)...
+    A=Y B=N C=-  (a=D, b=C, c=None, gt=D)  B-HURT
+
+  Q1060 (round 3)...
+    A=Y B=Y C=-  (a=2, b=2, c=None, gt=2)
+
+  Q107 (round 3)...
+    A=N B=N C=-  (a=B, b=B, c=None, gt=D)
+
+============================================================
+AGGREGATE ANALYSIS (3 rounds)
+============================================================
+
+   QID   GT   A   B   C  B>A  B-H  C>A  C-H  b-res  b-hrt  c-res  c-hrt
+-------------------------------------------------------------------------------------
+Q   35    3   0   0   -    0    0    -    -                            
+Q   99    C   0   0   -    0    0    -    -                            
+Q 1301    4   0   0   -    0    0    -    -                            
+Q  210   20   0   0   -    0    0    -    -                            
+Q  231    C   0   0   0    0    0    0    0                            
+Q  126   12   0   0   -    0    0    -    -                            
+Q  213    D   0   0   -    0    0    -    -                            
+Q  286    E   0   0   -    0    0    -    -                            
+Q   59    C   0   0   0    0    0    0    0                            
+Q    4    6   0   0   -    0    0    -    -                            
+Q   41    5   0   0   -    0    0    -    -                            
+Q 1011    A   0   0   0    0    0    0    0                            
+Q  104    2   0   0   0    0    0    0    0                            
+Q   11    7   3   0   0    0    3    0    3             Y             Y
+Q  114    8   0   0   0    0    0    0    0                            
+Q  115    3   0   0   0    0    0    0    0                            
+Q 1039    4   0   0   -    0    0    -    -                            
+Q  105    D   2   0   -    0    2    -    -             Y              
+Q 1060    2   3   3   -    0    0    -    -                            
+Q  107    D   0   0   -    0    0    -    -                            
+
+Summary (20 questions, 3 rounds, 7 with rotation triggered):
+  B rescue over A (round-instances): 0
+  B hurt A (round-instances):         5
+  C rescue over A (round-instances):   0
+  C hurt A (round-instances):          3
+
+Stable metrics (≥2/3):
+  stable B rescue: 0
+  stable B hurt:   2
+  stable C rescue: 0
+  stable C hurt:   1
+
+Verdict: STOP: simple skill rescue < 3 (B=0, C=0)
+
+Saved: /home/sun/image_skill_thinker/exp1_tool_validate/results/simple_visual_skill_pilot/step21_summary.json

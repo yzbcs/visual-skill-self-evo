@@ -1,0 +1,120 @@
+{
+  "task_id": "task_647359",
+  "task_family": "multiple_choice",
+  "question": "In what direction are the pedestrians ahead crossing?\n\nA. Left to right.\nB. Right to left.\nPlease answer directly with only the letter of the correct option and nothing else.",
+  "proposals": [
+    {
+      "role": "perception",
+      "operation_sequence": [
+        {
+          "step": 1,
+          "action": "识别图像中的行人位置和移动方向",
+          "result": "在道路中央有两名行人正在横穿马路",
+          "evidence": "图像中可以看到两名穿着反光背心的行人位于道路中央，正从左侧向右侧移动"
+        },
+        {
+          "step": 2,
+          "action": "判断行人的移动方向",
+          "result": "行人是从左向右横穿马路",
+          "evidence": "行人的身体朝向和步态显示他们正从画面左侧走向右侧"
+        },
+        {
+          "step": 3,
+          "action": "匹配选项与观察结果",
+          "result": "正确答案是A. Left to right",
+          "evidence": "行人从左向右移动，符合选项A的描述"
+        }
+      ],
+      "perceived_objects": [],
+      "answer": "A",
+      "raw_output": "```json\n{\n    \"operation_sequence\": [\n        {\n            \"step\": 1,\n            \"action\": \"识别图像中的行人位置和移动方向\",\n            \"result\": \"在道路中央有两名行人正在横穿马路\",\n            \"evidence\": \"图像中可以看到两名穿着反光背心的行人位于道路中央，正从左侧向右侧移动\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"判断行人的移动方向\",\n            \"result\": \"行人是从左向右横穿马路\",\n            \"evidence\": \"行人的身体朝向和步态显示他们正从画面左侧走向右侧\"\n        },\n        {\n            \"step\": 3,\n            \"action\": \"匹配选项与观察结果\",\n            \"result\": \"正确答案是A. Left to right\",\n            \"evidence\": \"行人从左向右移动，符合选项A的描述\"\n        }\n    ],\n    \"answer\": \"A\"\n}\n```"
+    },
+    {
+      "role": "calculation",
+      "operation_sequence": [
+        {
+          "step": 1,
+          "action": "观察图像中行人所在的位置和移动方向",
+          "result": "在道路中央，有两名行人正在横穿马路",
+          "evidence": "图像显示两名穿着反光背心的行人正从左侧向右侧横穿马路"
+        },
+        {
+          "step": 2,
+          "action": "确定行人的移动方向",
+          "result": "行人从左向右移动",
+          "evidence": "行人位于道路左侧，正走向道路右侧，且其身体朝向为右方"
+        }
+      ],
+      "problem_understanding": "",
+      "answer": "A",
+      "raw_output": "```json\n{\n    \"operation_sequence\": [\n        {\n            \"step\": 1,\n            \"action\": \"观察图像中行人所在的位置和移动方向\",\n            \"result\": \"在道路中央，有两名行人正在横穿马路\",\n            \"evidence\": \"图像显示两名穿着反光背心的行人正从左侧向右侧横穿马路\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"确定行人的移动方向\",\n            \"result\": \"行人从左向右移动\",\n            \"evidence\": \"行人位于道路左侧，正走向道路右侧，且其身体朝向为右方\"\n        }\n    ],\n    \"answer\": \"A\"\n}\n```"
+    },
+    {
+      "role": "verification",
+      "operation_sequence": [
+        {
+          "step": 1,
+          "action": "观察图像中行人所在的位置和移动方向",
+          "result": "在道路中央，有两名行人正在横穿马路",
+          "evidence": "图像中间偏左位置可见两名穿着反光背心的行人，正从左侧向右侧移动"
+        },
+        {
+          "step": 2,
+          "action": "判断行人的移动方向",
+          "result": "行人从画面左侧向右侧移动",
+          "evidence": "行人的身体朝向和步态显示他们正从左向右穿过街道"
+        },
+        {
+          "step": 3,
+          "action": "确认选项与观察结果的一致性",
+          "result": "选项A（Left to right）与观察到的行人移动方向一致",
+          "evidence": "行人从左至右横穿马路，符合选项A的描述"
+        }
+      ],
+      "verification_checks": [],
+      "confidence": "medium",
+      "answer": "A",
+      "raw_output": "```json\n{\n    \"operation_sequence\": [\n        {\n            \"step\": 1,\n            \"action\": \"观察图像中行人所在的位置和移动方向\",\n            \"result\": \"在道路中央，有两名行人正在横穿马路\",\n            \"evidence\": \"图像中间偏左位置可见两名穿着反光背心的行人，正从左侧向右侧移动\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"判断行人的移动方向\",\n            \"result\": \"行人从画面左侧向右侧移动\",\n            \"evidence\": \"行人的身体朝向和步态显示他们正从左向右穿过街道\"\n        },\n        {\n            \"step\": 3,\n            \"action\": \"确认选项与观察结果的一致性\",\n            \"result\": \"选项A（Left to right）与观察到的行人移动方向一致\",\n            \"evidence\": \"行人从左至右横穿马路，符合选项A的描述\"\n        }\n    ],\n    \"answer\": \"A\"\n}\n```"
+    }
+  ],
+  "aggregator_output": {
+    "consensus_answer": "A",
+    "confidence": 1.0,
+    "has_disagreement": false,
+    "disagreement_reason": "",
+    "reasoning_summary": "perception, calculation, verification 达成共识：A",
+    "voting_result": {
+      "counts": {
+        "A": 3
+      },
+      "total_voters": 3
+    },
+    "reasoning_chain_issues": []
+  },
+  "tool_calls": [],
+  "final_answer": "B",
+  "ground_truth": "B",
+  "outcome": "success",
+  "failure_signature": null,
+  "reasoning_trace": [
+    {
+      "role": "perception",
+      "answer": "A",
+      "steps": [],
+      "observation": ""
+    },
+    {
+      "role": "calculation",
+      "answer": "A",
+      "steps": [],
+      "observation": ""
+    },
+    {
+      "role": "verification",
+      "answer": "A",
+      "steps": [],
+      "observation": ""
+    }
+  ],
+  "timestamp": "2026-04-26T00:45:36.728010"
+}

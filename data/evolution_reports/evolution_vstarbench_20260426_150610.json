@@ -1,0 +1,31 @@
+{
+  "benchmark": "vstarbench",
+  "task_ids": [
+    "vstarbench_4",
+    "vstarbench_15"
+  ],
+  "total_rounds": 1,
+  "rounds": [
+    {
+      "round_num": 1,
+      "total": 2,
+      "success": 1,
+      "failed": 1,
+      "accuracy": 0.5,
+      "skill_count": 1,
+      "used_skills_count": 0,
+      "batch_id": "vstarbench_evo_round1_20260426_150440",
+      "duration_seconds": 89.70848727226257,
+      "task_results": "..."
+    }
+  ],
+  "initial_skill_count": 0,
+  "final_skill_count": 1,
+  "final_accuracy": 0.5,
+  "best_round": 1,
+  "best_accuracy": 0.5,
+  "skill_progression": [
+    1
+  ],
+  "created_at": "2026-04-26T15:04:40.998821"
+}

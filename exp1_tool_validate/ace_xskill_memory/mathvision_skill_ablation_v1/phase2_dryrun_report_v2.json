@@ -1,0 +1,38 @@
+{
+  "total_records": 21,
+  "total_samples": 7,
+  "expected_records": 21,
+  "records_match": true,
+  "errors": [],
+  "validation_passed": true,
+  "probe_results": {
+    "1301": {
+      "cell_rows": 5,
+      "cell_cols": 4
+    },
+    "417": {
+      "cell_rows": 5,
+      "cell_cols": 4
+    },
+    "1709": {
+      "cell_rows": 2,
+      "cell_cols": 4
+    }
+  },
+  "checks": {
+    "all_have_prompt_hash": true,
+    "all_have_image_hash": true,
+    "no_image1_in_prompts": true,
+    "A_no_skill": true,
+    "B_has_skill_when_applicable": true,
+    "B_no_skill_when_not_applicable": true,
+    "C_has_tool_only_when_supported": true,
+    "no_answer_leakage": true,
+    "all_tool_from_dynamic_probe": true,
+    "q195_no_king_skill": true,
+    "q417_no_king_skill": true,
+    "q1709_no_start_target_main": true,
+    "unsupported_no_fake_tool": true,
+    "held_out_not_in_history": true
+  }
+}

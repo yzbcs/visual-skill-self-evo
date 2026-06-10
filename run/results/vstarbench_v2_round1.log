@@ -1,0 +1,60 @@
+Benchmark: vstarbench_39
+Model: qwen3-vl-flash
+轮数: 1, 起始: 1
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+共 39 题
+
+############################################################
+# Round1: use_skills=False, max_workers=3
+############################################################
+  [Round1] Q18: C vs GT=C ✅ (15s)
+  [Round1] Q4: C vs GT=C ✅ (20s)
+  [Round1] Q15: D vs GT=D ✅ (21s)
+  [Round1] Q25: D vs GT=D ✅ (15s)
+  [Round1] Q31: C vs GT=C ✅ (16s)
+  [Round1] Q23: B vs GT=B ✅ (26s)
+  [Round1] Q34: A vs GT=A ✅ (15s)
+  [Round1] Q37: C vs GT=C ✅ (22s)
+  [Round1] Q45: D vs GT=D ✅ (12s)
+  [Round1] Q57: C vs GT=C ✅ (13s)
+  [Round1] Q44: D vs GT=D ✅ (52s)
+  [Round1] Q51: A vs GT=A ✅ (37s)
+  [Round1] Q69: C vs GT=C ✅ (11s)
+  [Round1] Q72: C vs GT=C ✅ (20s)
+  [Round1] Q77: C vs GT=C ✅ (11s)
+  [Round1] Q58: B vs GT=B ✅ (47s)
+  [Round1] Q80: A vs GT=A ✅ (15s)
+  [Round1] Q81: A vs GT=A ✅ (12s)
+  [Round1] Q78: C vs GT=C ✅ (23s)
+  [Round1] Q110: D vs GT=D ✅ (12s)
+  [Round1] Q120: B vs GT=B ✅ (12s)
+  [Round1] Q82: D vs GT=D ✅ (36s)
+  [Round1] Q99: D vs GT=D ✅ (36s)
+  [Round1] Q132: B vs GT=B ✅ (20s)
+  [Round1] Q135: B vs GT=B ✅ (16s)
+  [Round1] Q130: B vs GT=B ✅ (33s)
+  [Round1] Q149: B vs GT=B ✅ (12s)
+  [Round1] Q152: A vs GT=A ✅ (9s)
+  [Round1] Q138: A vs GT=A ✅ (21s)
+  [Round1] Q151: B vs GT=B ✅ (19s)
+  [Round1] Q153: B vs GT=B ✅ (16s)
+  [Round1] Q156: A vs GT=A ✅ (19s)
+  [Round1] Q154: A vs GT=A ✅ (27s)
+  [Round1] Q159: A vs GT=A ✅ (18s)
+  [Round1] Q168: B vs GT=B ✅ (15s)
+  [Round1] Q179: A vs GT=A ✅ (11s)
+  [Round1] Q178: B vs GT=B ✅ (23s)
+  [Round1] Q189: B vs GT=B ✅ (18s)
+  [Round1] Q184: A vs GT=A ✅ (26s)
+
+Round1 结果: 39/39 = 100.0% (wall: 274s)
+  Repair: 23 次, 修复成功: 23
+  技能库: 0 个技能, guards=0, procedures=0, operators=0
+
+############################################################
+# 多轮对比
+############################################################
+  Round 1 (无技能): 39/39 = 100.0%
+
+结果已保存: /home/sun/image_skill_thinker/run/results/moa_v2_vstarbench_39_multi_round.json

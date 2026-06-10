@@ -1,0 +1,181 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+
+############################################################
+ROUND 1/3
+############################################################
+
+  Q90 (round 1)...
+    A=Y B=N C=N  (a=E, b=None, c=None, gt=E)
+
+  Q35 (round 1)...
+    A=N B=Y C=N  (a=4, b=3, c=None, gt=3)
+
+  Q99 (round 1)...
+    A=N B=N C=N  (a=E, b=A, c=B, gt=C)
+
+  Q92 (round 1)...
+    A=Y B=N C=Y  (a=6, b=None, c=6, gt=6)
+
+  Q1301 (round 1)...
+    A=N B=N C=N  (a=6, b=None, c=None, gt=4)
+
+  Q210 (round 1)...
+    A=N B=N C=N  (a=8, b=8, c=24, gt=20)
+
+  Q157 (round 1)...
+    A=Y B=Y C=N  (a=B, b=B, c=A, gt=B)
+
+  Q231 (round 1)...
+    A=N B=N C=N  (a=B, b=None, c=None, gt=C)
+
+  Q126 (round 1)...
+    A=N B=N C=Y  (a=2, b=8, c=12, gt=12)
+
+  Q213 (round 1)...
+    A=Y B=N C=N  (a=D, b=None, c=None, gt=D)
+
+  Q286 (round 1)...
+    A=Y B=N C=N  (a=E, b=None, c=None, gt=E)
+
+  Q59 (round 1)...
+    A=N B=N C=N  (a=None, b=A, c=None, gt=C)
+
+  Q4 (round 1)...
+    A=N B=N C=N  (a=2, b=3, c=5, gt=6)
+
+  Q41 (round 1)...
+    A=N B=N C=N  (a=7, b=7, c=12, gt=5)
+
+  Q11 (round 1)...
+    A=Y B=Y C=N  (a=7, b=7, c=6, gt=7)
+
+############################################################
+ROUND 2/3
+############################################################
+
+  Q90 (round 2)...
+    A=Y B=N C=Y  (a=E, b=None, c=E, gt=E)
+
+  Q35 (round 2)...
+    A=N B=Y C=N  (a=4, b=3, c=None, gt=3)
+
+  Q99 (round 2)...
+    A=N B=N C=N  (a=E, b=A, c=B, gt=C)
+
+  Q92 (round 2)...
+    A=Y B=Y C=Y  (a=6, b=6, c=6, gt=6)
+
+  Q1301 (round 2)...
+    A=N B=N C=N  (a=6, b=None, c=None, gt=4)
+
+  Q210 (round 2)...
+    A=N B=N C=N  (a=8, b=8, c=24, gt=20)
+
+  Q157 (round 2)...
+    A=Y B=Y C=N  (a=B, b=B, c=A, gt=B)
+
+  Q231 (round 2)...
+    A=N B=N C=N  (a=B, b=None, c=None, gt=C)
+
+  Q126 (round 2)...
+    A=N B=N C=Y  (a=2, b=8, c=12, gt=12)
+
+  Q213 (round 2)...
+    A=Y B=N C=N  (a=D, b=None, c=None, gt=D)
+
+  Q286 (round 2)...
+    A=Y B=N C=N  (a=E, b=None, c=None, gt=E)
+
+  Q59 (round 2)...
+    A=N B=N C=N  (a=None, b=A, c=None, gt=C)
+
+  Q4 (round 2)...
+    A=N B=N C=N  (a=2, b=3, c=5, gt=6)
+
+  Q41 (round 2)...
+    A=N B=N C=N  (a=7, b=7, c=12, gt=5)
+
+  Q11 (round 2)...
+    A=Y B=Y C=N  (a=7, b=7, c=18, gt=7)
+
+############################################################
+ROUND 3/3
+############################################################
+
+  Q90 (round 3)...
+    A=Y B=N C=Y  (a=E, b=None, c=E, gt=E)
+
+  Q35 (round 3)...
+    A=N B=Y C=N  (a=4, b=3, c=None, gt=3)
+
+  Q99 (round 3)...
+    A=N B=N C=N  (a=E, b=A, c=B, gt=C)
+
+  Q92 (round 3)...
+    A=Y B=N C=Y  (a=6, b=None, c=6, gt=6)
+
+  Q1301 (round 3)...
+    A=N B=N C=N  (a=6, b=None, c=None, gt=4)
+
+  Q210 (round 3)...
+    A=N B=N C=N  (a=8, b=8, c=24, gt=20)
+
+  Q157 (round 3)...
+    A=Y B=Y C=N  (a=B, b=B, c=A, gt=B)
+
+  Q231 (round 3)...
+    A=N B=N C=N  (a=B, b=None, c=None, gt=C)
+
+  Q126 (round 3)...
+    A=N B=N C=Y  (a=2, b=8, c=12, gt=12)
+
+  Q213 (round 3)...
+    A=Y B=N C=N  (a=D, b=None, c=None, gt=D)
+
+  Q286 (round 3)...
+    A=Y B=N C=N  (a=E, b=None, c=None, gt=E)
+
+  Q59 (round 3)...
+    A=N B=N C=N  (a=None, b=A, c=None, gt=C)
+
+  Q4 (round 3)...
+    A=N B=N C=N  (a=2, b=3, c=5, gt=6)
+
+  Q41 (round 3)...
+    A=N B=N C=N  (a=7, b=7, c=12, gt=5)
+
+  Q11 (round 3)...
+    A=Y B=Y C=N  (a=7, b=7, c=18, gt=7)
+
+============================================================
+AGGREGATE ANALYSIS (3 rounds)
+============================================================
+
+   QID    GT  A(n)  B(n)  C(n)  stableC  strongC  vis-spec  stableB
+----------------------------------------------------------------------
+Q   90     E     3     0     2        Y        N         Y        N
+Q   35     3     0     3     0        N        N         N        Y
+Q   99     C     0     0     0        N        N         N        N
+Q   92     6     3     1     3        Y        Y         Y        N
+Q 1301     4     0     0     0        N        N         N        N
+Q  210    20     0     0     0        N        N         N        N
+Q  157     B     3     3     0        N        N         N        Y
+Q  231     C     0     0     0        N        N         N        N
+Q  126    12     0     0     3        Y        Y         Y        N
+Q  213     D     3     0     0        N        N         N        N
+Q  286     E     3     0     0        N        N         N        N
+Q   59     C     0     0     0        N        N         N        N
+Q    4     6     0     0     0        N        N         N        N
+Q   41     5     0     0     0        N        N         N        N
+Q   11     7     3     3     0        N        N         N        Y
+
+Totals:
+  stable C help (≥2/3 correct, baseline wrong): 3
+  strong C help (3/3 correct, baseline wrong):   2
+  visual-specific (C ≥2, B <2):                  3
+  stable B help (≥2/3 correct, baseline wrong):  3
+
+Verdict: STOP: B ≥ C, visual intermediate has no independent value
+
+Saved: /home/sun/image_skill_thinker/exp1_tool_validate/results/oracle_visual_intermediate_pilot/step20_summary.json

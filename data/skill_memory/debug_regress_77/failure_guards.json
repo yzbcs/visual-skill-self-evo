@@ -1,0 +1,48 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.9499999999999998,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "failure_guard_e01efa7e",
+    "name": "Unnamed Guard",
+    "trigger": "当遇到以下情况时避免错误：All proposers and the aggregator incorrectly identified the baby carriage's color as red (A), while ",
+    "failure_pattern": "All proposers and the aggregator incorrectly identified the baby carriage's color as red (A), while the correct answer is green (C). This indicates a consistent visual misidentification—likely due to low image resolution, lighting conditions, or color similarity between red and green in the scene.",
+    "action_rule": "",
+    "verification": "",
+    "domain": "visual_reasoning",
+    "memory_type": "failure_guard",
+    "source_patches": [
+      "q77_r1"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "find_color_dominant",
+        "enhance"
+      ],
+      "when_to_use": "When color identification of an object is ambiguous or conflicting across multiple agents",
+      "how_to_use": [
+        "Call detect_objects to isolate the baby carriage in the image",
+        "Use find_color_dominant on the detected region to get the most representative color",
+        "Apply enhance to improve contrast if the image is blurry or low-light"
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "direct_attributes"
+    },
+    "anti_pattern": "All proposers and the aggregator incorrectly identified the baby carriage's color as red (A), while the correct answer is green (C). This indicates a ",
+    "constraint": "根因：The system incorrectly assumed that the color of the baby carriage is red (A) based on internal reas",
+    "rationale": "All proposers and the aggregator incorrectly identified the baby carriage's color as red (A), while the correct answer is green (C). This indicates a consistent visual misidentification—likely due to low image resolution, lighting conditions, or color similarity between red and green in the scene.",
+    "scope": "general",
+    "support_count": 0,
+    "harm_rate": 0.0,
+    "conflict_keys": [],
+    "harmful_count": 0
+  }
+]

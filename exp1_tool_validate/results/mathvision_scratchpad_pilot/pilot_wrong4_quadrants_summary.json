@@ -1,0 +1,30 @@
+{
+  "model": "qwen3-vl-flash",
+  "source": "/home/sun/image_skill_thinker/exp1_tool_validate/results/mathvision_mini_subset/full_pilot.jsonl",
+  "subjects": [
+    "combinatorial geometry",
+    "descriptive geometry"
+  ],
+  "total": 4,
+  "baseline_correct": 0,
+  "skill_correct": 0,
+  "helped": 0,
+  "hurt": 0,
+  "used_scratchpad": 4,
+  "scratchpad_mode": "quadrants",
+  "runtime_seconds": 100.1,
+  "stats_by_subject": {
+    "combinatorial geometry": {
+      "total": 2,
+      "skill_correct": 0,
+      "helped": 0,
+      "hurt": 0
+    },
+    "descriptive geometry": {
+      "total": 2,
+      "skill_correct": 0,
+      "helped": 0,
+      "hurt": 0
+    }
+  }
+}

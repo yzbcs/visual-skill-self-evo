@@ -1,0 +1,1 @@
+{"answer": "8", "raw": "ANSWER: 8\n\nThere are 3 rows (horizontal lines), 3 columns (vertical lines), and 2 diagonals (main diagonals) in the 3\u00d74 grid \u2014 but wait, it's 3 rows and 4 columns, so total 12 points. Let\u2019s count all collinear triples.\n\nWe need to count all sets of 3 collinear points in a 3-row \u00d7 4-column grid.\n\n- H", "correct": false}

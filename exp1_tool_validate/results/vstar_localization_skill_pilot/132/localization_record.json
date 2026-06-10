@@ -1,0 +1,24 @@
+{
+  "target_info": {
+    "primary": "soccer ball on the left or right side",
+    "secondary": "water dispenser?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      6,
+      9
+    ],
+    "confidence": "high",
+    "reason": "a soccer ball is clearly visible on the field in tile T6 (near center-right) and also in tile T9 (bottom-right), both on the right side of the field. No water dispenser is present in the image."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The crop shows a soccer field with players, but neither a soccer ball nor a water dispenser is clearly visible in the image."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

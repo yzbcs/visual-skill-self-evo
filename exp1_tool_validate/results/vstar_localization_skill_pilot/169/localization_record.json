@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "keyboard on the left or right side",
+    "secondary": "guitar?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      6
+    ],
+    "confidence": "high",
+    "reason": "Tile T6 contains the stage area where a guitar is visible on the right side of the stage, and a keyboard is also present on the stage, positioned to the left of the guitar. Since the question asks for 'keyboard on the left or right side' and the keyboard is clearly visible near the center-left of the stage (to the left of the guitar), T6 is the correct tile."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows an auditorium with wooden architecture and seating, but no guitar or keyboard is visible. Therefore, the target object cannot be located or used to determine its position relative to a guitar."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

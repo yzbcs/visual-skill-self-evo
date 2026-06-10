@@ -1,0 +1,21 @@
+{
+  "case_fix_test_q110_1779202293003": {
+    "case_id": "case_fix_test_q110_1779202293003",
+    "task_family": "direct_attributes",
+    "failure_signature": "perception_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "Analyze the failure case carefully",
+      "Consult repair operators from memory for specific guidance",
+      "Apply the repair actions from matched operators",
+      "Verify the repaired answer matches expected outcome"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1779202293.0039067,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "fix_test_q110"
+  }
+}

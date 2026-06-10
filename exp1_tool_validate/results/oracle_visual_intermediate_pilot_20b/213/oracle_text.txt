@@ -1,0 +1,1 @@
+Square ABCD with side length 1. M is the midpoint of AB. Lines drawn: D to M, D to B, M to C. The shaded region is bounded by these lines. Need its area as a fraction of the square.

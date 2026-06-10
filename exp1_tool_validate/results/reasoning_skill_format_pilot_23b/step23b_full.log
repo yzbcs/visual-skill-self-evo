@@ -1,0 +1,134 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+Q90: skill=stacking_order, type=MC, gt=E
+Q99: skill=stacking_order, type=MC, gt=C
+Q157: skill=paper_fold_symmetry, type=MC, gt=B
+Q231: skill=paper_fold_symmetry, type=MC, gt=C
+Q35: skill=stacking_order, type=NUM, gt=3
+Q92: skill=grid_path_count, type=NUM, gt=6
+Q126: skill=paper_fold_symmetry, type=NUM, gt=12
+Q11: skill=counting_in_figure, type=NUM, gt=7
+Q41: skill=counting_in_figure, type=NUM, gt=5
+
+############################################################
+ROUND 1/3
+############################################################
+
+  Q90 [stacking_order] (MC, gt=E) round 1...
+    A=? B=?  (a=None, b=None, gt=E)
+
+  Q99 [stacking_order] (MC, gt=C) round 1...
+    A=? B=?  (a=None, b=None, gt=C)
+
+  Q157 [paper_fold_symmetry] (MC, gt=B) round 1...
+    A=? B=?  (a=None, b=None, gt=B)
+
+  Q231 [paper_fold_symmetry] (MC, gt=C) round 1...
+    A=? B=?  (a=None, b=None, gt=C)
+
+  Q35 [stacking_order] (NUM, gt=3) round 1...
+    A=? B=?  (a=None, b=None, gt=3)
+
+  Q92 [grid_path_count] (NUM, gt=6) round 1...
+    A=? B=?  (a=None, b=None, gt=6)
+
+  Q126 [paper_fold_symmetry] (NUM, gt=12) round 1...
+    A=? B=?  (a=None, b=None, gt=12)
+
+  Q11 [counting_in_figure] (NUM, gt=7) round 1...
+    A=? B=?  (a=None, b=None, gt=7)
+
+  Q41 [counting_in_figure] (NUM, gt=5) round 1...
+    A=? B=?  (a=None, b=None, gt=5)
+
+############################################################
+ROUND 2/3
+############################################################
+
+  Q90 [stacking_order] (MC, gt=E) round 2...
+    A=? B=?  (a=None, b=None, gt=E)
+
+  Q99 [stacking_order] (MC, gt=C) round 2...
+    A=? B=?  (a=None, b=None, gt=C)
+
+  Q157 [paper_fold_symmetry] (MC, gt=B) round 2...
+    A=? B=?  (a=None, b=None, gt=B)
+
+  Q231 [paper_fold_symmetry] (MC, gt=C) round 2...
+    A=? B=?  (a=None, b=None, gt=C)
+
+  Q35 [stacking_order] (NUM, gt=3) round 2...
+    A=? B=?  (a=None, b=None, gt=3)
+
+  Q92 [grid_path_count] (NUM, gt=6) round 2...
+    A=? B=?  (a=None, b=None, gt=6)
+
+  Q126 [paper_fold_symmetry] (NUM, gt=12) round 2...
+    A=? B=?  (a=None, b=None, gt=12)
+
+  Q11 [counting_in_figure] (NUM, gt=7) round 2...
+    A=? B=?  (a=None, b=None, gt=7)
+
+  Q41 [counting_in_figure] (NUM, gt=5) round 2...
+    A=? B=?  (a=None, b=None, gt=5)
+
+############################################################
+ROUND 3/3
+############################################################
+
+  Q90 [stacking_order] (MC, gt=E) round 3...
+    A=? B=?  (a=None, b=None, gt=E)
+
+  Q99 [stacking_order] (MC, gt=C) round 3...
+    A=? B=?  (a=None, b=None, gt=C)
+
+  Q157 [paper_fold_symmetry] (MC, gt=B) round 3...
+    A=? B=?  (a=None, b=None, gt=B)
+
+  Q231 [paper_fold_symmetry] (MC, gt=C) round 3...
+    A=? B=?  (a=None, b=None, gt=C)
+
+  Q35 [stacking_order] (NUM, gt=3) round 3...
+    A=? B=?  (a=None, b=None, gt=3)
+
+  Q92 [grid_path_count] (NUM, gt=6) round 3...
+    A=? B=?  (a=None, b=None, gt=6)
+
+  Q126 [paper_fold_symmetry] (NUM, gt=12) round 3...
+    A=? B=?  (a=None, b=None, gt=12)
+
+  Q11 [counting_in_figure] (NUM, gt=7) round 3...
+    A=? B=?  (a=None, b=None, gt=7)
+
+  Q41 [counting_in_figure] (NUM, gt=5) round 3...
+    A=? B=?  (a=None, b=None, gt=5)
+
+============================================================
+AGGREGATE (3 rounds, 9 questions)
+============================================================
+
+  QID TYPE              SKILL   GT   A   B  A?  B?  res  hrt  net  sB-r  sB-h
+-------------------------------------------------------------------------------------
+Q  90   MC     stacking_order    E   0   0   3   3    0    0   +0            
+Q  99   MC     stacking_order    C   0   0   3   3    0    0   +0            
+Q 157   MC paper_fold_symmetry    B   0   0   3   3    0    0   +0            
+Q 231   MC paper_fold_symmetry    C   0   0   3   3    0    0   +0            
+Q  35  NUM     stacking_order    3   0   0   3   3    0    0   +0            
+Q  92  NUM    grid_path_count    6   0   0   3   3    0    0   +0            
+Q 126  NUM paper_fold_symmetry   12   0   0   3   3    0    0   +0            
+Q  11  NUM counting_in_figure    7   0   0   3   3    0    0   +0            
+Q  41  NUM counting_in_figure    5   0   0   3   3    0    0   +0            
+
+Parse quality (total calls: 27):
+  A parse_none: 27/27 (100%)
+  B parse_none: 27/27 (100%)
+
+Round-instances:
+  B rescue: 0   B hurt: 0   net: +0
+
+Stable (≥2/3):
+  B rescue: 0   B hurt: 0   net: +0
+
+Verdict: STOP: zero stable rescues from skill cards
+
+Saved: /home/sun/image_skill_thinker/exp1_tool_validate/results/reasoning_skill_format_pilot_23b/step23b_summary.json

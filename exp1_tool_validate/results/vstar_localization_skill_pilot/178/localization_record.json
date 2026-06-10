@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "baby carriage on the left or right side",
+    "secondary": "cyclist?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No baby carriage is visible in any of the tiles. There is a cyclist visible in T4 (left side), near the center-left, but no baby carriage is present on either left or right side."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

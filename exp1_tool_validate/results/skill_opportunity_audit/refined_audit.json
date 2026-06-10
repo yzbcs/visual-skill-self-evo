@@ -1,0 +1,119 @@
+{
+  "audit_date": "2026-05-24",
+  "dataset": "MathVision-Mini (304 questions)",
+  "baseline_coverage": "148/304 (partial, full baseline running)",
+  "baseline_correct_rate": "13/114 = 11.4% (on 6-subject subset)",
+  "method": "Keyword classification of question text, refined by manual sub-classification",
+
+  "summary": "6 skill families meet the 5+ question threshold. paper_folding is the strongest signal: 10 questions, ALL baseline-wrong, consistent visual operation.",
+
+  "families": [
+    {
+      "skill_family": "paper_folding",
+      "description": "Fold paper/strip, stamp holes or cut shapes, unfold. What does result look like? What is the cell order after folding?",
+      "n_candidates": 10,
+      "n_baseline_wrong": 10,
+      "n_baseline_correct": 0,
+      "baseline_coverage": "10/10",
+      "program_extraction_feasibility": "medium",
+      "feasibility_notes": "Simple fold+hole+unfold is geometric simulation. Strip folding is sequential transformation. Both are partially automatable. Complex 3D folds are hard.",
+      "expected_risk": "low",
+      "recommended_action": "CANDIDATE: strongest signal, pursue first",
+      "candidate_qids": [157, 231, 292, 474, 813, 855, 1668, 1864, 1203, 1680],
+      "sub_types": {
+        "simple_fold_hole_unfold": {
+          "description": "Fold paper in half, stamp holes, unfold. Where are the holes?",
+          "qids": [157, 1668],
+          "tool_concept": "Detect fold line + hole positions → mirror reflection → output hole pattern"
+        },
+        "strip_folding_order": {
+          "description": "Fold paper strip with labeled cells. What is the final cell order?",
+          "qids": [1203, 1680],
+          "tool_concept": "Detect fold sequence → apply transformations to cell order → output stacking order"
+        },
+        "fold_and_cut": {
+          "description": "Fold paper, cut along line, unfold. What shape?",
+          "qids": [813, 855, 474],
+          "tool_concept": "Detect fold + cut geometry → simulate cut → unfold result"
+        },
+        "fold_and_angle": {
+          "description": "Fold creates angle relationship, solve for angle",
+          "qids": [231],
+          "tool_concept": "Detect fold geometry → angle calculation"
+        },
+        "fold_with_color": {
+          "description": "Paper has different colors on each side, fold reveals pattern",
+          "qids": [292, 1864],
+          "tool_concept": "Detect color regions + fold → determine visible pattern"
+        }
+      }
+    },
+    {
+      "skill_family": "string_rope_counting",
+      "description": "Trace string/rope/ribbon paths in image, count pieces or determine topology",
+      "n_candidates": 8,
+      "n_baseline_wrong": 6,
+      "n_baseline_correct": 1,
+      "baseline_coverage": "7/8",
+      "program_extraction_feasibility": "medium",
+      "feasibility_notes": "Thin curvilinear structure detection + connected component analysis. Crossings (over/under) are the main challenge.",
+      "expected_risk": "medium",
+      "recommended_action": "CANDIDATE: second priority, cleaner than grid_coloring",
+      "candidate_qids": [1039, 1050, 126, 2636, 357, 61, 773, 80]
+    },
+    {
+      "skill_family": "path_on_grid",
+      "description": "Count paths/routes from A to B on a grid or diagram following movement rules",
+      "n_candidates": 6,
+      "n_baseline_wrong": 5,
+      "n_baseline_correct": 0,
+      "baseline_coverage": "5/6",
+      "program_extraction_feasibility": "medium",
+      "feasibility_notes": "Grid extraction is the bottleneck (same as grid_counting). If grid is extractable, DP path counting is trivial.",
+      "expected_risk": "medium",
+      "recommended_action": "CANDIDATE: overlaps with grid_counting, lower priority",
+      "candidate_qids": [92, 1301, 739, 767, 1246, 118]
+    },
+    {
+      "skill_family": "overlap_layer_order",
+      "description": "Stacked cards/pieces, determine layer order top-to-bottom",
+      "n_candidates": 5,
+      "n_baseline_wrong": 5,
+      "n_baseline_correct": 0,
+      "baseline_coverage": "5/5",
+      "program_extraction_feasibility": "high",
+      "feasibility_notes": "Step15 card_layer tool works for Q90. Q99 failed (bbox estimation). Q35 needs different n_cards. Only Q90 is truly viable.",
+      "expected_risk": "high",
+      "recommended_action": "DONE: Q90 POC validated, but not expandable beyond 1 question in practice",
+      "candidate_qids": [90, 99, 35, 273, 823]
+    },
+    {
+      "skill_family": "grid_coloring_constraint",
+      "description": "Color/paint grid cells or regions with constraints (adjacent different, each row/column unique, etc.)",
+      "n_candidates": 19,
+      "n_baseline_wrong": 13,
+      "n_baseline_correct": 2,
+      "baseline_coverage": "15/19",
+      "program_extraction_feasibility": "low",
+      "feasibility_notes": "Keyword matches are noisy. Genuine constraint-satisfaction questions are maybe 8-10. Reading grid + constraints from image is hard.",
+      "expected_risk": "high",
+      "recommended_action": "INVESTIGATE: high count but noisy, need manual verification",
+      "candidate_qids": [190, 217, 293, 526, 628, 1399, 6, 39, 49, 104, 118, 589, 893, 946, 1727, 1787, 2443, 2648, 273]
+    },
+    {
+      "skill_family": "counting_regions",
+      "description": "Count triangles, squares, regions, pieces in a geometric figure",
+      "n_candidates": 6,
+      "n_baseline_wrong": 5,
+      "n_baseline_correct": 0,
+      "baseline_coverage": "5/6",
+      "program_extraction_feasibility": "low",
+      "feasibility_notes": "Requires shape decomposition + counting. Very diverse figure types.",
+      "expected_risk": "high",
+      "recommended_action": "SKIP: too diverse for a single tool",
+      "candidate_qids": [1039, 126, 176, 41, 418, 61]
+    }
+  ],
+
+  "conclusion": "paper_folding is the only family with 10+ questions, 100% baseline-wrong, and a semi-automatable visual operation. It should be the next skill target. string_rope_counting is the second candidate. grid_coloring_constraint has the highest raw count but needs manual verification to separate genuine constraint questions from keyword false positives."
+}

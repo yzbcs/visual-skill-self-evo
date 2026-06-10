@@ -1,0 +1,9 @@
+{
+  "name": "拓扑连通性判断",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": "涉及岛屿、区域连通性判断，或绳子段数问题",
+  "action": "解决拓扑连通性问题：1. 仔细识别图像中的所有区域/岛屿；2. 标记每个区域的边界；3. 检查区域之间是否通过边或角相连；4. 追踪从起点到终点的连通路径；5. 对于绳子问题，追踪每个端点，记录绳子分支数。对于青蛙朝向问题：追踪连通区域，从入口沿路径到出口，数拐弯次数确定最终朝向。",
+  "applicable_questions": ["island", "frog", "rope", "connected", "connectivity"],
+  "expected_improvement": "修复拓扑/连通性判断错误"
+}

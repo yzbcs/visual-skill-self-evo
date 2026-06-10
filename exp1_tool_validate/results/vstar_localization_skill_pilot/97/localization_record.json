@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "u",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      9
+    ],
+    "confidence": "high",
+    "reason": "a person holding a blue umbrella is clearly visible in the bottom-right tile (T9), while no other tiles contain an umbrella."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The umbrella is clearly visible in the image, and its color is distinctly blue."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

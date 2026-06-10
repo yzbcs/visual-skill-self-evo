@@ -1,0 +1,2789 @@
+[
+  {
+    "question_id": "4",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "woman with yellow backpack",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              1235,
+              199,
+              1328,
+              411
+            ],
+            "label": "woman"
+          },
+          "object_b": {
+            "bbox": [
+              670,
+              199,
+              700,
+              292
+            ],
+            "label": "woman"
+          }
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1235,
+            199,
+            1328,
+            411
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 19.0,
+    "num_tool_calls": 3
+  },
+  {
+    "question_id": "15",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a person with a suitcase"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a person carrying a suitcase"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            280,
+            695,
+            740,
+            810
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            630,
+            765,
+            670,
+            815
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            630,
+            765,
+            670,
+            815
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a black suitcase"
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a person pulling a suitcase"
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "suitcase"
+        }
+      }
+    ],
+    "react_elapsed": 26.2,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "18",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red stool"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1420,
+            574,
+            1505,
+            663
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 8.6,
+    "num_tool_calls": 2
+  },
+  {
+    "question_id": "23",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a woman with pink hair"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            546,
+            702,
+            600,
+            752
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            540,
+            698,
+            605,
+            755
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            570,
+            702,
+            600,
+            748
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a woman carrying a handbag"
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1128,
+            1043,
+            1192,
+            1125
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            540,
+            698,
+            610,
+            755
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            570,
+            702,
+            600,
+            748
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 22.8,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "25",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            780,
+            625,
+            830,
+            664
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            820,
+            635,
+            845,
+            660
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 9.2,
+    "num_tool_calls": 3
+  },
+  {
+    "question_id": "31",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "telephone"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red telephone booth"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a telephone on a pole"
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            365,
+            590,
+            712,
+            820
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            495,
+            620,
+            550,
+            820
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            505,
+            680,
+            535,
+            810
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 19.0,
+    "num_tool_calls": 6
+  },
+  {
+    "question_id": "34",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person wearing a helmet",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "motorcycle",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            210,
+            526,
+            310,
+            590
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            240,
+            536,
+            280,
+            580
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            250,
+            540,
+            270,
+            565
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 15.8,
+    "num_tool_calls": 5
+  },
+  {
+    "question_id": "37",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a clock on the display shelf in the window",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a clock on the shelf inside the store window",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            502,
+            328,
+            681,
+            587
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            590,
+            520,
+            625,
+            565
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 13.3,
+    "num_tool_calls": 4
+  },
+  {
+    "question_id": "44",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "toothbrush",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dental equipment",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dental chair",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            450,
+            400,
+            600,
+            820
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dental handpiece",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "sink",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1850,
+            540,
+            2000,
+            760
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "green object",
+          "box_threshold": 0.5
+        }
+      }
+    ],
+    "react_elapsed": 25.5,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "45",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "people walking"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1578,
+            829,
+            1658,
+            938
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "handbag carried by a person"
+        }
+      }
+    ],
+    "react_elapsed": 9.4,
+    "num_tool_calls": 3
+  },
+  {
+    "question_id": "51",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person wearing a helmet",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "people",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            376,
+            612,
+            840,
+            825
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            215,
+            580,
+            245,
+            620
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            845,
+            632,
+            870,
+            662
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            540,
+            672,
+            580,
+            712
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            390,
+            702,
+            515,
+            752
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            495,
+            702,
+            525,
+            732
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 22.8,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "57",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            420,
+            650,
+            660,
+            990
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            580,
+            750,
+            660,
+            990
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.6
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            570,
+            850,
+            660,
+            990
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.7
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.3
+        }
+      }
+    ],
+    "react_elapsed": 22.8,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "58",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "flag"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "blue sign with a person on it"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            310,
+            445,
+            692,
+            745
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "people standing on the grassy hill"
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "people standing on the stairs"
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1850,
+            362,
+            2000,
+            445
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "blue sign with a person on it and a flag"
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1850,
+            362,
+            2000,
+            445
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 26.2,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "69",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "oil painting"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            624,
+            231,
+            670,
+            315
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person in the painting",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            624,
+            231,
+            670,
+            315
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person in the painting",
+          "box_threshold": 0.7
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            624,
+            231,
+            670,
+            315
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person in the painting",
+          "box_threshold": 0.8
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            624,
+            231,
+            670,
+            315
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 23.7,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "72",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a woman"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1551,
+            1314,
+            1594,
+            1409
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 8.0,
+    "num_tool_calls": 2
+  },
+  {
+    "question_id": "77",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "baby carriage",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a stroller or baby carriage",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a cart or stroller",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a bicycle",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            420,
+            485,
+            500,
+            525
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            425,
+            490,
+            465,
+            520
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            425,
+            490,
+            465,
+            520
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 16.2,
+    "num_tool_calls": 7
+  },
+  {
+    "question_id": "78",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person wearing a watch",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a man holding a phone",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "man in gray shirt holding a phone",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            205,
+            402,
+            454,
+            1284
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            205,
+            402,
+            300,
+            600
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            205,
+            450,
+            250,
+            550
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "woman in yellow dress",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            3,
+            522,
+            150,
+            700
+          ],
+          "padding_ratio": 0.1
+        }
+      }
+    ],
+    "react_elapsed": 22.8,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "80",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a flute being played by a person",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1356,
+            1032,
+            1440,
+            1318
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            1356,
+            1032,
+            1440,
+            1318
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 32.6,
+    "num_tool_calls": 3
+  },
+  {
+    "question_id": "81",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "flag"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a white umbrella with a red logo"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            375,
+            260,
+            620
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a flag on a pole"
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            375,
+            260,
+            620
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            700,
+            350,
+            980,
+            650
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            375,
+            150,
+            620
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "count_objects",
+        "args": {
+          "query": "people"
+        }
+      }
+    ],
+    "react_elapsed": 28.6,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "82",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "D",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "soda can"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            152,
+            1141,
+            177,
+            1167
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 11.2,
+    "num_tool_calls": 2
+  },
+  {
+    "question_id": "99",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "A",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dog"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person on beach"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            40,
+            547,
+            150,
+            650
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            40,
+            547,
+            80,
+            600
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            45,
+            552,
+            70,
+            595
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            50,
+            550,
+            75,
+            590
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dog"
+        }
+      }
+    ],
+    "react_elapsed": 29.0,
+    "num_tool_calls": 7
+  },
+  {
+    "question_id": "110",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "baseline_pred": "D",
+    "baseline_correct": true,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person wearing a hat",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            265,
+            1058,
+            396,
+            1222
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "hat",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            275,
+            1068,
+            315,
+            1140
+          ]
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            275,
+            1068,
+            315,
+            1140
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1261,
+            1315,
+            1356,
+            1359
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            1261,
+            1315,
+            1356,
+            1359
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 21.3,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "120",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a person in orange"
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a baby stroller"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person wearing orange clothing"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            160,
+            542,
+            310,
+            642
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              178,
+              554,
+              198,
+              586
+            ],
+            "name": "person in orange"
+          },
+          "object_b": {
+            "bbox": [
+              279,
+              565,
+              304,
+              594
+            ],
+            "name": "baby stroller"
+          }
+        }
+      }
+    ],
+    "react_elapsed": 17.2,
+    "num_tool_calls": 5
+  },
+  {
+    "question_id": "130",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a dog wearing an orange life vest on a paddleboard"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a wristband on a person's arm"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              113,
+              912,
+              132,
+              939
+            ],
+            "label": "a wristband"
+          },
+          "object_b": [
+            602,
+            1199,
+            771,
+            1288
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            378,
+            409,
+            562,
+            641
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a dog wearing an orange life vest on a paddleboard"
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a wristband on a person's arm"
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            400,
+            409,
+            562,
+            641
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            410,
+            409,
+            520,
+            630
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 19.2,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "132",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a white soccer ball on the field",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a water dispenser on the field",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              1214,
+              850,
+              1239,
+              876
+            ],
+            "name": "soccer ball"
+          },
+          "object_b": {
+            "bbox": [
+              36,
+              731,
+              378,
+              1129
+            ],
+            "name": "water dispenser"
+          }
+        }
+      }
+    ],
+    "react_elapsed": 10.2,
+    "num_tool_calls": 3
+  },
+  {
+    "question_id": "135",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person in blue",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person with white trousers",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "people",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            253,
+            170,
+            305
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              102,
+              264,
+              113,
+              295
+            ],
+            "name": "person with white trousers"
+          },
+          "object_b": [
+            137,
+            253,
+            162,
+            280
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person in blue",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person wearing blue shirt",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "people standing on grass",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person",
+          "box_threshold": 0.2
+        }
+      }
+    ],
+    "react_elapsed": 24.0,
+    "num_tool_calls": 9
+  },
+  {
+    "question_id": "138",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "A",
+    "enhanced_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dog",
+          "box_threshold": 0.3
+        }
+      }
+    ],
+    "react_elapsed": 6.3,
+    "num_tool_calls": 2
+  },
+  {
+    "question_id": "149",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "motorcycle"
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "yellow trash can"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            230,
+            775,
+            280,
+            834
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "yellow trash can"
+        }
+      }
+    ],
+    "react_elapsed": 10.3,
+    "num_tool_calls": 4
+  },
+  {
+    "question_id": "151",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red chair"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              1218,
+              880,
+              1242,
+              917
+            ],
+            "name": "red chair"
+          },
+          "object_b": {
+            "bbox": [
+              156,
+              598,
+              1000,
+              998
+            ],
+            "name": "road"
+          }
+        }
+      }
+    ],
+    "react_elapsed": 8.1,
+    "num_tool_calls": 2
+  },
+  {
+    "question_id": "152",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a bowl and a faucet"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a faucet"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            258,
+            270,
+            564,
+            590
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a faucet and a bowl on the food cart"
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a spigot on a white container"
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a faucet"
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "crop",
+        "args": {
+          "region": [
+            260,
+            295,
+            318,
+            460
+          ]
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            280,
+            410,
+            315,
+            460
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 25.3,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "153",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red truck",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "truck",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            438,
+            190,
+            562
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "truck",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "car",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            475,
+            60,
+            550
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "car",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "vehicle",
+          "box_threshold": 0.2
+        }
+      }
+    ],
+    "react_elapsed": 27.3,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "154",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red telephone booth",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "pillar box",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "post box",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            230,
+            685,
+            270,
+            760
+          ]
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red box",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red object",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red telephone booth",
+          "box_threshold": 0.7
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            220,
+            675,
+            280,
+            770
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 28.7,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "156",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "baby carriage",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "stroller",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "cone",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "small object on the ground",
+          "box_threshold": 0.2
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "crop",
+        "args": {
+          "region": [
+            160,
+            782,
+            350,
+            815
+          ],
+          "padding_ratio": 0.1
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "stroller",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "orange cone",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "stroller",
+          "box_threshold": 0.3
+        }
+      }
+    ],
+    "react_elapsed": 30.3,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "159",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "B",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "motorcycle"
+        }
+      }
+    ],
+    "react_elapsed": 4.3,
+    "num_tool_calls": 1
+  },
+  {
+    "question_id": "168",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "blue bicycle"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "dog"
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "blue bicycle"
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle with blue frame"
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle"
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle"
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle"
+        }
+      }
+    ],
+    "react_elapsed": 21.8,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "178",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "cyclist",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "baby carriage",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1780,
+            620,
+            1850,
+            740
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "cyclist",
+          "box_threshold": 0.2
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "stroller",
+          "box_threshold": 0.2
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bicycle",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "carriage",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            560,
+            400,
+            620
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 36.3,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "179",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "cyclist",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bicycle",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person on a bicycle",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bike in the distance",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bicycle",
+          "box_threshold": 0.3
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bicycle",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bicycle",
+          "box_threshold": 0.25
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "person riding a bicycle",
+          "box_threshold": 0.35
+        }
+      }
+    ],
+    "react_elapsed": 32.6,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "184",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "enhanced_pred": "C",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "scooter",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "cyclist",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "vehicle",
+          "box_threshold": 0.4
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "cyclist",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "scooter",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "motorcycle",
+          "box_threshold": 0.5
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "crop",
+        "args": {
+          "region": [
+            1600,
+            350,
+            1850,
+            550
+          ]
+        }
+      }
+    ],
+    "react_elapsed": 29.0,
+    "num_tool_calls": 8
+  },
+  {
+    "question_id": "189",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "enhanced_pred": "{",
+    "enhanced_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red suitcase"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red stool"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            270,
+            614,
+            390,
+            680
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red stool"
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red suitcase"
+        }
+      },
+      {
+        "turn": 6,
+        "tool": "crop",
+        "args": {
+          "region": [
+            270,
+            614,
+            390,
+            680
+          ]
+        }
+      },
+      {
+        "turn": 7,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red stool"
+        }
+      },
+      {
+        "turn": 8,
+        "tool": "detect_objects",
+        "args": {
+          "query": "red suitcase"
+        }
+      }
+    ],
+    "react_elapsed": 35.1,
+    "num_tool_calls": 8
+  }
+]

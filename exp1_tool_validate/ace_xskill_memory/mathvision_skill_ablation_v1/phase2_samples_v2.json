@@ -1,0 +1,79 @@
+[
+  {
+    "qid": "1301",
+    "task_type": "king_shortest_path",
+    "skill_applicable": true,
+    "skill_name": "grid_square_shortest_path",
+    "tool_template": "king_path_grid",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "debug_anchor",
+    "reason": "King moves on grid, count shortest paths. Debug anchor, not scored."
+  },
+  {
+    "qid": "195",
+    "task_type": "die_orientation_path",
+    "skill_applicable": true,
+    "skill_name": "die_orientation_path",
+    "tool_template": "die_path_shape",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "held_out_scored",
+    "reason": "Die rolled along path of squares. die_orientation_path skill applies. Tool cannot extract path shape → tool_supported=False, C group = B group."
+  },
+  {
+    "qid": "417",
+    "task_type": "grid_occupancy_optimization",
+    "skill_applicable": true,
+    "skill_name": "grid_occupancy_optimization",
+    "tool_template": "occupancy_grid",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "held_out_scored",
+    "reason": "Kangaroos jump on grid. grid_occupancy_optimization skill applies. Tool extracts grid dimensions."
+  },
+  {
+    "qid": "27",
+    "task_type": "arrow_path",
+    "skill_applicable": true,
+    "skill_name": "arrow_path",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "held_out_scored",
+    "reason": "Arrow-directed pencil movement. arrow_path skill applies. No grid → no tool."
+  },
+  {
+    "qid": "1696",
+    "task_type": "visual_region_partition",
+    "skill_applicable": false,
+    "skill_name": "",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "held_out_scored",
+    "reason": "Trees and paths in a park, region partition. No specific skill applies. Tests whether generic skills accidentally help or hurt."
+  },
+  {
+    "qid": "437",
+    "task_type": "grid_fill",
+    "skill_applicable": false,
+    "skill_name": "",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "negative_control_gate",
+    "reason": "Latin square digit fill. Skill does NOT apply. Gate should block injection."
+  },
+  {
+    "qid": "1709",
+    "task_type": "grid_fill",
+    "skill_applicable": false,
+    "skill_name": "",
+    "tool_template": "grid_dimensions",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "negative_control_gate",
+    "reason": "Grid number filling. Skill does NOT apply. Has grid → tool extracts dimensions. Primary: no skill injection. Extra stress_misinjection available."
+  }
+]

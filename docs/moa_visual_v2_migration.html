@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>moa_visual_v2 迁移文档</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'SF Mono', 'Menlo', 'Consolas', monospace; background: #0d1117; color: #c9d1d9; padding: 24px; font-size: 13px; line-height: 1.6; }
+  h1 { color: #58a6ff; font-size: 22px; margin-bottom: 20px; border-bottom: 1px solid #21262d; padding-bottom: 12px; }
+  h2 { color: #79c0ff; font-size: 17px; margin: 24px 0 12px; }
+  h3 { color: #d2a8ff; font-size: 14px; margin: 16px 0 8px; }
+  p, li { margin-bottom: 6px; }
+  code { background: #161b22; padding: 2px 6px; border-radius: 4px; color: #a5d6ff; font-size: 12px; }
+  pre { background: #161b22; padding: 12px; border-radius: 8px; overflow-x: auto; margin: 8px 0; font-size: 12px; line-height: 1.5; }
+
+  .container { max-width: 1200px; margin: 0 auto; }
+
+  /* 对比表格 */
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 12px; }
+  th { background: #161b22; color: #58a6ff; text-align: left; padding: 8px 12px; border: 1px solid #21262d; }
+  td { padding: 6px 12px; border: 1px solid #21262d; vertical-align: top; }
+  tr:nth-child(even) { background: #0d1117; }
+  tr:nth-child(odd) { background: #161b22; }
+  .tag-ok { color: #3fb950; font-weight: bold; }
+  .tag-fail { color: #f85149; font-weight: bold; }
+  .tag-warn { color: #d29922; font-weight: bold; }
+
+  /* 架构图 */
+  .arch-box { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; margin: 8px 0; }
+  .arch-title { color: #58a6ff; font-weight: bold; font-size: 14px; margin-bottom: 8px; }
+  .arch-stage { background: #0d1117; border-left: 3px solid #58a6ff; padding: 10px 14px; margin: 6px 0; border-radius: 0 6px 6px 0; }
+  .arch-stage.s2 { border-left-color: #d2a8ff; }
+  .arch-stage.s3 { border-left-color: #3fb950; }
+
+  /* 文件树 */
+  .tree { font-size: 12px; line-height: 1.8; }
+  .tree-dir { color: #79c0ff; font-weight: bold; }
+  .tree-file { color: #c9d1d9; }
+  .tree-desc { color: #8b949e; }
+  .tree-new { color: #3fb950; }
+  .tree-copied { color: #d29922; }
+  .tree-modified { color: #f0883e; }
+
+  /* 进度条 */
+  .progress-row { display: flex; align-items: center; margin: 4px 0; gap: 8px; }
+  .progress-label { width: 300px; text-align: right; color: #c9d1d9; font-size: 12px; flex-shrink: 0; }
+  .progress-bar-bg { flex: 1; height: 20px; background: #21262d; border-radius: 4px; overflow: hidden; position: relative; }
+  .progress-bar-fill { height: 100%; border-radius: 4px; transition: width 0.3s; }
+  .progress-bar-fill.done { background: #238636; }
+  .progress-bar-fill.pending { background: #30363d; }
+  .progress-pct { width: 60px; text-align: right; font-size: 12px; color: #8b949e; flex-shrink: 0; }
+
+  /* 错误分类卡片 */
+  .error-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin: 12px 0; }
+  .error-card { background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 10px; }
+  .error-card-title { color: #f0883e; font-size: 12px; font-weight: bold; margin-bottom: 4px; word-break: break-all; }
+  .error-card-desc { color: #8b949e; font-size: 11px; }
+
+  /* 评分雷达图用柱状图代替 */
+  .score-bar-row { display: flex; align-items: center; margin: 3px 0; gap: 8px; }
+  .score-bar-label { width: 160px; text-align: right; color: #c9d1d9; font-size: 12px; flex-shrink: 0; }
+  .score-bar-bg { flex: 1; height: 18px; background: #21262d; border-radius: 3px; position: relative; }
+  .score-bar-fill { height: 100%; border-radius: 3px; position: absolute; top: 0; left: 0; }
+  .score-bar-val { position: absolute; right: -45px; top: 0; font-size: 11px; color: #8b949e; line-height: 18px; }
+
+  /* 标签 */
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: bold; }
+  .badge-done { background: #238636; color: #fff; }
+  .badge-pending { background: #30363d; color: #8b949e; }
+
+  .section-divider { border: none; border-top: 1px solid #21262d; margin: 24px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>moa_visual_v2 迁移文档</h1>
+
+<!-- ==================== Section: 问题 ==================== -->
+<h2>1. 迁移背景</h2>
+
+<h3>1.1 moa_visual 旧版问题诊断</h3>
+<p>旧版 <code>moa_visual/</code> 从 MOA_Evo 迁移时丢失了核心技能管理机制，导致技能越演化越差：</p>
+
+<table>
+  <tr><th>机制</th><th>MOA_Evo</th><th>moa_visual（旧）</th><th>后果</th></tr>
+  <tr><td>Gatekeeper</td><td>LLM accept/reject + reusability + label_noise</td><td>简单阈值</td><td>低质量技能大量写入</td></tr>
+  <tr><td>Merge Agent</td><td>抽象分层（formal / weak / episode）</td><td>无</td><td>task-level 技能直接入库</td></tr>
+  <tr><td>Candidate 晋升</td><td>support≥3, gain≥0.03, harm≤0.10</td><td>无验证</td><td>一次失败就永久写入</td></tr>
+  <tr><td>hybrid_score</td><td>6维 + harm/conflict/failure</td><td>简化版</td><td>检索不精准</td></tr>
+  <tr><td>技能衰减</td><td>harm>0.25 → inactive</td><td>无衰减</td><td>坏技能永不消退</td></tr>
+</table>
+
+<p>结果：<span class="tag-fail">R1 纯推理 56.4% → R2+ 带技能 30.8%</span></p>
+
+<hr class="section-divider">
+
+<!-- ==================== Section: 架构 ==================== -->
+<h2>2. 架构设计</h2>
+
+<h3>2.1 三阶段闭环</h3>
+
+<div class="arch-box">
+  <div class="arch-stage">
+    <div class="arch-title">Stage 1: 轨迹生成</div>
+    <p>MemoryRetriever 检索技能 → 3 Proposer 串行推理 → Aggregator 投票 → Verifier 验证 → Repair（如果错误）</p>
+  </div>
+  <div class="arch-stage s2">
+    <div class="arch-title">Stage 2: MoA Analyst + Gatekeeper + Merge Agent</div>
+    <p>Analyst 分析成功/失败 → Gatekeeper accept/reject → Merge Agent 抽象分层 → 产出 typed Candidate</p>
+  </div>
+  <div class="arch-stage s3">
+    <div class="arch-title">Stage 3: 技能晋升与衰减</div>
+    <p>should_promote（support≥3, gain≥0.03, harm≤0.10）→ apply_decay（harm>0.25 → inactive）</p>
+  </div>
+</div>
+
+<h3>2.2 hybrid_score 6 维加权</h3>
+
+<div class="score-bar-row">
+  <span class="score-bar-label">family_match</span>
+  <div class="score-bar-bg"><div class="score-bar-fill" style="width:35%; background:#58a6ff;"></div><span class="score-bar-val">35%</span></div>
+</div>
+<div class="score-bar-row">
+  <span class="score-bar-label">operation overlap</span>
+  <div class="score-bar-bg"><div class="score-bar-fill" style="width:20%; background:#79c0ff;"></div><span class="score-bar-val">20%</span></div>
+</div>
+<div class="score-bar-row">
+  <span class="score-bar-label">visual_feature_match</span>
+  <div class="score-bar-bg"><div class="score-bar-fill" style="width:15%; background:#d2a8ff;"></div><span class="score-bar-val">15%</span></div>
+</div>
+<div class="score-bar-row">
+  <span class="score-bar-label">stage_match</span>
+  <div class="score-bar-bg"><div class="score-bar-fill" style="width:10%; background:#3fb950;"></div><span class="score-bar-val">10%</span></div>
+</div>
+<div class="score-bar-row">
+  <span class="score-bar-label">confidence</span>
+  <div class="score-bar-bg"><div class="score-bar-fill" style="width:10%; background:#d29922;"></div><span class="score-bar-val">10%</span></div>
+</div>
+<div class="score-bar-row">
+  <span class="score-bar-label">recency/support</span>
+  <div class="score-bar-bg"><div class="score-bar-fill" style="width:10%; background:#f0883e;"></div><span class="score-bar-val">10%</span></div>
+</div>
+<p style="margin-top:8px; color:#8b949e; font-size:12px;">惩罚: harm_rate × 0.25, conflict_penalty × 0.10 | 加分: failure_signature_match × 0.25</p>
+
+<hr class="section-divider">
+
+<!-- ==================== Section: 文件结构 ==================== -->
+<h2>3. 文件结构</h2>
+
+<div class="tree">
+  <span class="tree-dir">moa_visual_v2/</span><br>
+  &nbsp;&nbsp;├── __init__.py<br>
+  &nbsp;&nbsp;├── <span class="tree-new">evo_loop.py</span> <span class="tree-desc">— 主循环：三阶段闭环</span><br>
+  &nbsp;&nbsp;├── <span class="tree-new">aggregator.py</span> <span class="tree-desc">— 投票聚合 + LLM 仲裁</span><br>
+  &nbsp;&nbsp;├── <span class="tree-new">verifier.py</span> <span class="tree-desc">— 答案验证</span><br>
+  &nbsp;&nbsp;├── <span class="tree-new">skill_library.py</span> <span class="tree-desc">— Skill + Gatekeeper + Merge Agent prompts</span><br>
+  &nbsp;&nbsp;├── <span class="tree-dir">memory/</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-copied">objects.py</span> <span class="tree-desc">— 数据类（原封复制）</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-copied">store.py</span> <span class="tree-desc">— 内存 JSON 存储（原封复制）</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-modified">scoring.py</span> <span class="tree-desc">— visual_feature_match 替代 sheet_signature_match</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-copied">promotion.py</span> <span class="tree-desc">— 晋升验证（原封复制）</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-copied">decay.py</span> <span class="tree-desc">— 衰减（原封复制）</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-modified">retrieval.py</span> <span class="tree-desc">— 去掉 spreadsheet 门槛</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-modified">compiler.py</span> <span class="tree-desc">— 简化，新增 compile_for_planner</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-modified">migration.py</span> <span class="tree-desc">— visual_features 替代 sheet_signature</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── <span class="tree-new">schema.py</span> <span class="tree-desc">— 13 种视觉错误分类（全新）</span><br>
+  &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── __init__.py<br>
+  &nbsp;&nbsp;└── <span class="tree-dir">proposers/</span><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── <span class="tree-new">base.py</span> <span class="tree-desc">— 纯推理 + 工具调用双路径</span><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── <span class="tree-new">evidence.py</span> <span class="tree-desc">— Proposer A: 证据驱动</span><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── <span class="tree-new">decompose.py</span> <span class="tree-desc">— Proposer B: 分步推理</span><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── <span class="tree-new">conservative.py</span> <span class="tree-desc">— Proposer C: 保守验证</span><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── __init__.py<br>
+  <br>
+  <span class="tree-dir">run/</span><br>
+  &nbsp;&nbsp;└── <span class="tree-new">run_benchmarks_v2.py</span> <span class="tree-desc">— 多 benchmark 入口</span><br>
+  <br>
+  <span style="color:#8b949e;">图例: <span class="tree-new">新建</span> &nbsp; <span class="tree-copied">原封复制</span> &nbsp; <span class="tree-modified">复制后修改</span></span>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== Section: 错误分类 ==================== -->
+<h2>4. 视觉错误分类体系（13 种）</h2>
+
+<div class="error-grid">
+  <div class="error-card">
+    <div class="error-card-title">OBJECT_NOT_DETECTED</div>
+    <div class="error-card-desc">模型未能检测到关键物体</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">COLOR_MISCLASSIFIED</div>
+    <div class="error-card-desc">颜色识别错误</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">POSITION_REVERSED</div>
+    <div class="error-card-desc">左右/上下位置反转</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">COUNT_OFF_BY_ONE</div>
+    <div class="error-card-desc">计数差一</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">TOOL_CALL_INEFFECTIVE</div>
+    <div class="error-card-desc">工具调用返回无效结果</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">CROP_OUT_OF_BOUNDS</div>
+    <div class="error-card-desc">裁剪超出目标区域</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">ATTRIBUTE_CONFUSED</div>
+    <div class="error-card-desc">物体属性混淆</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">SPATIAL_REASONING_ERROR</div>
+    <div class="error-card-desc">空间推理错误</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">OCCLUSION_MISREAD</div>
+    <div class="error-card-desc">遮挡误判</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">SCALE_MISJUDGED</div>
+    <div class="error-card-desc">比例/大小判断错误</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">TEXT_UNRECOGNIZED</div>
+    <div class="error-card-desc">OCR/文字识别错误</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title">AMBIGUOUS_ANSWER</div>
+    <div class="error-card-desc">模棱两可的答案</div>
+  </div>
+  <div class="error-card">
+    <div class="error-card-title" style="color:#8b949e;">UNKNOWN_FAILURE</div>
+    <div class="error-card-desc">无法分类</div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== Section: 新旧对比 ==================== -->
+<h2>5. 新旧对比</h2>
+
+<table>
+  <tr><th>方面</th><th>moa_visual（旧）</th><th>moa_visual_v2（新）</th></tr>
+  <tr><td>技能质量控制</td><td class="tag-fail">无 Gatekeeper</td><td class="tag-ok">Gatekeeper + Merge Agent 抽象分层</td></tr>
+  <tr><td>技能晋升</td><td class="tag-fail">无验证直接写入</td><td class="tag-ok">Candidate 机制，support≥3 才晋升</td></tr>
+  <tr><td>技能衰减</td><td class="tag-fail">无衰减</td><td class="tag-ok">harm_rate>0.25 → inactive</td></tr>
+  <tr><td>检索精度</td><td class="tag-warn">简化版 hybrid_score</td><td class="tag-ok">MOA_Evo 完整 6 维 + 惩罚项</td></tr>
+  <tr><td>错误分类</td><td class="tag-fail">无结构化分类</td><td class="tag-ok">13 种视觉错误（LLM + 规则回退）</td></tr>
+  <tr><td>Proposer 输出</td><td class="tag-warn">JSON 格式（常解析失败）</td><td class="tag-ok">直接输出答案文本</td></tr>
+  <tr><td>Prompt 语言</td><td>英文</td><td class="tag-ok">中文简洁</td></tr>
+  <tr><td>Round 1 工具</td><td class="tag-fail">也调工具（GPU OOM）</td><td class="tag-ok">Round 1 纯推理，Round 2+ 才调工具</td></tr>
+  <tr><td>图像压缩</td><td class="tag-warn">1024px（过激）</td><td class="tag-ok">2048px（只压超大图）</td></tr>
+  <tr><td>Benchmark 支持</td><td>仅 VStarBench</td><td class="tag-ok">4 个 benchmark</td></tr>
+</table>
+
+<hr class="section-divider">
+
+<!-- ==================== Section: 进度 ==================== -->
+<h2>6. 实施进度</h2>
+
+<div class="progress-row">
+  <span class="progress-label">Step 1: memory/ 核心迁移（10 文件）</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 2: skill_library.py</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 3: proposers/（4 文件）</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 4: aggregator.py + verifier.py</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 5: evo_loop.py 主循环</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 6: run_benchmarks_v2.py</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 7: import + 单元测试验证</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill done" style="width:100%"></div></div>
+  <span class="progress-pct"><span class="badge badge-done">✓ 完成</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 8: VStarBench 39 Round 1 baseline 验证</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill pending" style="width:0%"></div></div>
+  <span class="progress-pct"><span class="badge badge-pending">待做</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 9: Round 2+ 带技能，验证演化方向</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill pending" style="width:0%"></div></div>
+  <span class="progress-pct"><span class="badge badge-pending">待做</span></span>
+</div>
+<div class="progress-row">
+  <span class="progress-label">Step 10: 其他 3 个 benchmark loader 实现</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill pending" style="width:0%"></div></div>
+  <span class="progress-pct"><span class="badge badge-pending">待做</span></span>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== Section: 历程 ==================== -->
+<h2>7. 实验推进历程</h2>
+
+<div class="arch-box">
+  <div class="arch-title">Round 0: 问题诊断（2026-05-20）</div>
+  <p><b>动机</b>: moa_visual 跑出 R1=56.4% → R2=30.8% 的严重退化</p>
+  <p><b>发现</b>: 81 个技能中只有 8 个有 tool_guidance，全部来自未验证的失败轨迹。缺少 Gatekeeper/Candidate/衰减机制。</p>
+  <p><b>洞察</b>: 不是推理能力的问题，是技能管理的机制缺失。需要从 MOA_Evo 完整迁移质量控制链。</p>
+</div>
+
+<div class="arch-box">
+  <div class="arch-title">Round 1: moa_visual_v2 实现（2026-05-20）</div>
+  <p><b>动机</b>: 直接复制 MOA_Evo 核心代码，只改领域相关部分，避免重写丢失机制</p>
+  <p><b>方案</b>: 从 MOA_Evo exp_moa_evo_t2s 复制 memory/ 核心，改 sheet→visual，加 Gatekeeper/Merge Agent，简化 Proposer</p>
+  <p><b>结果</b>: 20 个文件全部创建，import + 单元测试通过</p>
+  <p><b>下一步</b>: 跑 VStarBench 39 验证 baseline</p>
+</div>
+
+</div>
+</body>
+</html>

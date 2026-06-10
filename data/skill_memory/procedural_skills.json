@@ -1,0 +1,183 @@
+[
+  {
+    "usage_count": 17,
+    "success_count": 1,
+    "confidence": 0.9699999999999999,
+    "memory_score": 0.25,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "success",
+    "memory_id": "procedural_skill_af5614c9",
+    "name": "Unnamed Skill",
+    "trigger": "When analyzing spatial relationships in visual scenes, particularly determining left/right positioning relative to a person.",
+    "failure_pattern": "",
+    "action_rule": "1. Carefully observe the image to identify the person in orange and the baby stroller. 2. Determine the relative position of the stroller with respect to the person (left or right). 3. Verify by mentally rotating or aligning the perspective to ensure consistency with standard viewing direction. 4. Cross-check with multiple perception steps if available.",
+    "verification": "Compare the determined position against the actual image layout and confirm alignment with the correct answer; ensure no misinterpretation due to perspective or object occlusion.",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "vstarbench_120",
+      "vstarbench_120_r2"
+    ],
+    "tool_guidance": {},
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "position"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  },
+  {
+    "usage_count": 14,
+    "success_count": 2,
+    "confidence": 0.9899999999999999,
+    "memory_score": 0.5,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "success",
+    "memory_id": "procedural_skill_0fdc51b6",
+    "name": "Unnamed Skill",
+    "trigger": "When determining the relative position of objects in an image, especially involving left/right orientation with respect to a person or reference point.",
+    "failure_pattern": "",
+    "action_rule": "1. Identify the key objects (e.g., baby stroller and person in orange). 2. Determine their spatial relationship using visual cues such as alignment and positioning. 3. Use comparison logic to decide if one object is on the left or right side of the other. 4. Verify consistency across perception, calculation, and verification steps.",
+    "verification": "Check that all reasoning steps (perception, calculation, verification) agree on the same answer. Confirm that the final prediction matches the correct answer based on visual evidence.",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "vstarbench_120",
+      "vstarbench_120_r2",
+      "debug_tool_01"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "compare_positions"
+      ],
+      "when_to_use": "When determining spatial relationships between objects in an image",
+      "how_to_use": [
+        "Call detect_objects to locate the baby stroller and the person in orange",
+        "Call compare_positions to determine whether the stroller is on the left or right side of the person"
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "position"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  },
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.9499999999999998,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "procedural_skill_e1d7c6f3",
+    "name": "Unnamed Skill",
+    "trigger": "When determining the relative position of objects in an image, especially involving left/right spatial relationships",
+    "failure_pattern": "",
+    "action_rule": "1. Use detect_objects to identify the target objects (e.g., baby stroller and person in orange). 2. Use compare_positions to determine the horizontal relationship between the two objects. 3. Map the result to the correct answer choice based on the comparison.",
+    "verification": "Verify by checking if the detected objects are correctly identified and if their relative positions match the visual observation in the image.",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "vstarbench_120_r2"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "compare_positions"
+      ],
+      "when_to_use": "When determining spatial relationships between objects in an image",
+      "how_to_use": [
+        "Call detect_objects to locate both the baby stroller and the person in orange",
+        "Call compare_positions to determine whether the stroller is on the left or right side of the person"
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "position"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  },
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.9499999999999998,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "procedural_skill_1d548973",
+    "name": "Unnamed Skill",
+    "trigger": "When determining the relative horizontal position of two objects in an image, especially involving spatial reasoning like 'left' or 'right'.",
+    "failure_pattern": "",
+    "action_rule": "1. Use detect_objects to locate both the target object (e.g., baby stroller) and reference object (e.g., person in orange). 2. Use compare_positions with dimension='horizontal' to determine left/right relationship. 3. Map the result to the correct answer choice based on the comparison.",
+    "verification": "Verify by checking if the detected objects are correctly identified and if their horizontal position comparison matches the visual layout in the image. Confirm that the final answer aligns with the actual spatial arrangement.",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "vstarbench_120_r2"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "compare_positions"
+      ],
+      "when_to_use": "When determining spatial relationships between objects in an image",
+      "how_to_use": [
+        "Call detect_objects to locate both objects of interest",
+        "Call compare_positions with dimension='horizontal' to determine left/right positioning"
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "position"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "w",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      4
+    ],
+    "confidence": "high",
+    "reason": "The letter 'w' is clearly visible in the bottom-left corner of tile T4, on the sign attached to the treehouse structure."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows a treehouse on a tree with mountains in the background. There is no woman visible in the image, so the color of her shirt cannot be determined."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

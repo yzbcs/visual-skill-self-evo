@@ -1,0 +1,27 @@
+{
+  "image_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe_phase2_v3/526/input.jpg",
+  "image_size": {
+    "width": 471,
+    "height": 651
+  },
+  "horizontal_grid_lines": [
+    274,
+    335,
+    396,
+    456,
+    518,
+    578
+  ],
+  "vertical_grid_lines": [
+    146,
+    206,
+    268,
+    328
+  ],
+  "cell_rows": 5,
+  "cell_cols": 3,
+  "node_rows": 6,
+  "node_cols": 4,
+  "overlay_path": "/home/sun/image_skill_thinker/exp1_tool_validate/ace_xskill_memory/mathvision_skill_ablation_v1/probe_phase2_v3/526/grid_structure_overlay.jpg",
+  "coordinate_policy": "Use cell_rows/cell_cols for square/cell movement; use node_rows/node_cols for point/intersection movement."
+}

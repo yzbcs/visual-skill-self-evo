@@ -1,0 +1,296 @@
+[
+  {
+    "qid": "92",
+    "question": "The picture shows a mouse and a piece of cheese. The mouse is only allowed to move to the neighbouring fields in the direction of the arrows. How many paths are there from the mouse to the cheese?",
+    "options": [],
+    "answer_gt": "6",
+    "image_hash": "7d167e3cafe5431a",
+    "task_type": "count_paths",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": true,
+    "reason": "Mouse-to-cheese on 3x3 grid with right+down arrows. Classic DP path count. Need grid structure for verification."
+  },
+  {
+    "qid": "1301",
+    "question": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, including that adjacent diagonally.)",
+    "options": [],
+    "answer_gt": "4",
+    "image_hash": "786fd50b223b73bd",
+    "task_type": "king_shortest_path",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": true,
+    "reason": "King moves (8-dir) on grid, count shortest paths. Need to extract cell rows/cols from image."
+  },
+  {
+    "qid": "295",
+    "question": "In the diagram we see 10 islands that are connected by 15 bridges. What is the minimum number of bridges that need to be closed off so that there is no connection from $A$ to $B$ anymore?",
+    "options": [],
+    "answer_gt": "3",
+    "image_hash": "73b473de524b6d4d",
+    "task_type": "graph_connectivity",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Island-bridge graph, count minimum bridges to remove for disconnect. Topological, no grid probe needed."
+  },
+  {
+    "qid": "1335",
+    "question": "In the diagram one should go from A to B along the arrows. Along the way calculate the sum of the numbers that are stepped on. How many different results can be obtained?",
+    "options": [],
+    "answer_gt": "2",
+    "image_hash": "2ff3d6aa80780da3",
+    "task_type": "arrow_path",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Arrow-directed path from A to B with number accumulation. Route-following, not grid structure."
+  },
+  {
+    "qid": "537",
+    "question": "Peter rides his bike along a cycle path in a park. He starts at point $S$ and rides in the direction of the arrow. At the first crossing he turns right, then at the next left, and then again to the right and then again to left. Which crossing does he not reach?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_gt": "D",
+    "image_hash": "c9812d369788bd6b",
+    "task_type": "arrow_path",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Cycle path with arrow directions. Route-following on a visual path, not grid structure."
+  },
+  {
+    "qid": "33",
+    "question": "When the ant  walks from home <image2> along the arrows $\\rightarrow 3, \\uparrow 3, \\rightarrow 3, \\uparrow 1$, he gets to the ladybird <image3>.\nWhich animal does the ant  get to when he walks from home <image2> along the following arrows: $\\rightarrow 2, \\downarrow 2, \\rightarrow 3, \\uparrow 3, \\rightarrow 2, \\uparrow 2$?\n<image6>\n<image7>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_gt": "A",
+    "image_hash": "9a1eeb3fc7f4e41c",
+    "task_type": "arrow_path",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Ant walks along arrows through numbered cells. Arrow-directed path, no grid probe needed."
+  },
+  {
+    "qid": "767",
+    "question": "The picture shows the plan of a town. There are four circular bus routes in the town. Bus 1 follows the route $C D E F G H C$, which is $17 \\mathrm{~km}$ long. Bus 2 goes $A B C F G H A$, and covers $12 \\mathrm{~km}$. The route of bus 3 is $A B C D E F G H A$, and is equal to $20 \\mathrm{~km}$. Bus 4 follows the route $C F G H C$. How long is this route?",
+    "options": [
+      "$5 \\mathrm{~km}$",
+      "$8 \\mathrm{~km}$",
+      "$9 \\mathrm{~km}$",
+      "$12 \\mathrm{~km}$",
+      "$15 \\mathrm{~km}$"
+    ],
+    "answer_gt": "C",
+    "image_hash": "19fb3fd52ff5accf",
+    "task_type": "route_identification",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Bus route identification on town plan. Visual route comparison, not grid structure."
+  },
+  {
+    "qid": "739",
+    "question": "Six cars are parked on a parking. Someone wants to move from $S$ to $F$. His route must be as short as possible. Which of the following routes is the shortest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "All routes are equal"
+    ],
+    "answer_gt": "B",
+    "image_hash": "8f2402bd67f47f12",
+    "task_type": "route_length_comparison",
+    "skill_applicable": false,
+    "skill_name": "route_length_comparison",
+    "needs_tool_probe": false,
+    "reason": "Parking lot with pre-drawn routes. Drawn-route length comparison, not obstacle-grid path. path_on_grid does NOT apply (NEG_E4)."
+  },
+  {
+    "qid": "210",
+    "question": "We take three points from the grid so that they were collinear. How many possibilities do we have?",
+    "options": [],
+    "answer_gt": "20",
+    "image_hash": "3e5c5f5090d827c0",
+    "task_type": "grid_geometry",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "Grid points, count collinear triples. Combinatorial geometry, not path/route."
+  },
+  {
+    "qid": "293",
+    "question": "We consider a $5 \\times 5$ square that is split up into 25 fields. Initially all fields are white. In each move it is allowed to change the colour of three fields that are adjacent in a horizontal or vertical line (i.e. white fields turn black and black ones turn white). What is the smallest number of moves needed to obtain the chessboard colouring shown in the diagram?",
+    "options": [
+      "less than 10",
+      "10",
+      "12",
+      "more than 12",
+      "This colouring cannot be obtained."
+    ],
+    "answer_gt": "A",
+    "image_hash": "01f64808cf7481d0",
+    "task_type": "chess_coloring",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "Chess-board square coloring with knight moves. Coloring constraint, not path counting."
+  },
+  {
+    "qid": "78",
+    "question": "In order to get to his bone, the dog has to follow the black line. In total he turns 3-times to the right and 2-times to the left.\nWhich path does he take?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_gt": "E",
+    "image_hash": "397c7ce11f2fc36b",
+    "task_type": "line_following",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "Dog follows black line to bone. Visual path tracing, not grid path."
+  },
+  {
+    "qid": "52",
+    "question": "Which point in the labyrinth can we get to, starting at point $O$?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_gt": "C",
+    "image_hash": "c490cd683b6d3766",
+    "task_type": "labyrinth",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "Labyrinth navigation. Visual maze, not grid-based path counting."
+  },
+  {
+    "qid": "766",
+    "question": "Suppose you make a trip over the squared board shown, and you visit every square exactly once. Where must you start, if you can move only horizontally or vertically, but not diagonally?",
+    "options": [
+      "Only in the middle square",
+      "Only at a corner square",
+      "Only at an unshaded square",
+      "Only at a shaded square",
+      "At any square"
+    ],
+    "answer_gt": "D",
+    "image_hash": "0c099f5157d7f142",
+    "task_type": "grid_traversal",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": true,
+    "reason": "Visit every square on a board. Hamiltonian path variant, not shortest-path counting."
+  },
+  {
+    "qid": "850",
+    "question": "For the game of Chess a new piece, the Kangaroo, has been invented. With each jump the kangaroo jumps either 3 squares vertically and 1 Horizontally, or 3 horizontally and 1 vertically, as pictured. What is the smallest number of jumps the kangaroo must make to move from its current position to position $\\mathrm{A}$ ?",
+    "options": [],
+    "answer_gt": "3",
+    "image_hash": "631c6264c4bcfc80",
+    "task_type": "chess_new_piece",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "New chess piece (Kangaroo) movement. Piece design question, not grid path."
+  },
+  {
+    "qid": "1564",
+    "question": "In each of the squares in the grid, one of the letters $P, Q, R$ and $S$ must be entered in such a way that adjacent squares (whether connected by an edge or just a corner) do not contain the same letter. Some of the letters have already been entered as shown.\nWhat are the possibilities for the letter in the shaded square?",
+    "options": [
+      "only $Q$",
+      "only $R$",
+      "only $S$",
+      "either $R$ or $S$, but no others",
+      "it is impossible to complete the grid"
+    ],
+    "answer_gt": "D",
+    "image_hash": "079d22f33fa7887e",
+    "task_type": "grid_fill",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": true,
+    "reason": "Fill grid with letters under adjacency constraint. Constraint satisfaction, not path."
+  },
+  {
+    "qid": "1787",
+    "question": "Patricia painted some of the cells of a $4 \\times 4$ grid. Carl counted how many red cells there were in each row and in each column and created a table to show his answers.\nWhich of the following tables could Carl have created?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_gt": "D",
+    "image_hash": "f7b1fe36cd2b5ceb",
+    "task_type": "grid_painting",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": true,
+    "reason": "Grid cell painting with adjacency counting. Visual counting, not path."
+  },
+  {
+    "qid": "190",
+    "question": "The cells of a $4 \\times 4$ table are coloured black and white as shown in the left figure. One move allows us to exchange any two cells positioned in the same row or in the same column. What is the least number of moves necessary to obtain in the right figure?",
+    "options": [],
+    "answer_gt": "4",
+    "image_hash": "5559d7f560dcdf30",
+    "task_type": "grid_move_color",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "4x4 table cell movement with color change. Movement logic, not path counting."
+  },
+  {
+    "qid": "823",
+    "question": "Johann stacks $1 \\times 1$ cubes on the squares of a $4 \\times 4$ grid. The diagram on the right shows how many cubes were piled on top of each other on each square of the grid. What will Johann see if he looks from behind (hinten) at the tower?\n\n<image2>",
+    "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E)"
+    ],
+    "answer_gt": "C",
+    "image_hash": "7d41585790234aa3",
+    "task_type": "grid_stacking",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": true,
+    "reason": "Stacking cubes on 4x4 grid. 3D stacking count, not path."
+  },
+  {
+    "qid": "1399",
+    "question": "Peter wants to colour in the cells of a $3 \\times 3$ square so that every row, every column and both diagonals each have three cells with three different colours. What is the smallest number of colours with which Peter can achieve this?",
+    "options": [],
+    "answer_gt": "5",
+    "image_hash": "19dbc65ec186cd89",
+    "task_type": "grid_coloring",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "Coloring 3x3 cells under row/column constraints. Latin-square variant, not path."
+  }
+]

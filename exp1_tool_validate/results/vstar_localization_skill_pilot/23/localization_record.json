@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "p",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "The letter 'p' is clearly visible in the text 'The Percy Shaw' on the building facade, which is centered in tile T5."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows a building facade with windows and signage, but no person, let alone a pink-haired woman or her handbag. The target object is completely absent."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

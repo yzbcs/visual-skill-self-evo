@@ -1,0 +1,9 @@
+{
+  "name": "方块计数（分层验证）",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": "立体几何方块计数、挖去小方块问题",
+  "action": "解决方块计数问题：1. 识别整体形状的尺寸（如 5×5×5）；2. 分别计算整体方块数和挖去的小方块数；3. 剩余 = 整体 - 挖去；4. 验证：数挖去的方块是否在边界上（内部挖的不影响外部可见面）；5. 如果不确定，用分层计数：先算每层的数量，再求和。",
+  "applicable_questions": ["cube", "block", "remaining", "how many", "volume"],
+  "expected_improvement": "修复方块计数错误（特别是 diff > 10 的大偏差）"
+}

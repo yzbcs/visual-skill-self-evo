@@ -1,0 +1,1 @@
+Grid of 3 rows × 4 columns = 12 points. Need to count how many ways to choose 3 points that are collinear (lie on a single straight line). Consider horizontal, vertical, and diagonal lines.

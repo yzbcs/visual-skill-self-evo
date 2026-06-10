@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Think-with-Image 实验工作梳理</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --line: #dbe3ef;
+      --text: #1f2937;
+      --muted: #667085;
+      --blue: #2563eb;
+      --green: #16a34a;
+      --orange: #d97706;
+      --red: #dc2626;
+      --teal: #0f766e;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+      --radius-sm: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                   "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .hero {
+      background: linear-gradient(180deg, #ffffff 0%, #eef4ff 100%);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--blue);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.2;
+      letter-spacing: 0;
+      color: #10203a;
+    }
+    .subtitle {
+      margin: 14px 0 0;
+      color: var(--muted);
+      max-width: 920px;
+      font-size: 16px;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(37, 99, 235, 0.08);
+      color: #1d4ed8;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .chip.gray {
+      background: #edf2f7;
+      color: #475569;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      min-height: 100px;
+    }
+    .metric .label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .metric .value {
+      font-size: 24px;
+      line-height: 1.1;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .metric .note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    section {
+      margin-top: 18px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    section h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.25;
+      color: #0f172a;
+    }
+    section h3 {
+      margin: 18px 0 10px;
+      font-size: 16px;
+      color: #0f172a;
+    }
+    p { margin: 10px 0; }
+    .callout {
+      background: linear-gradient(180deg, #f8fbff 0%, #eef4ff 100%);
+      border-left: 4px solid var(--blue);
+      border-radius: 12px;
+      padding: 16px 18px;
+      color: #24324a;
+      margin: 12px 0;
+    }
+    .callout strong {
+      color: #10203a;
+    }
+    .warn {
+      border-left-color: var(--orange);
+      background: linear-gradient(180deg, #fffaf0 0%, #fff7ed 100%);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      background: #fff;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e8edf5;
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    th {
+      background: #f8fafc;
+      color: #475569;
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: none; }
+    .good { color: var(--green); font-weight: 700; }
+    .bad { color: var(--red); font-weight: 700; }
+    .mid { color: var(--orange); font-weight: 700; }
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .step {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: #fbfdff;
+      min-height: 150px;
+    }
+    .step .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: rgba(37, 99, 235, 0.12);
+      color: var(--blue);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .step h4 {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+    .step p {
+      margin: 6px 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    figure {
+      margin: 0;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+    }
+    figcaption {
+      padding: 10px 12px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .flowbox {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: #fff;
+    }
+    .flowbox .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal);
+      background: rgba(15, 118, 110, 0.08);
+      padding: 4px 8px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .flowbox h4 {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+    .flowbox p {
+      margin: 6px 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer {
+      margin: 18px 0 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    ul.clean {
+      margin: 8px 0 0 18px;
+      padding: 0;
+    }
+    ul.clean li { margin: 8px 0; }
+    @media (max-width: 1040px) {
+      .metrics, .timeline, .gallery, .flow, .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 720px) {
+      .wrap { padding: 14px; }
+      .hero, section { padding: 16px; border-radius: 16px; }
+      h1 { font-size: 28px; }
+      .metrics, .timeline, .gallery, .flow, .grid {
+        grid-template-columns: 1fr;
+      }
+      table { min-width: 0; }
+      th, td { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="kicker">Think-with-Image / Exp1</div>
+      <h1>实验工作梳理</h1>
+      <p class="subtitle">
+        这页是把我们这段时间做过的 vision skill 实验，按“先做了什么、为什么停、最近到底在试什么”整理成一页。
+        我尽量把最近的工作讲得直白一点，不再只写术语。
+      </p>
+      <div class="chips">
+        <span class="chip">当前主线: MathVision-Mini</span>
+        <span class="chip gray">日期: 2026-05-24</span>
+        <span class="chip gray">重点: 可执行视觉技能</span>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <div class="label">VStar 全量 baseline</div>
+          <div class="value">155/191</div>
+          <div class="note">81.2%</div>
+        </div>
+        <div class="metric">
+          <div class="label">VStar 最好一轮</div>
+          <div class="value">17/39</div>
+          <div class="note">只比 baseline 多 2 题</div>
+        </div>
+        <div class="metric">
+          <div class="label">MathVision-Mini baseline</div>
+          <div class="value">13/114</div>
+          <div class="note">11.4%</div>
+        </div>
+        <div class="metric">
+          <div class="label">Grid POC</div>
+          <div class="value">1/1</div>
+          <div class="note">Q23 成功，但很窄</div>
+        </div>
+        <div class="metric">
+          <div class="label">Card POC</div>
+          <div class="value">1/1</div>
+          <div class="note">Q90 成功，但也很窄</div>
+        </div>
+        <div class="metric">
+          <div class="label">最新 visual-state pilot</div>
+          <div class="value">5/16</div>
+          <div class="note">20 题里 4 题 spec 解析失败</div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>先说结论</h2>
+      <div class="callout">
+        <strong>我们还没找到一个“万能技能”。</strong>
+        现在拿到的证据更像是：只有当题目的视觉结构和题意强绑定时，技能才可能救题；
+        一旦结构提取不稳，或者结构和题意不匹配，技能就会变成一题一法。
+      </div>
+      <p>
+        这也是为什么我们从 VStar 的定位路线，慢慢转到 MathVision-Mini 上的结构化中间图路线。
+        不是因为前面的工作没意义，而是因为它们把边界看清了。
+      </p>
+    </section>
+
+    <section>
+      <h2>为什么 VStar 这条路先停了</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>实验</th>
+              <th>数据</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>全量 baseline</td>
+              <td><strong>155/191 = 81.2%</strong></td>
+              <td>模型本身就已经很强，能被救的空间不大。</td>
+            </tr>
+            <tr>
+              <td>direct_attributes</td>
+              <td>98/115 = 85.2%</td>
+              <td>属性题本来就高分，工具和文字技能经常会伤害它。</td>
+            </tr>
+            <tr>
+              <td>relative_position</td>
+              <td>57/76 = 75.0%</td>
+              <td>这是最有机会被技能修正的部分。</td>
+            </tr>
+            <tr>
+              <td>最优工具+技能轮次</td>
+              <td><strong>17/39 = 43.6%</strong></td>
+              <td>只比 baseline 的 15/39 多 2 题，属于边际改进。</td>
+            </tr>
+            <tr>
+              <td>relative_position centerline v0</td>
+              <td>8/19 helped，7/57 hurt</td>
+              <td>能救一部分左右题，但总体净收益只有 +1。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn">
+        <strong>简单说：</strong>
+        VStar 上的问题主要不是“会不会推理”，而是“先定位准不准”。
+        只要目标框不稳，后面的技能再多也很难稳定起作用。
+      </div>
+    </section>
+
+    <section>
+      <h2>换到 MathVision-Mini 之后，为什么还有继续做的空间</h2>
+      <p>
+        这个 benchmark 的 baseline 低很多，说明确实有空间；而且题目更偏几何、拓扑、组合结构，
+        更适合试“可执行的视觉中间态”。
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>类别</th>
+              <th>正确数 / 总数</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>combinatorial geometry</td><td>5/19</td></tr>
+            <tr><td>descriptive geometry</td><td>4/19</td></tr>
+            <tr><td>transformation geometry</td><td>2/19</td></tr>
+            <tr><td>topology</td><td>1/19</td></tr>
+            <tr><td>combinatorics</td><td>1/19</td></tr>
+            <tr><td>graph theory</td><td>0/19</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="footer">
+        来源：<code>results/mathvision_mini_subset/full_pilot_summary.json</code>
+      </p>
+    </section>
+
+    <section>
+      <h2>最近做了什么，尽量讲人话</h2>
+      <p>
+        最近我们不是在“多写几个提示词”，而是在试：能不能先把图里的关键视觉关系变成一个中间图，
+        再让模型看这个中间图答题。
+      </p>
+      <div class="flow">
+        <div class="flowbox">
+          <div class="tag">第一步</div>
+          <h4>先看题目里真正相关的结构</h4>
+          <p>不是把整张图都喂给模型，而是找题目真正用得上的关系，比如格子、重叠、折线、孔位、上下层次。</p>
+        </div>
+        <div class="flowbox">
+          <div class="tag">第二步</div>
+          <h4>把结构画成一个统一格式的中间图</h4>
+          <p>这一步不是给模型“更多文字”，而是给它一个更干净的视觉输入，让关键关系更显眼。</p>
+        </div>
+        <div class="flowbox">
+          <div class="tag">第三步</div>
+          <h4>再让模型基于这个中间图回答</h4>
+          <p>如果这张中间图真的更有用，它应该比直接看原图，或者只看文字摘要，更容易把答案答对。</p>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>和前面最大的差别：</strong>
+        以前更像“程序先硬抽图，再让模型看程序结果”；
+        现在更像“模型先写出结构化视觉描述，程序只负责验证和渲染”。
+      </div>
+    </section>
+
+    <section>
+      <h2>这条线里，几个最关键的实验结论</h2>
+      <div class="timeline">
+        <div class="step">
+          <div class="num">1</div>
+          <h4>通用 scratchpad 没用</h4>
+          <p>views 模式和 quadrants 模式都做了 4/4，但 skill_correct 都是 0/4。</p>
+          <p>意思是：单纯裁剪、放大、边缘化，不足以抽出题目结构。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h4>Q23 grid counting 是单题成功</h4>
+          <p>baseline 4，工具数出 14 个单位格，换算后得到 140，verifier 接受。</p>
+          <p>但全量压力测试里，28/114 虽然能检测出网格，真正问面积的只有 Q23 这一题。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h4>Q90 card layer 也只是一题命中</h4>
+          <p>baseline A，skill 最终答对 E，帮助 1/1。</p>
+          <p>但 stress test 里，15 个候选里只有 11 个像样，114 题全表里真正适用的还是 Q90。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h4>paper_folding 看起来多，其实没跑通</h4>
+          <p>audit 里有 10 个候选，而且 10 个 baseline 都错，看上去很有希望。</p>
+          <p>但 no-VLM / 半 VLM 的抽取都失败了，因为题图常常是“过程图 + 选项图”混在一起，CV 很难只抓到该抓的部分。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>几个代表图，能直接看出我们在做什么</h2>
+      <div class="gallery">
+        <figure>
+          <img src="results/mathvision_grid_count_pilot/scratchpads/23/grid_count_scratchpad.png" alt="Q23 grid counting scratchpad">
+          <figcaption>
+            Q23：把单位格边界和多边形区域画出来，再算面积。这个方法只对很干净的网格题有用。
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="results/mathvision_card_layer_pilot/scratchpads/90/card_layer_scratchpad.png" alt="Q90 card layer scratchpad">
+          <figcaption>
+            Q90：把重叠卡片先分层，再得到上下顺序。这个思路能救题，但适用面很窄。
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="results/visual_state_pilot/90/combo_original_rendered.png" alt="Q90 visual state pilot">
+          <figcaption>
+            最新方向：先让模型写结构，再由程序渲染成新的视觉中间图，最后让模型看原图 + 中间图答题。
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>最新 visual-state pilot 现在到哪了</h2>
+      <p>
+        这轮不是 2 题小试，而是 20 道 baseline-wrong 题的统一流程。
+        其中 16 道成功生成并渲染了 spec，4 道在 JSON 解析阶段失败。
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>指标</th>
+              <th>数值</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>n_total</td><td>20</td><td>统一跑了 20 道 baseline-wrong 题。</td></tr>
+            <tr><td>n_valid</td><td>16</td><td>16 道 spec 生成并渲染成功。</td></tr>
+            <tr><td>baseline 正确</td><td>0/16</td><td>这 16 道里 baseline 全错。</td></tr>
+            <tr><td>text-only 正确</td><td>3/16</td><td>只看文本 spec 的 verifier 救回 3 题。</td></tr>
+            <tr><td>rendered 正确</td><td>5/16</td><td>原图 + 渲染图的 verifier 救回 5 题。</td></tr>
+            <tr><td>结论</td><td>CONTINUE</td><td>rendered 比 text-only 多救 2 题，值得继续。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn">
+        <strong>现在能说的只有：</strong>
+        这个方向已经不是“碰巧救了一题”了。
+        在 16 道成功样本里，rendered 版比 text-only 多救 2 题，说明“先把结构画成中间图”是有信号的；
+        但 4 题 spec 还是直接解析失败，说明 DSL 输出约束还要继续收紧。
+      </div>
+    </section>
+
+    <section>
+      <h2>我们现在大概怎么判断这件事</h2>
+      <ul class="clean">
+        <li>纯 prompt skill 不够，容易变成建议书，不是机制。</li>
+        <li>纯 CV extractor 也不够，常常会变成“一题一套代码”。</li>
+        <li>最值得继续验证的是：固定一个很小的视觉状态 DSL，让模型填内容，程序统一验证和渲染。</li>
+        <li>当前数据已经支持继续扩样本；后续如果优势消失，再停这条路线。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>数据来源</h2>
+      <p>
+        这页内容主要来自下面这些文件：
+      </p>
+      <ul class="clean">
+        <li><a href="README.md">README.md</a></li>
+        <li><a href="RESUME_NEXT_TIME.md">RESUME_NEXT_TIME.md</a></li>
+        <li><a href="results/mathvision_mini_subset/full_pilot_summary.json">results/mathvision_mini_subset/full_pilot_summary.json</a></li>
+        <li><a href="results/mathvision_scratchpad_pilot/pilot_wrong4_summary.json">results/mathvision_scratchpad_pilot/pilot_wrong4_summary.json</a></li>
+        <li><a href="results/mathvision_grid_count_pilot/q23_pilot_summary.json">results/mathvision_grid_count_pilot/q23_pilot_summary.json</a></li>
+        <li><a href="results/mathvision_grid_count_pilot/all114_tool_pass.log">results/mathvision_grid_count_pilot/all114_tool_pass.log</a></li>
+        <li><a href="results/mathvision_card_layer_pilot/q90_pilot_summary.json">results/mathvision_card_layer_pilot/q90_pilot_summary.json</a></li>
+        <li><a href="results/mathvision_card_layer_pilot/stress_test/stress_test_summary.json">results/mathvision_card_layer_pilot/stress_test/stress_test_summary.json</a></li>
+        <li><a href="results/skill_opportunity_audit/audit_table.json">results/skill_opportunity_audit/audit_table.json</a></li>
+        <li><a href="results/mathvision_paper_folding_pilot/step18b_pilot_summary.json">results/mathvision_paper_folding_pilot/step18b_pilot_summary.json</a></li>
+        <li><a href="results/visual_state_pilot/step19_pilot_summary.json">results/visual_state_pilot/step19_pilot_summary.json</a></li>
+      </ul>
+      <p class="footer">
+        还有一份旧的 VStar 结果页在
+        <a href="archive/vstar_position_experiments/docs/exp1_results.html">archive/vstar_position_experiments/docs/exp1_results.html</a>。
+      </p>
+    </section>
+  </div>
+</body>
+</html>

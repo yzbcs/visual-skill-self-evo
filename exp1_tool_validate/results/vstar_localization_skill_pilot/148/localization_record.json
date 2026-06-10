@@ -1,0 +1,25 @@
+{
+  "target_info": {
+    "primary": "shovel on the left or right side",
+    "secondary": "house?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      7,
+      8,
+      9
+    ],
+    "confidence": "high",
+    "reason": "a shovel is clearly visible leaning against the house on the right side (T8 and T9), and another shovel is present on the left side near the wooden board (T7)."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a shovel (or broom-like tool) leaning against the right side of the house structure. The house is visible on the right, and the tool is positioned to its right side."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

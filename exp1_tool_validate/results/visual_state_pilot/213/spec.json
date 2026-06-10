@@ -1,0 +1,229 @@
+{
+  "title": "Square with Midpoint and Shaded Region",
+  "primitives": [
+    {
+      "type": "box",
+      "id": "square",
+      "x": 80,
+      "y": 80,
+      "w": 480,
+      "h": 480,
+      "label": "square ABCD",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "point",
+      "id": "A",
+      "x": 80,
+      "y": 560,
+      "label": "A"
+    },
+    {
+      "type": "point",
+      "id": "B",
+      "x": 560,
+      "y": 560,
+      "label": "B"
+    },
+    {
+      "type": "point",
+      "id": "C",
+      "x": 560,
+      "y": 80,
+      "label": "C"
+    },
+    {
+      "type": "point",
+      "id": "D",
+      "x": 80,
+      "y": 80,
+      "label": "D"
+    },
+    {
+      "type": "point",
+      "id": "M",
+      "x": 320,
+      "y": 560,
+      "label": "M"
+    },
+    {
+      "type": "line",
+      "id": "AB",
+      "points": [
+        {
+          "x": 80,
+          "y": 560
+        },
+        {
+          "x": 560,
+          "y": 560
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "BC",
+      "points": [
+        {
+          "x": 560,
+          "y": 560
+        },
+        {
+          "x": 560,
+          "y": 80
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "CD",
+      "points": [
+        {
+          "x": 560,
+          "y": 80
+        },
+        {
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "DA",
+      "points": [
+        {
+          "x": 80,
+          "y": 80
+        },
+        {
+          "x": 80,
+          "y": 560
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "DM",
+      "points": [
+        {
+          "x": 80,
+          "y": 80
+        },
+        {
+          "x": 320,
+          "y": 560
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "CM",
+      "points": [
+        {
+          "x": 560,
+          "y": 80
+        },
+        {
+          "x": 320,
+          "y": 560
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "AC",
+      "points": [
+        {
+          "x": 80,
+          "y": 560
+        },
+        {
+          "x": 560,
+          "y": 80
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "BD",
+      "points": [
+        {
+          "x": 560,
+          "y": 560
+        },
+        {
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "polygon",
+      "id": "shaded",
+      "points": [
+        {
+          "x": 270,
+          "y": 390
+        },
+        {
+          "x": 320,
+          "y": 560
+        },
+        {
+          "x": 370,
+          "y": 390
+        },
+        {
+          "x": 320,
+          "y": 320
+        }
+      ],
+      "label": "shaded region",
+      "fill": "#CCCCCC"
+    },
+    {
+      "type": "label",
+      "id": "label_A",
+      "text": "A",
+      "x": 60,
+      "y": 580
+    },
+    {
+      "type": "label",
+      "id": "label_B",
+      "text": "B",
+      "x": 570,
+      "y": 580
+    },
+    {
+      "type": "label",
+      "id": "label_C",
+      "text": "C",
+      "x": 570,
+      "y": 60
+    },
+    {
+      "type": "label",
+      "id": "label_D",
+      "text": "D",
+      "x": 60,
+      "y": 60
+    },
+    {
+      "type": "label",
+      "id": "label_M",
+      "text": "M",
+      "x": 310,
+      "y": 580
+    }
+  ]
+}

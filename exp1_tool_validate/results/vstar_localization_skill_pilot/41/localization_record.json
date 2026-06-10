@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "m",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No letter 'm' is visible in the image."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

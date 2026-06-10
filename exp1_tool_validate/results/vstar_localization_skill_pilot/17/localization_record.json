@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "b",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      9
+    ],
+    "confidence": "high",
+    "reason": "The letter 'b' is clearly visible as part of the Japanese text 'ユバ' (Yuba) on the blue sign in the bottom-right tile (T9)."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The cropped image does not show a bicycle at all. The visible objects are a car, a person sitting, and part of a building structure, but no bicycle is present."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

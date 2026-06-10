@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "s",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No visible 's' character or object in any tile."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

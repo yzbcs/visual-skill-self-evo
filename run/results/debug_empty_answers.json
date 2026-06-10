@@ -1,0 +1,423 @@
+{
+  "18": [
+    {
+      "run_idx": 0,
+      "elapsed": 15.5,
+      "predicted": "",
+      "ground_truth": "C",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "C..."
+        ],
+        [
+          "CONSERVATIVE",
+          "C..."
+        ],
+        [
+          "DECOMPOSE",
+          "C..."
+        ]
+      ],
+      "aggregator_answer": "C",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 1,
+      "elapsed": 15.6,
+      "predicted": "",
+      "ground_truth": "C",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "C..."
+        ],
+        [
+          "CONSERVATIVE",
+          "C..."
+        ],
+        [
+          "DECOMPOSE",
+          "C..."
+        ]
+      ],
+      "aggregator_answer": "C",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 2,
+      "elapsed": 15.1,
+      "predicted": "",
+      "ground_truth": "C",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "CONSERVATIVE",
+          "C..."
+        ],
+        [
+          "EVIDENCE",
+          "C..."
+        ],
+        [
+          "DECOMPOSE",
+          "C..."
+        ]
+      ],
+      "aggregator_answer": "C",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    }
+  ],
+  "31": [
+    {
+      "run_idx": 0,
+      "elapsed": 23.8,
+      "predicted": "",
+      "ground_truth": "C",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "CONSERVATIVE",
+          "cannot determine..."
+        ],
+        [
+          "DECOMPOSE",
+          "C..."
+        ],
+        [
+          "EVIDENCE",
+          "C..."
+        ]
+      ],
+      "aggregator_answer": "C",
+      "aggregator_confidence": "0.67",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 1,
+      "elapsed": 48.6,
+      "predicted": "A",
+      "ground_truth": "C",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "CONSERVATIVE",
+          "cannot determine..."
+        ],
+        [
+          "EVIDENCE",
+          "B..."
+        ],
+        [
+          "DECOMPOSE",
+          "{"
+        ]
+      ],
+      "aggregator_answer": "B",
+      "aggregator_confidence": "0.85",
+      "repair": [
+        "触发修复...",
+        "修复后答案: A"
+      ],
+      "final_answer": "A",
+      "outcome": "failure",
+      "used_repair": true
+    },
+    {
+      "run_idx": 2,
+      "elapsed": 44.1,
+      "predicted": "",
+      "ground_truth": "C",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "C..."
+        ],
+        [
+          "CONSERVATIVE",
+          "cannot determine..."
+        ],
+        [
+          "DECOMPOSE",
+          "{"
+        ]
+      ],
+      "aggregator_answer": "C",
+      "aggregator_confidence": "0.85",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    }
+  ],
+  "110": [
+    {
+      "run_idx": 0,
+      "elapsed": 15.5,
+      "predicted": "",
+      "ground_truth": "D",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "D..."
+        ],
+        [
+          "CONSERVATIVE",
+          "D..."
+        ],
+        [
+          "DECOMPOSE",
+          "D..."
+        ]
+      ],
+      "aggregator_answer": "D",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 1,
+      "elapsed": 16.8,
+      "predicted": "",
+      "ground_truth": "D",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "D..."
+        ],
+        [
+          "CONSERVATIVE",
+          "D..."
+        ],
+        [
+          "DECOMPOSE",
+          "D..."
+        ]
+      ],
+      "aggregator_answer": "D",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 2,
+      "elapsed": 30.6,
+      "predicted": "",
+      "ground_truth": "D",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "D..."
+        ],
+        [
+          "DECOMPOSE",
+          "A..."
+        ],
+        [
+          "CONSERVATIVE",
+          "cannot determine..."
+        ]
+      ],
+      "aggregator_answer": "A",
+      "aggregator_confidence": "0.75",
+      "repair": [
+        "触发修复...",
+        "修复后答案: D"
+      ],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    }
+  ],
+  "130": [
+    {
+      "run_idx": 0,
+      "elapsed": 17.3,
+      "predicted": "",
+      "ground_truth": "B",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "B..."
+        ],
+        [
+          "DECOMPOSE",
+          "A..."
+        ],
+        [
+          "CONSERVATIVE",
+          "B..."
+        ]
+      ],
+      "aggregator_answer": "B",
+      "aggregator_confidence": "0.67",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 1,
+      "elapsed": 14.5,
+      "predicted": "",
+      "ground_truth": "B",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "B..."
+        ],
+        [
+          "CONSERVATIVE",
+          "B..."
+        ],
+        [
+          "DECOMPOSE",
+          "B..."
+        ]
+      ],
+      "aggregator_answer": "B",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 2,
+      "elapsed": 15.5,
+      "predicted": "",
+      "ground_truth": "B",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "B..."
+        ],
+        [
+          "DECOMPOSE",
+          "A..."
+        ],
+        [
+          "CONSERVATIVE",
+          "B..."
+        ]
+      ],
+      "aggregator_answer": "B",
+      "aggregator_confidence": "0.67",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    }
+  ],
+  "152": [
+    {
+      "run_idx": 0,
+      "elapsed": 15.7,
+      "predicted": "",
+      "ground_truth": "A",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "A..."
+        ],
+        [
+          "DECOMPOSE",
+          "A..."
+        ],
+        [
+          "CONSERVATIVE",
+          "A..."
+        ]
+      ],
+      "aggregator_answer": "A",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 1,
+      "elapsed": 14.0,
+      "predicted": "",
+      "ground_truth": "A",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "A..."
+        ],
+        [
+          "DECOMPOSE",
+          "A..."
+        ],
+        [
+          "CONSERVATIVE",
+          "A..."
+        ]
+      ],
+      "aggregator_answer": "A",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    },
+    {
+      "run_idx": 2,
+      "elapsed": 15.9,
+      "predicted": "",
+      "ground_truth": "A",
+      "correct": false,
+      "proposer_answers": [
+        [
+          "EVIDENCE",
+          "A..."
+        ],
+        [
+          "DECOMPOSE",
+          "A..."
+        ],
+        [
+          "CONSERVATIVE",
+          "A..."
+        ]
+      ],
+      "aggregator_answer": "A",
+      "aggregator_confidence": "1.00",
+      "repair": [],
+      "final_answer": "",
+      "outcome": "error",
+      "used_repair": false
+    }
+  ]
+}

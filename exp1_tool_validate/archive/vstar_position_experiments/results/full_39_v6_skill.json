@@ -1,0 +1,1615 @@
+[
+  {
+    "question_id": "4",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "pose",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "woman with yellow backpack"
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 18.9
+  },
+  {
+    "question_id": "15",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 8.3
+  },
+  {
+    "question_id": "18",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "material",
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red stool"
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 12.9
+  },
+  {
+    "question_id": "23",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "D",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a woman with pink hair"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            66,
+            83,
+            1126,
+            1125
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a handbag held by a woman"
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            1161,
+            1083,
+            1191,
+            1113
+          ]
+        }
+      }
+    ],
+    "num_calls": 4,
+    "elapsed": 28.6
+  },
+  {
+    "question_id": "25",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "bicycle parked near the people"
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 25.2
+  },
+  {
+    "question_id": "31",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red telephone booth"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red telephone"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red phone"
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red telephone booth"
+        }
+      },
+      {
+        "turn": 5,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            506,
+            621,
+            548,
+            657
+          ]
+        }
+      }
+    ],
+    "num_calls": 5,
+    "elapsed": 57.0
+  },
+  {
+    "question_id": "34",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "C",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 13.8
+  },
+  {
+    "question_id": "37",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a clock"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "crop",
+        "args": {
+          "region": [
+            506,
+            324,
+            681,
+            584
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            570,
+            492,
+            620,
+            564
+          ]
+        }
+      },
+      {
+        "turn": 4,
+        "tool": "crop",
+        "args": {
+          "region": [
+            585,
+            514,
+            607,
+            548
+          ]
+        }
+      }
+    ],
+    "num_calls": 4,
+    "elapsed": 36.5
+  },
+  {
+    "question_id": "44",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "D",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 1.1
+  },
+  {
+    "question_id": "45",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 5.6
+  },
+  {
+    "question_id": "51",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 2.5
+  },
+  {
+    "question_id": "57",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "C",
+    "baseline_correct": true,
+    "skill_pred": "D",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 1.4
+  },
+  {
+    "question_id": "58",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "qtype": "color",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a flag"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            312,
+            447,
+            689,
+            745
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 19.0
+  },
+  {
+    "question_id": "69",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "count",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "count_objects",
+        "args": {
+          "query": "the person"
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 15.8
+  },
+  {
+    "question_id": "72",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "skill_pred": "C",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a person"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "find_color_dominant",
+        "args": {
+          "region": [
+            1505,
+            1316,
+            1539,
+            1401
+          ]
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 18.0
+  },
+  {
+    "question_id": "77",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "baby carriage"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "stroller"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a small cart or carriage in the background"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 35.6
+  },
+  {
+    "question_id": "78",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 12.4
+  },
+  {
+    "question_id": "80",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a flute"
+        }
+      }
+    ],
+    "num_calls": 1,
+    "elapsed": 15.1
+  },
+  {
+    "question_id": "81",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a white umbrella with a red flag on it"
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "a red flag"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "crop",
+        "args": {
+          "region": [
+            0,
+            512,
+            54,
+            537
+          ]
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 28.7
+  },
+  {
+    "question_id": "82",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 10.3
+  },
+  {
+    "question_id": "99",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 21.4
+  },
+  {
+    "question_id": "110",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "qtype": "color",
+    "baseline_pred": "D",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [],
+    "num_calls": 0,
+    "elapsed": 3.1
+  },
+  {
+    "question_id": "120",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the person in orange",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the baby stroller",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              545,
+              806,
+              583,
+              868
+            ],
+            "name": "the baby stroller"
+          },
+          "object_b": [
+            1286,
+            789,
+            1340,
+            859
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              545,
+              806,
+              583,
+              868
+            ],
+            "name": "the baby stroller"
+          },
+          "object_b": {
+            "bbox": [
+              1286,
+              789,
+              1340,
+              859
+            ],
+            "name": "the person in orange"
+          }
+        }
+      }
+    ],
+    "num_calls": 4,
+    "elapsed": 35.3
+  },
+  {
+    "question_id": "130",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the dog",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the wristband",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              116,
+              915,
+              131,
+              939
+            ],
+            "name": "the wristband"
+          },
+          "object_b": [
+            540,
+            1197,
+            812,
+            1320
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              116,
+              915,
+              131,
+              939
+            ],
+            "name": "the wristband"
+          },
+          "object_b": {
+            "bbox": [
+              540,
+              1197,
+              812,
+              1320
+            ],
+            "name": "the dog"
+          }
+        }
+      }
+    ],
+    "num_calls": 4,
+    "elapsed": 30.7
+  },
+  {
+    "question_id": "132",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the soccer ball",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the water dispenser",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              1218,
+              854,
+              1236,
+              873
+            ],
+            "name": "the soccer ball"
+          },
+          "object_b": {
+            "bbox": [
+              304,
+              1084,
+              350,
+              1109
+            ],
+            "name": "the water dispenser"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 30.2
+  },
+  {
+    "question_id": "135",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the person in blue",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the person with white trousers",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "dimension": "horizontal",
+          "object_a": {
+            "bbox": [
+              202,
+              392,
+              236,
+              458
+            ],
+            "name": "the person in blue"
+          },
+          "object_b": {
+            "bbox": [
+              206,
+              417,
+              232,
+              452
+            ],
+            "name": "the person with white trousers"
+          }
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 24.4
+  },
+  {
+    "question_id": "138",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the dog",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the bicycle",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              772,
+              957,
+              825,
+              1037
+            ],
+            "name": "the dog"
+          },
+          "object_b": {
+            "bbox": [
+              217,
+              718,
+              279,
+              781
+            ],
+            "name": "the bicycle"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 34.5
+  },
+  {
+    "question_id": "149",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the motorcycle",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the yellow trash can",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              478,
+              1069,
+              564,
+              1148
+            ],
+            "name": "the motorcycle"
+          },
+          "object_b": {
+            "bbox": [
+              977,
+              1074,
+              1023,
+              1182
+            ],
+            "name": "the yellow trash can"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 31.0
+  },
+  {
+    "question_id": "151",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the red chair",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the road",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              1217,
+              879,
+              1243,
+              918
+            ],
+            "name": "the red chair"
+          },
+          "object_b": {
+            "bbox": [
+              319,
+              818,
+              2043,
+              1360
+            ],
+            "name": "the road"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 31.9
+  },
+  {
+    "question_id": "152",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the faucet",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the bowl",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              666,
+              593,
+              756,
+              637
+            ],
+            "name": "the bowl"
+          },
+          "object_b": {
+            "bbox": [
+              1040,
+              1042,
+              1077,
+              1085
+            ],
+            "name": "the faucet"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 26.8
+  },
+  {
+    "question_id": "153",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the white truck",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the red truck",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              778,
+              318,
+              825,
+              334
+            ],
+            "name": "the white truck"
+          },
+          "object_b": {
+            "bbox": [
+              683,
+              260,
+              713,
+              292
+            ],
+            "label": "the red truck"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 23.3
+  },
+  {
+    "question_id": "154",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the telephone booth",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the pillar box",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              553,
+              1059,
+              581,
+              1107
+            ],
+            "name": "the pillar box"
+          },
+          "object_b": {
+            "bbox": [
+              481,
+              936,
+              525,
+              1027
+            ],
+            "name": "the telephone booth"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 30.8
+  },
+  {
+    "question_id": "156",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the baby carriage",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the cone",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              375,
+              1085,
+              1650,
+              1313
+            ],
+            "name": "the baby carriage"
+          },
+          "object_b": {
+            "bbox": [
+              281,
+              1080,
+              295,
+              1100
+            ],
+            "name": "the cone"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 32.3
+  },
+  {
+    "question_id": "159",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the motorcycle",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              1205,
+              1288,
+              1234,
+              1326
+            ],
+            "label": "the motorcycle"
+          },
+          "object_b": {
+            "bbox": [
+              879,
+              629,
+              907,
+              648
+            ],
+            "label": "the street"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 2,
+    "elapsed": 17.8
+  },
+  {
+    "question_id": "168",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "HURT",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the dog",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the bicycle",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              252,
+              1171,
+              295,
+              1226
+            ],
+            "name": "the dog"
+          },
+          "object_b": [
+            661,
+            1106,
+            717,
+            1185
+          ],
+          "dimension": "horizontal"
+        }
+      },
+      {
+        "turn": 3,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              252,
+              1171,
+              295,
+              1226
+            ],
+            "name": "the dog"
+          },
+          "object_b": {
+            "bbox": [
+              661,
+              1106,
+              717,
+              1185
+            ],
+            "name": "the bicycle"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 4,
+    "elapsed": 33.1
+  },
+  {
+    "question_id": "178",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "B",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the cyclist",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the baby carriage",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              1788,
+              629,
+              1836,
+              736
+            ],
+            "name": "the cyclist"
+          },
+          "object_b": {
+            "bbox": [
+              1047,
+              663,
+              1158,
+              704
+            ],
+            "label": "the baby carriage",
+            "confidence": 0.305
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 30.5
+  },
+  {
+    "question_id": "179",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": true,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "BOTH_OK",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the cyclist",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the bucket",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              21,
+              695,
+              634,
+              1112
+            ],
+            "name": "the cyclist"
+          },
+          "object_b": {
+            "bbox": [
+              1461,
+              693,
+              1499,
+              740
+            ],
+            "name": "the bucket"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 29.8
+  },
+  {
+    "question_id": "184",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "qtype": "position",
+    "baseline_pred": "B",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": true,
+    "status": "HELPED",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the scooter",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the cyclist",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              1687,
+              355,
+              1743,
+              517
+            ],
+            "name": "the scooter"
+          },
+          "object_b": {
+            "bbox": [
+              1635,
+              365,
+              1681,
+              522
+            ],
+            "name": "the cyclist"
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 29.4
+  },
+  {
+    "question_id": "189",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "qtype": "position",
+    "baseline_pred": "A",
+    "baseline_correct": false,
+    "skill_pred": "A",
+    "skill_correct": false,
+    "status": "BOTH_WRONG",
+    "tool_calls": [
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the red suitcase",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 1,
+        "tool": "detect_objects",
+        "args": {
+          "query": "the red stool",
+          "box_threshold": 0.2,
+          "text_threshold": 0.15
+        }
+      },
+      {
+        "turn": 2,
+        "tool": "compare_positions",
+        "args": {
+          "object_a": {
+            "bbox": [
+              1061,
+              908,
+              1096,
+              978
+            ],
+            "name": "the red stool"
+          },
+          "object_b": {
+            "bbox": [
+              571,
+              834,
+              593,
+              858
+            ],
+            "label": "the red suitcase",
+            "confidence": 0.392
+          },
+          "dimension": "horizontal"
+        }
+      }
+    ],
+    "num_calls": 3,
+    "elapsed": 30.8
+  }
+]

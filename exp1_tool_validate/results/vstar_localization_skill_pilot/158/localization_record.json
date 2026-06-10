@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "pillar box on the left or right side",
+    "secondary": "man with the cane?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      9
+    ],
+    "confidence": "high",
+    "reason": "Tile T9 contains a red pillar box (mailbox) on the right side of the street, near the man with the cane who is also in T9. The pillar box is clearly visible on the right side of the image, matching the description 'pillar box on the right side'."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The pillar box (red postbox) is clearly visible on the right side of the man with the cane. The man is standing near the white car, and the red pillar box is positioned further to the right in the image, behind some pedestrians."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

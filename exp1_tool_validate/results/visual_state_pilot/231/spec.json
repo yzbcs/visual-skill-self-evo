@@ -1,0 +1,140 @@
+{
+  "title": "Paper Folding Angle Relationship",
+  "primitives": [
+    {
+      "type": "line",
+      "id": "strip1",
+      "points": [
+        {
+          "x": 50,
+          "y": 700
+        },
+        {
+          "x": 180,
+          "y": 100
+        }
+      ],
+      "label": "initial strip"
+    },
+    {
+      "type": "line",
+      "id": "horizontal1",
+      "points": [
+        {
+          "x": 90,
+          "y": 300
+        },
+        {
+          "x": 140,
+          "y": 300
+        }
+      ],
+      "label": "horizontal reference"
+    },
+    {
+      "type": "line",
+      "id": "fold1",
+      "points": [
+        {
+          "x": 250,
+          "y": 200
+        },
+        {
+          "x": 300,
+          "y": 400
+        }
+      ],
+      "label": "first fold left"
+    },
+    {
+      "type": "line",
+      "id": "fold2",
+      "points": [
+        {
+          "x": 300,
+          "y": 200
+        },
+        {
+          "x": 250,
+          "y": 400
+        }
+      ],
+      "label": "first fold right"
+    },
+    {
+      "type": "line",
+      "id": "strip2",
+      "points": [
+        {
+          "x": 400,
+          "y": 400
+        },
+        {
+          "x": 500,
+          "y": 200
+        }
+      ],
+      "label": "second strip position"
+    },
+    {
+      "type": "line",
+      "id": "strip3",
+      "points": [
+        {
+          "x": 550,
+          "y": 300
+        },
+        {
+          "x": 650,
+          "y": 150
+        }
+      ],
+      "label": "third strip position"
+    },
+    {
+      "type": "polygon",
+      "id": "vertex",
+      "points": [
+        {
+          "x": 600,
+          "y": 200
+        },
+        {
+          "x": 620,
+          "y": 180
+        },
+        {
+          "x": 580,
+          "y": 180
+        }
+      ],
+      "label": "vertex angle",
+      "fill": "#808080"
+    },
+    {
+      "type": "label",
+      "id": "beta_label",
+      "text": "β",
+      "x": 600,
+      "y": 320
+    },
+    {
+      "type": "arrow",
+      "id": "arrow1",
+      "from_id": "strip1",
+      "to_id": "fold1"
+    },
+    {
+      "type": "arrow",
+      "id": "arrow2",
+      "from_id": "fold1",
+      "to_id": "strip2"
+    },
+    {
+      "type": "arrow",
+      "id": "arrow3",
+      "from_id": "strip2",
+      "to_id": "strip3"
+    }
+  ]
+}

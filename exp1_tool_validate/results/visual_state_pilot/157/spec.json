@@ -1,0 +1,355 @@
+{
+  "title": "Paper folding and stamping problem",
+  "primitives": [
+    {
+      "type": "box",
+      "id": "original_box",
+      "x": 340,
+      "y": 150,
+      "w": 120,
+      "h": 120
+    },
+    {
+      "type": "line",
+      "id": "fold_line",
+      "points": [
+        {
+          "x": 400,
+          "y": 150
+        },
+        {
+          "x": 400,
+          "y": 270
+        }
+      ],
+      "style": "dashed"
+    },
+    {
+      "type": "point",
+      "id": "hole1",
+      "x": 360,
+      "y": 180,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "hole2",
+      "x": 360,
+      "y": 240,
+      "label": "black_square"
+    },
+    {
+      "type": "arrow",
+      "id": "fold_arrow",
+      "from_id": "original_box",
+      "to_id": "unfolded_box",
+      "label": "fold"
+    },
+    {
+      "type": "box",
+      "id": "unfolded_box",
+      "x": 490,
+      "y": 150,
+      "w": 60,
+      "h": 120
+    },
+    {
+      "type": "point",
+      "id": "unfolded_hole1",
+      "x": 510,
+      "y": 180,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "unfolded_hole2",
+      "x": 510,
+      "y": 240,
+      "label": "black_square"
+    },
+    {
+      "type": "relation",
+      "id": "reflection_relation",
+      "subject": "hole1",
+      "relation": "reflects_across",
+      "object": "hole1_reflected"
+    },
+    {
+      "type": "point",
+      "id": "hole1_reflected",
+      "x": 440,
+      "y": 180,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "hole2_reflected",
+      "x": 440,
+      "y": 240,
+      "label": "black_square"
+    },
+    {
+      "type": "box",
+      "id": "options_container",
+      "x": 50,
+      "y": 650,
+      "w": 700,
+      "h": 200
+    },
+    {
+      "type": "box",
+      "id": "option_a",
+      "x": 60,
+      "y": 670,
+      "w": 120,
+      "h": 160
+    },
+    {
+      "type": "box",
+      "id": "option_b",
+      "x": 200,
+      "y": 670,
+      "w": 120,
+      "h": 160
+    },
+    {
+      "type": "box",
+      "id": "option_c",
+      "x": 340,
+      "y": 670,
+      "w": 120,
+      "h": 160
+    },
+    {
+      "type": "box",
+      "id": "option_d",
+      "x": 480,
+      "y": 670,
+      "w": 120,
+      "h": 160
+    },
+    {
+      "type": "box",
+      "id": "option_e",
+      "x": 620,
+      "y": 670,
+      "w": 120,
+      "h": 160
+    },
+    {
+      "type": "line",
+      "id": "option_a_fold_line",
+      "points": [
+        {
+          "x": 120,
+          "y": 670
+        },
+        {
+          "x": 120,
+          "y": 830
+        }
+      ],
+      "style": "dashed"
+    },
+    {
+      "type": "line",
+      "id": "option_b_fold_line",
+      "points": [
+        {
+          "x": 260,
+          "y": 670
+        },
+        {
+          "x": 260,
+          "y": 830
+        }
+      ],
+      "style": "dashed"
+    },
+    {
+      "type": "line",
+      "id": "option_c_fold_line",
+      "points": [
+        {
+          "x": 400,
+          "y": 670
+        },
+        {
+          "x": 400,
+          "y": 830
+        }
+      ],
+      "style": "dashed"
+    },
+    {
+      "type": "line",
+      "id": "option_d_fold_line",
+      "points": [
+        {
+          "x": 540,
+          "y": 670
+        },
+        {
+          "x": 540,
+          "y": 830
+        }
+      ],
+      "style": "dashed"
+    },
+    {
+      "type": "line",
+      "id": "option_e_fold_line",
+      "points": [
+        {
+          "x": 680,
+          "y": 670
+        },
+        {
+          "x": 680,
+          "y": 830
+        }
+      ],
+      "style": "dashed"
+    },
+    {
+      "type": "point",
+      "id": "option_a_hole1",
+      "x": 80,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_a_hole2",
+      "x": 80,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_a_hole3",
+      "x": 140,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_a_hole4",
+      "x": 140,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_b_hole1",
+      "x": 220,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_b_hole2",
+      "x": 220,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_b_hole3",
+      "x": 280,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_b_hole4",
+      "x": 280,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_c_hole1",
+      "x": 380,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_c_hole2",
+      "x": 380,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_c_hole3",
+      "x": 440,
+      "y": 710,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_c_hole4",
+      "x": 440,
+      "y": 800,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_d_hole1",
+      "x": 520,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_d_hole2",
+      "x": 520,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_d_hole3",
+      "x": 580,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_d_hole4",
+      "x": 580,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_e_hole1",
+      "x": 660,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_e_hole2",
+      "x": 660,
+      "y": 800,
+      "label": "black_square"
+    },
+    {
+      "type": "point",
+      "id": "option_e_hole3",
+      "x": 720,
+      "y": 710,
+      "label": "black_circle"
+    },
+    {
+      "type": "point",
+      "id": "option_e_hole4",
+      "x": 720,
+      "y": 800,
+      "label": "black_square"
+    }
+  ]
+}

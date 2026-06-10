@@ -1,0 +1,52 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.9066666666666667,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "plan_template:plan_seed_6b2400e6",
+    "name": "Unnamed Skill",
+    "task_family": "direct_attributes",
+    "trigger": "",
+    "trigger_signature": {
+      "task_family": "direct_attributes",
+      "domain": "visual_reasoning",
+      "memory_type": "plan_seed",
+      "operation_family": [
+        "identify",
+        "match"
+      ],
+      "visual_features": []
+    },
+    "plan_outline": [],
+    "required_checks": [],
+    "anti_goals": [
+      "The model misidentified the primary object (a red telephone) and incorrectly assigned its color to a different hue. The model observed a red telephone but failed to match it to any option, then defaulted to speculative reasoning (e.g., 'red may be mistaken for orange in low resolution') or external knowledge (e.g., 'Israel used green phones'), leading to selection of A (green) instead of correctly identifying that the object is red — yet the ground truth is C (orange), suggesting the model may have misperceived red as orange due to lighting, compression, or color blending. This indicates a failure in precise color perception under ambiguous visual conditions."
+    ],
+    "support_count": 1,
+    "success_rate": 0.0,
+    "source_case_ids": [
+      "debug_q31_run1"
+    ],
+    "tags": [
+      "direct_attributes"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "find_color_dominant",
+        "enhance"
+      ],
+      "when_to_use": "When an object's color is ambiguous or appears inconsistent with expected categories (e.g., red phone not matching any option)",
+      "how_to_use": [
+        "Use detect_objects to locate the telephone and isolate its bounding box",
+        "Apply find_color_dominant on the isolated region to get the most representative color value (RGB/HEX)",
+        "Enhance the image contrast to reduce lighting/blur artifacts that may distort perceived hue"
+      ]
+    }
+  }
+]

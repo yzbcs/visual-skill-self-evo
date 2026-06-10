@@ -1,0 +1,47 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.9499999999999998,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "repair_operator_423c34ac",
+    "name": "Unnamed Repair",
+    "trigger": "",
+    "failure_pattern": "All proposers and the aggregator incorrectly identified the baby carriage's color as red (A), while the correct answer is green (C). This indicates a consistent visual misidentification—likely due to low image resolution, lighting conditions, or color similarity between red and green in the scene.",
+    "action_rule": "",
+    "verification": "",
+    "domain": "visual_reasoning",
+    "memory_type": "repair_operator",
+    "source_patches": [
+      "q77_r1"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "find_color_dominant",
+        "enhance"
+      ],
+      "when_to_use": "When color identification of an object is ambiguous or conflicting across multiple agents",
+      "how_to_use": [
+        "Call detect_objects to isolate the baby carriage in the image",
+        "Use find_color_dominant on the detected region to get the most representative color",
+        "Apply enhance to improve contrast if the image is blurry or low-light"
+      ]
+    },
+    "failure_signature": "perception_error",
+    "applicable_scope": "general",
+    "trigger_conditions": [],
+    "repair_actions": [],
+    "patch_rules": [],
+    "must_preserve": [],
+    "forbidden_patterns": [],
+    "verification_steps": [],
+    "rollback_advice": "",
+    "support_count": 0,
+    "success_rate": 0.0
+  }
+]

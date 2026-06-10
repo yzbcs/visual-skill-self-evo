@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "umbrella on the left or right side",
+    "secondary": "traffic light?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      9
+    ],
+    "confidence": "high",
+    "reason": "Tile T9 contains a black umbrella held by a person on the right side of the image, matching the description of 'umbrella on the left or right side'. The traffic light is also visible in T9, near the umbrella."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The umbrella is clearly visible in the image, and the traffic light is also present on the left side. By comparing their positions, the umbrella is to the right of the traffic light."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

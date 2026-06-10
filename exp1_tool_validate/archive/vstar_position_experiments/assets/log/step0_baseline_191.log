@@ -1,0 +1,207 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+============================================================
+VStarBench 191 题 Baseline (model=qwen3-vl-flash)
+============================================================
+Total: 191 questions
+Model: qwen3-vl-flash
+
+[  1/191] ID=  0 [direct_attributes   ] GT=A pred=A(O)  1.9s
+[  2/191] ID=  1 [direct_attributes   ] GT=C pred=C(O)  1.7s
+[  3/191] ID=  2 [direct_attributes   ] GT=A pred=A(O)  2.0s
+[  4/191] ID=  3 [direct_attributes   ] GT=B pred=B(O)  2.6s
+[  5/191] ID=  4 [direct_attributes   ] GT=C pred=A(X)  2.1s
+[  6/191] ID=  5 [direct_attributes   ] GT=D pred=D(O)  1.6s
+[  7/191] ID=  6 [direct_attributes   ] GT=B pred=B(O)  1.5s
+[  8/191] ID=  7 [direct_attributes   ] GT=A pred=A(O)  1.6s
+[  9/191] ID=  8 [direct_attributes   ] GT=B pred=B(O)  1.6s
+[ 10/191] ID=  9 [direct_attributes   ] GT=D pred=D(O)  1.6s
+[ 11/191] ID= 10 [direct_attributes   ] GT=C pred=C(O)  2.0s
+[ 12/191] ID= 11 [direct_attributes   ] GT=B pred=B(O)  1.3s
+[ 13/191] ID= 12 [direct_attributes   ] GT=C pred=C(O)  2.2s
+[ 14/191] ID= 13 [direct_attributes   ] GT=A pred=A(O)  1.8s
+[ 15/191] ID= 14 [direct_attributes   ] GT=B pred=B(O)  2.2s
+[ 16/191] ID= 15 [direct_attributes   ] GT=D pred=C(X)  2.0s
+[ 17/191] ID= 16 [direct_attributes   ] GT=B pred=B(O)  1.8s
+[ 18/191] ID= 17 [direct_attributes   ] GT=D pred=D(O)  1.4s
+[ 19/191] ID= 18 [direct_attributes   ] GT=C pred=C(O)  1.3s
+[ 20/191] ID= 19 [direct_attributes   ] GT=A pred=A(O)  1.2s
+[ 21/191] ID= 20 [direct_attributes   ] GT=C pred=C(O)  1.7s
+[ 22/191] ID= 21 [direct_attributes   ] GT=A pred=A(O)  2.1s
+[ 23/191] ID= 22 [direct_attributes   ] GT=C pred=C(O)  1.9s
+[ 24/191] ID= 23 [direct_attributes   ] GT=B pred=A(X)  3.2s
+[ 25/191] ID= 24 [direct_attributes   ] GT=B pred=C(X)  1.2s
+[ 26/191] ID= 25 [direct_attributes   ] GT=D pred=A(X)  2.5s
+[ 27/191] ID= 26 [direct_attributes   ] GT=B pred=B(O)  1.3s
+[ 28/191] ID= 27 [direct_attributes   ] GT=B pred=B(O)  1.7s
+[ 29/191] ID= 28 [direct_attributes   ] GT=C pred=C(O)  3.0s
+[ 30/191] ID= 29 [direct_attributes   ] GT=B pred=B(O)  2.0s
+[ 31/191] ID= 30 [direct_attributes   ] GT=A pred=A(O)  1.7s
+[ 32/191] ID= 31 [direct_attributes   ] GT=C pred=A(X)  2.7s
+[ 33/191] ID= 32 [direct_attributes   ] GT=B pred=B(O)  2.3s
+[ 34/191] ID= 33 [direct_attributes   ] GT=C pred=C(O)  1.3s
+[ 35/191] ID= 34 [direct_attributes   ] GT=A pred=C(X)  1.9s
+[ 36/191] ID= 35 [direct_attributes   ] GT=C pred=C(O)  1.7s
+[ 37/191] ID= 36 [direct_attributes   ] GT=D pred=D(O)  2.4s
+[ 38/191] ID= 37 [direct_attributes   ] GT=C pred=A(X)  3.4s
+[ 39/191] ID= 38 [direct_attributes   ] GT=B pred=B(O)  2.0s
+[ 40/191] ID= 39 [direct_attributes   ] GT=C pred=C(O)  1.9s
+[ 41/191] ID= 40 [direct_attributes   ] GT=B pred=B(O)  2.2s
+[ 42/191] ID= 41 [direct_attributes   ] GT=C pred=C(O)  1.4s
+[ 43/191] ID= 42 [direct_attributes   ] GT=A pred=A(O)  1.5s
+[ 44/191] ID= 43 [direct_attributes   ] GT=B pred=B(O)  2.4s
+[ 45/191] ID= 44 [direct_attributes   ] GT=D pred=A(X)  2.8s
+[ 46/191] ID= 45 [direct_attributes   ] GT=D pred=B(X)  1.4s
+[ 47/191] ID= 46 [direct_attributes   ] GT=A pred=A(O)  2.0s
+[ 48/191] ID= 47 [direct_attributes   ] GT=A pred=A(O)  1.4s
+[ 49/191] ID= 48 [direct_attributes   ] GT=B pred=B(O)  1.6s
+[ 50/191] ID= 49 [direct_attributes   ] GT=C pred=A(X)  3.1s
+[ 51/191] ID= 50 [direct_attributes   ] GT=A pred=A(O)  1.4s
+[ 52/191] ID= 51 [direct_attributes   ] GT=A pred=A(O)  2.7s
+[ 53/191] ID= 52 [direct_attributes   ] GT=A pred=A(O)  1.2s
+[ 54/191] ID= 53 [direct_attributes   ] GT=C pred=C(O)  1.7s
+[ 55/191] ID= 54 [direct_attributes   ] GT=A pred=A(O)  1.7s
+[ 56/191] ID= 55 [direct_attributes   ] GT=D pred=D(O)  1.4s
+[ 57/191] ID= 56 [direct_attributes   ] GT=A pred=A(O)  1.7s
+[ 58/191] ID= 57 [direct_attributes   ] GT=C pred=C(O)  1.8s
+[ 59/191] ID= 58 [direct_attributes   ] GT=B pred=B(O)  2.2s
+[ 60/191] ID= 59 [direct_attributes   ] GT=A pred=A(O)  3.6s
+[ 61/191] ID= 60 [direct_attributes   ] GT=D pred=D(O)  1.3s
+[ 62/191] ID= 61 [direct_attributes   ] GT=A pred=A(O)  1.8s
+[ 63/191] ID= 62 [direct_attributes   ] GT=D pred=D(O)  2.3s
+[ 64/191] ID= 63 [direct_attributes   ] GT=D pred=D(O)  1.6s
+[ 65/191] ID= 64 [direct_attributes   ] GT=A pred=A(O)  1.1s
+[ 66/191] ID= 65 [direct_attributes   ] GT=A pred=A(O)  1.8s
+[ 67/191] ID= 66 [direct_attributes   ] GT=B pred=B(O)  1.9s
+[ 68/191] ID= 67 [direct_attributes   ] GT=B pred=B(O)  1.7s
+[ 69/191] ID= 68 [direct_attributes   ] GT=A pred=A(O)  1.6s
+[ 70/191] ID= 69 [direct_attributes   ] GT=C pred=A(X)  2.2s
+[ 71/191] ID= 70 [direct_attributes   ] GT=B pred=B(O)  2.1s
+[ 72/191] ID= 71 [direct_attributes   ] GT=B pred=B(O)  1.4s
+[ 73/191] ID= 72 [direct_attributes   ] GT=C pred=D(X)  2.6s
+[ 74/191] ID= 73 [direct_attributes   ] GT=B pred=B(O)  1.3s
+[ 75/191] ID= 74 [direct_attributes   ] GT=A pred=A(O)  2.2s
+[ 76/191] ID= 75 [direct_attributes   ] GT=A pred=A(O)  4.4s
+[ 77/191] ID= 76 [direct_attributes   ] GT=D pred=D(O)  1.8s
+[ 78/191] ID= 77 [direct_attributes   ] GT=C pred=A(X)  1.4s
+[ 79/191] ID= 78 [direct_attributes   ] GT=C pred=D(X)  1.3s
+[ 80/191] ID= 79 [direct_attributes   ] GT=B pred=B(O)  1.6s
+[ 81/191] ID= 80 [direct_attributes   ] GT=A pred=A(O)  3.6s
+[ 82/191] ID= 81 [direct_attributes   ] GT=A pred=A(O)  2.7s
+[ 83/191] ID= 82 [direct_attributes   ] GT=D pred=D(O)  2.0s
+[ 84/191] ID= 83 [direct_attributes   ] GT=D pred=D(O)  1.5s
+[ 85/191] ID= 84 [direct_attributes   ] GT=A pred=A(O)  1.4s
+[ 86/191] ID= 85 [direct_attributes   ] GT=D pred=D(O)  2.4s
+[ 87/191] ID= 86 [direct_attributes   ] GT=A pred=D(X)  1.3s
+[ 88/191] ID= 87 [direct_attributes   ] GT=B pred=B(O)  1.5s
+[ 89/191] ID= 88 [direct_attributes   ] GT=C pred=C(O)  1.5s
+[ 90/191] ID= 89 [direct_attributes   ] GT=D pred=D(O)  1.5s
+[ 91/191] ID= 90 [direct_attributes   ] GT=C pred=C(O)  1.6s
+[ 92/191] ID= 91 [direct_attributes   ] GT=B pred=B(O)  2.2s
+[ 93/191] ID= 92 [direct_attributes   ] GT=D pred=D(O)  1.3s
+[ 94/191] ID= 93 [direct_attributes   ] GT=A pred=A(O)  1.4s
+[ 95/191] ID= 94 [direct_attributes   ] GT=A pred=A(O)  1.5s
+[ 96/191] ID= 95 [direct_attributes   ] GT=A pred=A(O)  1.4s
+[ 97/191] ID= 96 [direct_attributes   ] GT=C pred=C(O)  1.6s
+[ 98/191] ID= 97 [direct_attributes   ] GT=B pred=B(O)  1.8s
+[ 99/191] ID= 98 [direct_attributes   ] GT=B pred=B(O)  1.9s
+[100/191] ID= 99 [direct_attributes   ] GT=D pred=A(X)  3.2s
+[101/191] ID=100 [direct_attributes   ] GT=C pred=C(O)  2.3s
+[102/191] ID=101 [direct_attributes   ] GT=B pred=B(O)  2.5s
+[103/191] ID=102 [direct_attributes   ] GT=C pred=C(O)  1.8s
+[104/191] ID=103 [direct_attributes   ] GT=B pred=B(O)  2.1s
+[105/191] ID=104 [direct_attributes   ] GT=B pred=B(O)  4.0s
+[106/191] ID=105 [direct_attributes   ] GT=D pred=D(O)  1.3s
+[107/191] ID=106 [direct_attributes   ] GT=A pred=A(O)  1.5s
+[108/191] ID=107 [direct_attributes   ] GT=A pred=A(O)  1.2s
+[109/191] ID=108 [direct_attributes   ] GT=D pred=D(O)  1.9s
+[110/191] ID=109 [direct_attributes   ] GT=A pred=A(O)  1.4s
+[111/191] ID=110 [direct_attributes   ] GT=D pred=D(O)  1.9s
+[112/191] ID=111 [direct_attributes   ] GT=B pred=B(O)  1.4s
+[113/191] ID=112 [direct_attributes   ] GT=D pred=D(O)  1.5s
+[114/191] ID=113 [direct_attributes   ] GT=A pred=A(O)  1.6s
+[115/191] ID=114 [direct_attributes   ] GT=C pred=C(O)  2.3s
+[116/191] ID=115 [relative_position   ] GT=A pred=A(O)  1.4s
+[117/191] ID=116 [relative_position   ] GT=A pred=B(X)  1.6s
+[118/191] ID=117 [relative_position   ] GT=A pred=A(O)  1.5s
+[119/191] ID=118 [relative_position   ] GT=A pred=A(O)  1.6s
+[120/191] ID=119 [relative_position   ] GT=A pred=A(O)  1.7s
+[121/191] ID=120 [relative_position   ] GT=B pred=B(O)  2.5s
+[122/191] ID=121 [relative_position   ] GT=A pred=A(O)  1.6s
+[123/191] ID=122 [relative_position   ] GT=B pred=B(O)  1.8s
+[124/191] ID=123 [relative_position   ] GT=B pred=B(O)  2.0s
+[125/191] ID=124 [relative_position   ] GT=A pred=A(O)  1.8s
+[126/191] ID=125 [relative_position   ] GT=B pred=B(O)  1.5s
+[127/191] ID=126 [relative_position   ] GT=A pred=B(X)  1.7s
+[128/191] ID=127 [relative_position   ] GT=A pred=A(O)  2.0s
+[129/191] ID=128 [relative_position   ] GT=B pred=B(O)  1.4s
+[130/191] ID=129 [relative_position   ] GT=B pred=B(O)  1.8s
+[131/191] ID=130 [relative_position   ] GT=B pred=B(O)  1.2s
+[132/191] ID=131 [relative_position   ] GT=B pred=B(O)  1.4s
+[133/191] ID=132 [relative_position   ] GT=B pred=A(X)  3.1s
+[134/191] ID=133 [relative_position   ] GT=B pred=A(X)  1.7s
+[135/191] ID=134 [relative_position   ] GT=B pred=B(O)  2.1s
+[136/191] ID=135 [relative_position   ] GT=B pred=A(X)  3.3s
+[137/191] ID=136 [relative_position   ] GT=B pred=B(O)  1.9s
+[138/191] ID=137 [relative_position   ] GT=A pred=A(O)  1.6s
+[139/191] ID=138 [relative_position   ] GT=A pred=A(O)  2.0s
+[140/191] ID=139 [relative_position   ] GT=A pred=A(O)  1.9s
+[141/191] ID=140 [relative_position   ] GT=A pred=B(X)  2.0s
+[142/191] ID=141 [relative_position   ] GT=A pred=A(O)  1.4s
+[143/191] ID=142 [relative_position   ] GT=B pred=B(O)  1.5s
+[144/191] ID=143 [relative_position   ] GT=A pred=A(O)  1.4s
+[145/191] ID=144 [relative_position   ] GT=B pred=B(O)  1.8s
+[146/191] ID=145 [relative_position   ] GT=A pred=A(O)  1.6s
+[147/191] ID=146 [relative_position   ] GT=B pred=B(O)  1.4s
+[148/191] ID=147 [relative_position   ] GT=B pred=B(O)  1.8s
+[149/191] ID=148 [relative_position   ] GT=B pred=B(O)  1.9s
+[150/191] ID=149 [relative_position   ] GT=B pred=B(O)  2.4s
+[151/191] ID=150 [relative_position   ] GT=B pred=B(O)  2.3s
+[152/191] ID=151 [relative_position   ] GT=B pred=A(X)  1.7s
+[153/191] ID=152 [relative_position   ] GT=A pred=A(O)  2.0s
+[154/191] ID=153 [relative_position   ] GT=B pred=A(X)  2.0s
+[155/191] ID=154 [relative_position   ] GT=A pred=B(X)  2.0s
+[156/191] ID=155 [relative_position   ] GT=A pred=A(O)  2.1s
+[157/191] ID=156 [relative_position   ] GT=A pred=B(X)  1.8s
+[158/191] ID=157 [relative_position   ] GT=B pred=B(O)  1.4s
+[159/191] ID=158 [relative_position   ] GT=B pred=B(O)  1.6s
+[160/191] ID=159 [relative_position   ] GT=A pred=B(X)  1.8s
+[161/191] ID=160 [relative_position   ] GT=A pred=A(O)  1.4s
+[162/191] ID=161 [relative_position   ] GT=A pred=B(X)  1.3s
+[163/191] ID=162 [relative_position   ] GT=B pred=A(X)  2.1s
+[164/191] ID=163 [relative_position   ] GT=B pred=B(O)  1.9s
+[165/191] ID=164 [relative_position   ] GT=A pred=A(O)  1.7s
+[166/191] ID=165 [relative_position   ] GT=B pred=B(O)  1.3s
+[167/191] ID=166 [relative_position   ] GT=B pred=B(O)  1.9s
+[168/191] ID=167 [relative_position   ] GT=B pred=B(O)  2.0s
+[169/191] ID=168 [relative_position   ] GT=B pred=B(O)  1.4s
+[170/191] ID=169 [relative_position   ] GT=A pred=A(O)  1.3s
+[171/191] ID=170 [relative_position   ] GT=A pred=A(O)  2.1s
+[172/191] ID=171 [relative_position   ] GT=B pred=B(O)  1.9s
+[173/191] ID=172 [relative_position   ] GT=A pred=A(O)  2.2s
+[174/191] ID=173 [relative_position   ] GT=B pred=B(O)  1.7s
+[175/191] ID=174 [relative_position   ] GT=B pred=B(O)  1.8s
+[176/191] ID=175 [relative_position   ] GT=B pred=B(O)  2.7s
+[177/191] ID=176 [relative_position   ] GT=B pred=B(O)  1.5s
+[178/191] ID=177 [relative_position   ] GT=B pred=B(O)  1.8s
+[179/191] ID=178 [relative_position   ] GT=B pred=A(X)  1.5s
+[180/191] ID=179 [relative_position   ] GT=A pred=A(O)  1.7s
+[181/191] ID=180 [relative_position   ] GT=A pred=B(X)  1.5s
+[182/191] ID=181 [relative_position   ] GT=A pred=A(O)  1.6s
+[183/191] ID=182 [relative_position   ] GT=A pred=A(O)  2.0s
+[184/191] ID=183 [relative_position   ] GT=A pred=A(O)  1.5s
+[185/191] ID=184 [relative_position   ] GT=A pred=B(X)  1.6s
+[186/191] ID=185 [relative_position   ] GT=A pred=B(X)  1.8s
+[187/191] ID=186 [relative_position   ] GT=B pred=B(O)  1.3s
+[188/191] ID=187 [relative_position   ] GT=A pred=A(O)  2.0s
+[189/191] ID=188 [relative_position   ] GT=A pred=B(X)  2.2s
+[190/191] ID=189 [relative_position   ] GT=B pred=A(X)  2.7s
+[191/191] ID=190 [relative_position   ] GT=A pred=A(O)  1.3s
+
+============================================================
+BASELINE RESULT: 155/191 = 81.2%
+============================================================
+  [direct_attributes] 98/115 = 85.2%
+  [relative_position] 57/76 = 75.0%
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/baseline_191.json

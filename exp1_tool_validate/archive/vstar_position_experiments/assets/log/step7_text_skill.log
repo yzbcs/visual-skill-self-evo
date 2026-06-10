@@ -1,0 +1,59 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+============================================================
+Exp1 Step7: 纯文字技能（无工具）
+============================================================
+Total: 39 questions
+Extracted 39 records, dataset freed
+Model: qwen3-vl-flash
+
+ID=  4 [direct_attributes   ] GT=C base=A(X) text_skill=A(X) tool_skill=A(X) BOTH_WRONG  2.8s
+ID= 15 [direct_attributes   ] GT=D base=C(X) text_skill=A(X) tool_skill=A(X) BOTH_WRONG  4.0s
+ID= 18 [direct_attributes   ] GT=C base=C(O) text_skill=A(X) tool_skill=A(X) HURT  3.4s
+ID= 23 [direct_attributes   ] GT=B base=A(X) text_skill=我(X) tool_skill=D(X) BOTH_WRONG  4.3s
+ID= 25 [direct_attributes   ] GT=D base=A(X) text_skill=A(X) tool_skill=A(X) BOTH_WRONG  2.9s
+ID= 31 [direct_attributes   ] GT=C base=A(X) text_skill=A(X) tool_skill=A(X) BOTH_WRONG  4.5s
+ID= 34 [direct_attributes   ] GT=A base=C(X) text_skill=C(X) tool_skill=A(O) BOTH_WRONG  1.7s
+ID= 37 [direct_attributes   ] GT=C base=A(X) text_skill=我(X) tool_skill=A(X) BOTH_WRONG  3.6s
+ID= 44 [direct_attributes   ] GT=D base=A(X) text_skill=A(X) tool_skill=D(O) BOTH_WRONG  3.6s
+ID= 45 [direct_attributes   ] GT=D base=B(X) text_skill=B(X) tool_skill=A(X) BOTH_WRONG  3.2s
+ID= 51 [direct_attributes   ] GT=A base=A(O) text_skill=A(O) tool_skill=A(O) BOTH_OK  3.7s
+ID= 57 [direct_attributes   ] GT=C base=C(O) text_skill=在(X) tool_skill=D(X) HURT  3.7s
+ID= 58 [direct_attributes   ] GT=B base=B(O) text_skill=A(X) tool_skill=A(X) HURT  3.9s
+ID= 69 [direct_attributes   ] GT=C base=A(X) text_skill=首(X) tool_skill=A(X) BOTH_WRONG  3.7s
+ID= 72 [direct_attributes   ] GT=C base=D(X) text_skill=A(X) tool_skill=C(O) BOTH_WRONG  4.9s
+ID= 77 [direct_attributes   ] GT=C base=A(X) text_skill=我(X) tool_skill=A(X) BOTH_WRONG  4.5s
+ID= 78 [direct_attributes   ] GT=C base=D(X) text_skill=A(X) tool_skill=A(X) BOTH_WRONG  3.7s
+ID= 80 [direct_attributes   ] GT=A base=A(O) text_skill=D(X) tool_skill=A(O) HURT  2.8s
+ID= 81 [direct_attributes   ] GT=A base=A(O) text_skill=A(O) tool_skill=A(O) BOTH_OK  3.1s
+ID= 82 [direct_attributes   ] GT=D base=D(O) text_skill=A(X) tool_skill=A(X) HURT  3.7s
+ID= 99 [direct_attributes   ] GT=D base=A(X) text_skill=A(X) tool_skill=A(X) BOTH_WRONG  4.1s
+ID=110 [direct_attributes   ] GT=D base=D(O) text_skill=A(X) tool_skill=A(X) HURT  3.2s
+ID=120 [relative_position   ] GT=B base=B(O) text_skill=B(O) tool_skill=A(X) BOTH_OK  3.6s
+ID=130 [relative_position   ] GT=B base=B(O) text_skill=B(O) tool_skill=A(X) BOTH_OK  4.9s
+ID=132 [relative_position   ] GT=B base=A(X) text_skill=B(O) tool_skill=B(O) HELPED  3.6s
+ID=135 [relative_position   ] GT=B base=A(X) text_skill=我(X) tool_skill=A(X) BOTH_WRONG  3.6s
+ID=138 [relative_position   ] GT=A base=A(O) text_skill=A(O) tool_skill=A(O) BOTH_OK  3.5s
+ID=149 [relative_position   ] GT=B base=B(O) text_skill=B(O) tool_skill=B(O) BOTH_OK  2.1s
+ID=151 [relative_position   ] GT=B base=A(X) text_skill=A(X) tool_skill=B(O) BOTH_WRONG  2.6s
+ID=152 [relative_position   ] GT=A base=A(O) text_skill=A(O) tool_skill=A(O) BOTH_OK  3.5s
+ID=153 [relative_position   ] GT=B base=A(X) text_skill=A(X) tool_skill=B(O) BOTH_WRONG  1.3s
+ID=154 [relative_position   ] GT=A base=B(X) text_skill=A(O) tool_skill=A(O) HELPED  2.8s
+ID=156 [relative_position   ] GT=A base=B(X) text_skill=B(X) tool_skill=A(O) BOTH_WRONG  2.8s
+ID=159 [relative_position   ] GT=A base=B(X) text_skill=A(O) tool_skill=B(X) HELPED  2.5s
+ID=168 [relative_position   ] GT=B base=B(O) text_skill=A(X) tool_skill=A(X) HURT  1.1s
+ID=178 [relative_position   ] GT=B base=A(X) text_skill=A(X) tool_skill=B(O) BOTH_WRONG  1.0s
+ID=179 [relative_position   ] GT=A base=A(O) text_skill=A(O) tool_skill=A(O) BOTH_OK  4.8s
+ID=184 [relative_position   ] GT=A base=B(X) text_skill=B(X) tool_skill=A(O) BOTH_WRONG  3.4s
+ID=189 [relative_position   ] GT=B base=A(X) text_skill=B(O) tool_skill=A(X) HELPED  0.9s
+
+============================================================
+三条件对比
+============================================================
+Baseline (无技能无工具):     15/39 = 38.5%
+纯文字技能 (有技能无工具):   12/39 = 30.8%  (vs baseline: Helped=4, Hurt=7, Net=-3)
+技能驱动 (有技能有工具):     17/39 = 43.6%
+[direct_attributes] 22q: baseline=8/22 text_skill=2/22 tool_skill=6/22 helped=0 hurt=6
+[relative_position] 17q: baseline=7/17 text_skill=10/17 tool_skill=11/17 helped=4 hurt=1
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/full_39_v7_text_skill.json

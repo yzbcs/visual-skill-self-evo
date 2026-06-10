@@ -1,0 +1,57 @@
+============================================================
+Exp1 v5: Model + Raw Tools (No Strategy)
+============================================================
+Total: 39 questions
+Model: qwen-vl-max, Max tool turns: 8
+
+ID=  4 [direct_attributes   ] GT=C base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.7s
+ID= 15 [direct_attributes   ] GT=D base=C(X) react=C(X) BOTH_WRONG  turns=0  time=1.5s
+ID= 18 [direct_attributes   ] GT=C base=D(X) react=D(X) BOTH_WRONG  turns=0  time=1.2s
+ID= 23 [direct_attributes   ] GT=B base=A(X) react=T(X) BOTH_WRONG  turns=0  time=2.5s
+ID= 25 [direct_attributes   ] GT=D base=A(X) react=A(X) BOTH_WRONG  turns=0  time=3.3s
+ID= 31 [direct_attributes   ] GT=C base=B(X) react=A(X) BOTH_WRONG  turns=0  time=2.9s
+ID= 34 [direct_attributes   ] GT=A base=C(X) react=C(X) BOTH_WRONG  turns=0  time=1.4s
+ID= 37 [direct_attributes   ] GT=C base=A(X) react=A(X) BOTH_WRONG  turns=0  time=2.6s
+ID= 44 [direct_attributes   ] GT=D base=A(X) react=T(X) BOTH_WRONG  turns=0  time=2.0s
+ID= 45 [direct_attributes   ] GT=D base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.4s
+ID= 51 [direct_attributes   ] GT=A base=C(X) react=T(X) BOTH_WRONG  turns=0  time=1.4s
+ID= 57 [direct_attributes   ] GT=C base=D(X) react=D(X) BOTH_WRONG  turns=0  time=1.5s
+ID= 58 [direct_attributes   ] GT=B base=B(O) react=T(X) HURT  turns=0  time=2.7s
+ID= 69 [direct_attributes   ] GT=C base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.0s
+ID= 72 [direct_attributes   ] GT=C base=D(X) react=D(X) BOTH_WRONG  turns=0  time=1.9s
+ID= 77 [direct_attributes   ] GT=C base=C(O) react=A(X) HURT  turns=0  time=2.8s
+ID= 78 [direct_attributes   ] GT=C base=A(X) react=B(X) BOTH_WRONG  turns=0  time=6.1s
+ID= 80 [direct_attributes   ] GT=A base=D(X) react=A(O) HELPED  turns=0  time=2.6s
+ID= 81 [direct_attributes   ] GT=A base=C(X) react=C(X) BOTH_WRONG  turns=0  time=1.4s
+ID= 82 [direct_attributes   ] GT=D base=B(X) react=A(X) BOTH_WRONG  turns=0  time=2.9s
+ID= 99 [direct_attributes   ] GT=D base=A(X) react=T(X) BOTH_WRONG  turns=0  time=1.8s
+ID=110 [direct_attributes   ] GT=D base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.2s
+ID=120 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.7s
+ID=130 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=2.3s
+ID=132 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.6s
+ID=135 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.2s
+ID=138 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.7s
+ID=149 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.7s
+ID=151 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.5s
+ID=152 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.5s
+ID=153 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.8s
+ID=154 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.4s
+ID=156 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.5s
+ID=159 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.4s
+ID=168 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=2.7s
+ID=178 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.5s
+ID=179 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=0  time=1.4s
+ID=184 [relative_position   ] GT=A base=A(O) react=A(O) BOTH_OK  turns=0  time=2.7s
+ID=189 [relative_position   ] GT=B base=A(X) react=A(X) BOTH_WRONG  turns=0  time=1.4s
+
+============================================================
+COMPARISON
+============================================================
+Baseline (no tools):       3/39 = 7.7%
+ReAct (raw tools, no skill): 2/39 = 5.1%
+v2 (tools + skill):         16/39 = 41.0%
+Helped: 1  Hurt: 2  Net: -1
+[direct_attributes] 22q: baseline=2/22 react=1/22
+[relative_position] 17q: baseline=1/17 react=1/17
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/full_39_v5_react.json

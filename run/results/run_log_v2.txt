@@ -1,0 +1,110 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+/home/sun/miniconda/lib/python3.13/site-packages/flaml/__init__.py:20: UserWarning: flaml.automl is not available. Please install flaml[automl] to enable AutoML functionalities.
+  warnings.warn("flaml.automl is not available. Please install flaml[automl] to enable AutoML functionalities.")
+共 39 题
+  direct_attributes: 22
+  relative_position: 17
+  轮数: 3, 并行: 1
+
+############################################################
+# Round1: use_skills=False
+############################################################
+[EpisodeCase] recorded: case_Round1_vstarbench_4_1779203903759
+  [Round1] Q4: C vs GT=C ✅ (29s)
+[EpisodeCase] recorded: case_Round1_vstarbench_15_1779203940585
+  [Round1] Q15: E vs GT=D ❌ (35s)
+  [Round1] Q18: C vs GT=C ✅ (19s)
+[EpisodeCase] recorded: case_Round1_vstarbench_23_1779203992345
+  [Round1] Q23: A vs GT=B ❌ (30s)
+[EpisodeCase] recorded: case_Round1_vstarbench_25_1779204019789
+  [Round1] Q25: C vs GT=D ❌ (26s)
+  [Round1] Q31: C vs GT=C ✅ (20s)
+[EpisodeCase] recorded: case_Round1_vstarbench_34_1779204073595
+  [Round1] Q34: D vs GT=A ❌ (34s)
+[EpisodeCase] recorded: case_Round1_vstarbench_37_1779204103716
+  [Round1] Q37: C vs GT=C ✅ (33s)
+  [Round1] Q44: D vs GT=D ✅ (21s)
+[EpisodeCase] recorded: case_Round1_vstarbench_45_1779204149942
+  [Round1] Q45: C vs GT=D ❌ (23s)
+  [Round1] Q51: E vs GT=A ❌ (26s)
+[EpisodeCase] recorded: case_Round1_vstarbench_57_1779204198957
+  [Round1] Q57: C vs GT=C ✅ (25s)
+[EpisodeCase] recorded: case_Round1_vstarbench_58_1779204224815
+  [Round1] Q58: E vs GT=B ❌ (25s)
+[EpisodeCase] recorded: case_Round1_vstarbench_69_1779204251423
+  [Round1] Q69: C vs GT=C ✅ (29s)
+[EpisodeCase] recorded: case_Round1_vstarbench_72_1779204278994
+  [Round1] Q72: A vs GT=C ❌ (24s)
+  [Round1] Q77: E vs GT=C ❌ (26s)
+[EpisodeCase] recorded: case_Round1_vstarbench_78_1779204329264
+  [Round1] Q78: D vs GT=C ❌ (25s)
+[EpisodeCase] recorded: case_Round1_vstarbench_80_1779204372537
+  [Round1] Q80: A vs GT=A ✅ (52s)
+[EpisodeCase] recorded: case_Round1_vstarbench_81_1779204412924
+  [Round1] Q81: E vs GT=A ❌ (37s)
+[EpisodeCase] recorded: case_Round1_vstarbench_82_1779204449159
+  [Round1] Q82: E vs GT=D ❌ (36s)
+  [Round1] Q99: D vs GT=D ✅ (18s)
+  [Round1] Q110: D vs GT=D ✅ (19s)
+  [Round1] Q120: B vs GT=B ✅ (20s)
+  [Round1] Q130: B vs GT=B ✅ (17s)
+[EpisodeCase] recorded: case_Round1_vstarbench_132_1779204551779
+  [Round1] Q132: B vs GT=B ✅ (23s)
+  [Round1] Q135: B vs GT=B ✅ (21s)
+  [Round1] Q138: A vs GT=A ✅ (19s)
+  [Round1] Q149: B vs GT=B ✅ (17s)
+[EpisodeCase] recorded: case_Round1_vstarbench_151_1779204635418
+  [Round1] Q151: B vs GT=B ✅ (31s)
+  [Round1] Q152: A vs GT=A ✅ (18s)
+[EpisodeCase] recorded: case_Round1_vstarbench_153_1779204687576
+  [Round1] Q153: A vs GT=B ❌ (30s)
+  [Round1] Q154: A vs GT=A ✅ (18s)
+[EpisodeCase] recorded: case_Round1_vstarbench_156_1779204725980
+  [Round1] Q156: A vs GT=A ✅ (23s)
+[EpisodeCase] recorded: case_Round1_vstarbench_159_1779204749947
+  [Round1] Q159: A vs GT=A ✅ (24s)
+[EpisodeCase] recorded: case_Round1_vstarbench_168_1779204783012
+  [Round1] Q168: B vs GT=B ✅ (34s)
+[EpisodeCase] recorded: case_Round1_vstarbench_178_1779204806155
+  [Round1] Q178: B vs GT=B ✅ (22s)
+  [Round1] Q179: A vs GT=A ✅ (18s)
+[EpisodeCase] recorded: case_Round1_vstarbench_184_1779204848289
+  [Round1] Q184: A vs GT=A ✅ (24s)
+[EpisodeCase] recorded: case_Round1_vstarbench_189_1779204881003
+  [Round1] Q189: B vs GT=B ✅ (33s)
+
+Round1 结果: 26/39 = 66.7% (wall: 1001s)
+  Repair: 24 次, 修复成功: 13
+  direct_attributes: 10/22 = 45.5%
+  relative_position: 16/17 = 94.1%
+  技能库: 140 个, 含 tool_guidance: 112
+
+############################################################
+# Round2: use_skills=True
+############################################################
+[EpisodeCase] recorded: case_Round2_vstarbench_4_1779204904668
+  [Round2] Q4: A vs GT=C ❌ (24s)
+  [Round2] Q15: E vs GT=D ❌ (22s)
+  [Round2] Q18: C vs GT=C ✅ (18s)
+[EpisodeCase] recorded: case_Round2_vstarbench_23_1779204968666
+  [Round2] Q23: D vs GT=B ❌ (23s)
+  [Round2] Q25: E vs GT=D ❌ (23s)
+  [Round2] Q31: E vs GT=C ❌ (24s)
+  [Round2] Q34: E vs GT=A ❌ (21s)
+  [Round2] Q37: E vs GT=C ❌ (25s)
+  [Round2] Q44: E vs GT=D ❌ (35s)
+  [Round2] Q45: E vs GT=D ❌ (26s)
+  [Round2] Q51: E vs GT=A ❌ (37s)
+  [Round2] Q57: E vs GT=C ❌ (26s)
+[EpisodeCase] recorded: case_Round2_vstarbench_58_1779205213008
+  [Round2] Q58: A vs GT=B ❌ (28s)
+  [Round2] Q69: C vs GT=C ✅ (29s)
+  [Round2] Q72: E vs GT=C ❌ (22s)
+  [Round2] Q77: E vs GT=C ❌ (24s)
+  [Round2] Q78: E vs GT=C ❌ (46s)
+[EpisodeCase] recorded: case_Round2_vstarbench_80_1779205364576
+  [Round2] Q80: E vs GT=A ❌ (33s)
+  [Round2] Q81: E vs GT=A ❌ (25s)
+  [Round2] Q82: E vs GT=D ❌ (37s)
+  [Round2] Q99: E vs GT=D ❌ (25s)

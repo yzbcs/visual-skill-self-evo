@@ -1,0 +1,31 @@
+{
+  "target_info": {
+    "primary": "w",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "confidence": "high",
+    "reason": "the letter 'w' is visible in multiple tiles, including T1 (on the left tree trunk), T2 (on the central tree trunk), T3 (on the right tree trunk), T4 (on the left tree trunk), T5 (on the central tree trunk), T6 (on the right tree trunk), T7 (on the left tree trunk), T8 (on the central tree trunk), and T9 (on the right tree trunk)."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "high",
+    "reason": "The image shows a tree trunk and branches with pine needles against a blue sky; there is no woman or dress visible."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

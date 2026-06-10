@@ -1,0 +1,229 @@
+{
+  "title": "Chocolate Heart Grid Weight Problem",
+  "primitives": [
+    {
+      "type": "box",
+      "id": "box1",
+      "x": 80,
+      "y": 80,
+      "w": 640,
+      "h": 640,
+      "label": "heart grid",
+      "fill": "none"
+    },
+    {
+      "type": "polygon",
+      "id": "top_left_triangle",
+      "points": [
+        {
+          "x": 160,
+          "y": 80
+        },
+        {
+          "x": 240,
+          "y": 160
+        },
+        {
+          "x": 80,
+          "y": 160
+        }
+      ],
+      "label": "top left triangle",
+      "fill": "none"
+    },
+    {
+      "type": "polygon",
+      "id": "top_right_triangle",
+      "points": [
+        {
+          "x": 640,
+          "y": 80
+        },
+        {
+          "x": 560,
+          "y": 160
+        },
+        {
+          "x": 640,
+          "y": 160
+        }
+      ],
+      "label": "top right triangle",
+      "fill": "none"
+    },
+    {
+      "type": "polygon",
+      "id": "bottom_left_triangle",
+      "points": [
+        {
+          "x": 160,
+          "y": 560
+        },
+        {
+          "x": 240,
+          "y": 640
+        },
+        {
+          "x": 80,
+          "y": 560
+        }
+      ],
+      "label": "bottom left triangle",
+      "fill": "none"
+    },
+    {
+      "type": "polygon",
+      "id": "bottom_right_triangle",
+      "points": [
+        {
+          "x": 640,
+          "y": 560
+        },
+        {
+          "x": 560,
+          "y": 640
+        },
+        {
+          "x": 640,
+          "y": 560
+        }
+      ],
+      "label": "bottom right triangle",
+      "fill": "none"
+    },
+    {
+      "type": "line",
+      "id": "vertical_line_1",
+      "points": [
+        {
+          "x": 240,
+          "y": 80
+        },
+        {
+          "x": 240,
+          "y": 640
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "vertical_line_2",
+      "points": [
+        {
+          "x": 400,
+          "y": 80
+        },
+        {
+          "x": 400,
+          "y": 640
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "horizontal_line_1",
+      "points": [
+        {
+          "x": 80,
+          "y": 160
+        },
+        {
+          "x": 640,
+          "y": 160
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "horizontal_line_2",
+      "points": [
+        {
+          "x": 80,
+          "y": 240
+        },
+        {
+          "x": 640,
+          "y": 240
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "horizontal_line_3",
+      "points": [
+        {
+          "x": 80,
+          "y": 320
+        },
+        {
+          "x": 640,
+          "y": 320
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "horizontal_line_4",
+      "points": [
+        {
+          "x": 80,
+          "y": 400
+        },
+        {
+          "x": 640,
+          "y": 400
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "horizontal_line_5",
+      "points": [
+        {
+          "x": 80,
+          "y": 480
+        },
+        {
+          "x": 640,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "horizontal_line_6",
+      "points": [
+        {
+          "x": 80,
+          "y": 560
+        },
+        {
+          "x": 640,
+          "y": 560
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "relation",
+      "id": "square_count",
+      "subject": "heart grid",
+      "relation": "contains",
+      "object": "12 squares"
+    },
+    {
+      "type": "label",
+      "id": "weight_label",
+      "text": "each square = 10g",
+      "x": 400,
+      "y": 700
+    }
+  ]
+}

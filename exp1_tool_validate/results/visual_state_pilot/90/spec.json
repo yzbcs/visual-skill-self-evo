@@ -1,0 +1,185 @@
+{
+  "title": "Order of collecting five square cards stacked on top of each other",
+  "primitives": [
+    {
+      "type": "box",
+      "id": "card1",
+      "x": 40,
+      "y": 40,
+      "w": 320,
+      "h": 320,
+      "label": "1",
+      "fill": "#B3B3B3"
+    },
+    {
+      "type": "box",
+      "id": "card2",
+      "x": 40,
+      "y": 400,
+      "w": 160,
+      "h": 320,
+      "label": "2",
+      "fill": "#808080"
+    },
+    {
+      "type": "box",
+      "id": "card3",
+      "x": 160,
+      "y": 240,
+      "w": 240,
+      "h": 120,
+      "label": "3",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "box",
+      "id": "card4",
+      "x": 480,
+      "y": 40,
+      "w": 160,
+      "h": 160,
+      "label": "4",
+      "fill": "#E6E6E6"
+    },
+    {
+      "type": "box",
+      "id": "card5",
+      "x": 320,
+      "y": 400,
+      "w": 320,
+      "h": 320,
+      "label": "5",
+      "fill": "#333333"
+    },
+    {
+      "type": "label",
+      "id": "label1",
+      "text": "1",
+      "x": 80,
+      "y": 80
+    },
+    {
+      "type": "label",
+      "id": "label2",
+      "text": "2",
+      "x": 80,
+      "y": 440
+    },
+    {
+      "type": "label",
+      "id": "label3",
+      "text": "3",
+      "x": 200,
+      "y": 280
+    },
+    {
+      "type": "label",
+      "id": "label4",
+      "text": "4",
+      "x": 520,
+      "y": 80
+    },
+    {
+      "type": "label",
+      "id": "label5",
+      "text": "5",
+      "x": 680,
+      "y": 440
+    },
+    {
+      "type": "relation",
+      "id": "top_to_bottom",
+      "subject": "card3",
+      "relation": "is above",
+      "object": "card2"
+    },
+    {
+      "type": "relation",
+      "id": "top_to_bottom2",
+      "subject": "card1",
+      "relation": "is above",
+      "object": "card2"
+    },
+    {
+      "type": "relation",
+      "id": "top_to_bottom3",
+      "subject": "card4",
+      "relation": "is above",
+      "object": "card2"
+    },
+    {
+      "type": "relation",
+      "id": "top_to_bottom4",
+      "subject": "card3",
+      "relation": "is below",
+      "object": "card1"
+    },
+    {
+      "type": "relation",
+      "id": "top_to_bottom5",
+      "subject": "card3",
+      "relation": "is below",
+      "object": "card4"
+    },
+    {
+      "type": "ordered_list",
+      "id": "collection_order",
+      "label": "Order collected from top to bottom",
+      "items": [
+        "3",
+        "1",
+        "4",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "type": "graph",
+      "id": "stacking_graph",
+      "nodes": [
+        {
+          "id": "c1",
+          "label": "1"
+        },
+        {
+          "id": "c2",
+          "label": "2"
+        },
+        {
+          "id": "c3",
+          "label": "3"
+        },
+        {
+          "id": "c4",
+          "label": "4"
+        },
+        {
+          "id": "c5",
+          "label": "5"
+        }
+      ],
+      "edges": [
+        {
+          "from": "c3",
+          "to": "c1",
+          "label": "below"
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "label": "below"
+        },
+        {
+          "from": "c1",
+          "to": "c2",
+          "label": "above"
+        },
+        {
+          "from": "c4",
+          "to": "c2",
+          "label": "above"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "title": "Village Map with 12 Houses and 4 Straight, 4 Circular Streets",
+  "primitives": [
+    {
+      "type": "point",
+      "id": "A",
+      "x": 398,
+      "y": 500,
+      "label": "A"
+    },
+    {
+      "type": "point",
+      "id": "B",
+      "x": 398,
+      "y": 198,
+      "label": "B"
+    },
+    {
+      "type": "point",
+      "id": "C",
+      "x": 600,
+      "y": 400,
+      "label": "C"
+    },
+    {
+      "type": "point",
+      "id": "D",
+      "x": 600,
+      "y": 600,
+      "label": "D"
+    },
+    {
+      "type": "point",
+      "id": "E",
+      "x": 200,
+      "y": 600,
+      "label": "E"
+    },
+    {
+      "type": "line",
+      "id": "straight_north_south",
+      "points": [
+        {
+          "x": 398,
+          "y": 100
+        },
+        {
+          "x": 398,
+          "y": 700
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "straight_east_west",
+      "points": [
+        {
+          "x": 100,
+          "y": 400
+        },
+        {
+          "x": 700,
+          "y": 400
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "straight_northeast_southwest",
+      "points": [
+        {
+          "x": 100,
+          "y": 100
+        },
+        {
+          "x": 700,
+          "y": 700
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "straight_northwest_southeast",
+      "points": [
+        {
+          "x": 100,
+          "y": 700
+        },
+        {
+          "x": 700,
+          "y": 100
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "polygon",
+      "id": "circle1",
+      "points": [
+        {
+          "x": 398,
+          "y": 300
+        },
+        {
+          "x": 450,
+          "y": 300
+        },
+        {
+          "x": 500,
+          "y": 350
+        },
+        {
+          "x": 500,
+          "y": 450
+        },
+        {
+          "x": 450,
+          "y": 500
+        },
+        {
+          "x": 398,
+          "y": 500
+        },
+        {
+          "x": 350,
+          "y": 500
+        },
+        {
+          "x": 300,
+          "y": 450
+        },
+        {
+          "x": 300,
+          "y": 350
+        },
+        {
+          "x": 350,
+          "y": 300
+        }
+      ],
+      "label": "inner circle",
+      "fill": "#E0E0E0"
+    },
+    {
+      "type": "polygon",
+      "id": "circle2",
+      "points": [
+        {
+          "x": 398,
+          "y": 200
+        },
+        {
+          "x": 470,
+          "y": 200
+        },
+        {
+          "x": 520,
+          "y": 270
+        },
+        {
+          "x": 520,
+          "y": 330
+        },
+        {
+          "x": 470,
+          "y": 400
+        },
+        {
+          "x": 398,
+          "y": 400
+        },
+        {
+          "x": 320,
+          "y": 400
+        },
+        {
+          "x": 270,
+          "y": 330
+        },
+        {
+          "x": 270,
+          "y": 270
+        },
+        {
+          "x": 320,
+          "y": 200
+        }
+      ],
+      "label": "middle circle",
+      "fill": "#E0E0E0"
+    },
+    {
+      "type": "polygon",
+      "id": "circle3",
+      "points": [
+        {
+          "x": 398,
+          "y": 100
+        },
+        {
+          "x": 550,
+          "y": 100
+        },
+        {
+          "x": 600,
+          "y": 170
+        },
+        {
+          "x": 600,
+          "y": 230
+        },
+        {
+          "x": 550,
+          "y": 300
+        },
+        {
+          "x": 398,
+          "y": 300
+        },
+        {
+          "x": 240,
+          "y": 300
+        },
+        {
+          "x": 190,
+          "y": 230
+        },
+        {
+          "x": 190,
+          "y": 170
+        },
+        {
+          "x": 240,
+          "y": 100
+        }
+      ],
+      "label": "outer circle",
+      "fill": "#E0E0E0"
+    },
+    {
+      "type": "polygon",
+      "id": "circle4",
+      "points": [
+        {
+          "x": 398,
+          "y": 600
+        },
+        {
+          "x": 550,
+          "y": 600
+        },
+        {
+          "x": 600,
+          "y": 670
+        },
+        {
+          "x": 600,
+          "y": 730
+        },
+        {
+          "x": 550,
+          "y": 800
+        },
+        {
+          "x": 398,
+          "y": 800
+        },
+        {
+          "x": 240,
+          "y": 800
+        },
+        {
+          "x": 190,
+          "y": 730
+        },
+        {
+          "x": 190,
+          "y": 670
+        },
+        {
+          "x": 240,
+          "y": 600
+        }
+      ],
+      "label": "outermost circle",
+      "fill": "#E0E0E0"
+    },
+    {
+      "type": "graph",
+      "id": "houses",
+      "nodes": [
+        {
+          "id": "house1",
+          "label": "red house"
+        },
+        {
+          "id": "house2",
+          "label": "blue house"
+        },
+        {
+          "id": "house3",
+          "label": "purple house"
+        },
+        {
+          "id": "house4",
+          "label": "yellow house"
+        },
+        {
+          "id": "house5",
+          "label": "blue house"
+        },
+        {
+          "id": "house6",
+          "label": "blue house"
+        },
+        {
+          "id": "house7",
+          "label": "yellow house"
+        },
+        {
+          "id": "house8",
+          "label": "blue house"
+        },
+        {
+          "id": "house9",
+          "label": "purple house"
+        },
+        {
+          "id": "house10",
+          "label": "blue house"
+        },
+        {
+          "id": "house11",
+          "label": "blue house"
+        }
+      ],
+      "edges": []
+    },
+    {
+      "type": "label",
+      "id": "label_A",
+      "text": "A",
+      "x": 380,
+      "y": 490
+    },
+    {
+      "type": "label",
+      "id": "label_B",
+      "text": "B",
+      "x": 380,
+      "y": 180
+    },
+    {
+      "type": "label",
+      "id": "label_C",
+      "text": "C",
+      "x": 580,
+      "y": 390
+    },
+    {
+      "type": "label",
+      "id": "label_D",
+      "text": "D",
+      "x": 580,
+      "y": 610
+    },
+    {
+      "type": "label",
+      "id": "label_E",
+      "text": "E",
+      "x": 180,
+      "y": 590
+    }
+  ]
+}

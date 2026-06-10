@@ -1,0 +1,1111 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "results": [
+        {
+          "question_id": "4",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 36.1
+        },
+        {
+          "question_id": "15",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 35.4
+        },
+        {
+          "question_id": "18",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "C",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 30.6
+        },
+        {
+          "question_id": "23",
+          "category": "direct_attributes",
+          "ground_truth": "B",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 35.6
+        },
+        {
+          "question_id": "25",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 32.9
+        },
+        {
+          "question_id": "31",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "C",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 40.9
+        },
+        {
+          "question_id": "34",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 35.9
+        },
+        {
+          "question_id": "37",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 35.9
+        },
+        {
+          "question_id": "44",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "D",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 40.6
+        },
+        {
+          "question_id": "45",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 35.0
+        },
+        {
+          "question_id": "51",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 41.7
+        },
+        {
+          "question_id": "57",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 33.1
+        },
+        {
+          "question_id": "58",
+          "category": "direct_attributes",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 34.4
+        },
+        {
+          "question_id": "69",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "C",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 35.2
+        },
+        {
+          "question_id": "72",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "B",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 32.1
+        },
+        {
+          "question_id": "77",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 33.1
+        },
+        {
+          "question_id": "78",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "D",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 31.3
+        },
+        {
+          "question_id": "80",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 38.8
+        },
+        {
+          "question_id": "81",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 39.0
+        },
+        {
+          "question_id": "82",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 42.1
+        },
+        {
+          "question_id": "99",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "D",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 41.5
+        },
+        {
+          "question_id": "110",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "D",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 31.5
+        },
+        {
+          "question_id": "120",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 32.3
+        },
+        {
+          "question_id": "130",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 32.2
+        },
+        {
+          "question_id": "132",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 48.1
+        },
+        {
+          "question_id": "135",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 32.3
+        },
+        {
+          "question_id": "138",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 26.0
+        },
+        {
+          "question_id": "149",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 26.2
+        },
+        {
+          "question_id": "151",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 29.3
+        },
+        {
+          "question_id": "152",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 31.7
+        },
+        {
+          "question_id": "153",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 32.8
+        },
+        {
+          "question_id": "154",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 28.6
+        },
+        {
+          "question_id": "156",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 36.0
+        },
+        {
+          "question_id": "159",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 33.4
+        },
+        {
+          "question_id": "168",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 38.0
+        },
+        {
+          "question_id": "178",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 28.9
+        },
+        {
+          "question_id": "179",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 37.2
+        },
+        {
+          "question_id": "184",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 36.3
+        },
+        {
+          "question_id": "189",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 39.9
+        }
+      ],
+      "stats": {
+        "total": 39,
+        "direct_attributes_total": 22,
+        "repaired": 18,
+        "correct": 22,
+        "direct_attributes_correct": 7,
+        "repair_correct": 7,
+        "relative_position_total": 17,
+        "relative_position_correct": 15
+      }
+    },
+    {
+      "round": 2,
+      "results": [
+        {
+          "question_id": "4",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 112.9
+        },
+        {
+          "question_id": "15",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 97.0
+        },
+        {
+          "question_id": "18",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 100.2
+        },
+        {
+          "question_id": "23",
+          "category": "direct_attributes",
+          "ground_truth": "B",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 97.2
+        },
+        {
+          "question_id": "25",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 107.1
+        },
+        {
+          "question_id": "31",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "C",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 106.9
+        },
+        {
+          "question_id": "34",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 93.0
+        },
+        {
+          "question_id": "37",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "C",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 95.4
+        },
+        {
+          "question_id": "44",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 99.9
+        },
+        {
+          "question_id": "45",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 118.5
+        },
+        {
+          "question_id": "51",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 108.7
+        },
+        {
+          "question_id": "57",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 96.2
+        },
+        {
+          "question_id": "58",
+          "category": "direct_attributes",
+          "ground_truth": "B",
+          "predicted": "D",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 95.8
+        },
+        {
+          "question_id": "69",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 81.5
+        },
+        {
+          "question_id": "72",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 112.8
+        },
+        {
+          "question_id": "77",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 93.6
+        },
+        {
+          "question_id": "78",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 104.3
+        },
+        {
+          "question_id": "80",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 98.8
+        },
+        {
+          "question_id": "81",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 122.9
+        },
+        {
+          "question_id": "82",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 76.9
+        },
+        {
+          "question_id": "99",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 146.9
+        },
+        {
+          "question_id": "110",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "D",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 114.1
+        },
+        {
+          "question_id": "120",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 167.9
+        },
+        {
+          "question_id": "130",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 142.9
+        },
+        {
+          "question_id": "132",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 139.3
+        },
+        {
+          "question_id": "135",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 157.3
+        },
+        {
+          "question_id": "138",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 66.0
+        },
+        {
+          "question_id": "149",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 95.9
+        },
+        {
+          "question_id": "151",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 83.3
+        },
+        {
+          "question_id": "152",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 132.5
+        },
+        {
+          "question_id": "153",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 92.7
+        },
+        {
+          "question_id": "154",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 130.0
+        },
+        {
+          "question_id": "156",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 119.6
+        },
+        {
+          "question_id": "159",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "B",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 84.8
+        },
+        {
+          "question_id": "168",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 159.7
+        },
+        {
+          "question_id": "178",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 133.5
+        },
+        {
+          "question_id": "179",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 98.8
+        },
+        {
+          "question_id": "184",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 59.8
+        },
+        {
+          "question_id": "189",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 106.4
+        }
+      ],
+      "stats": {
+        "total": 39,
+        "direct_attributes_total": 22,
+        "repaired": 16,
+        "correct": 12,
+        "direct_attributes_correct": 3,
+        "repair_correct": 3,
+        "relative_position_total": 17,
+        "relative_position_correct": 9
+      }
+    },
+    {
+      "round": 3,
+      "results": [
+        {
+          "question_id": "4",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "D",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 99.7
+        },
+        {
+          "question_id": "15",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 114.4
+        },
+        {
+          "question_id": "18",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "C",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 111.9
+        },
+        {
+          "question_id": "23",
+          "category": "direct_attributes",
+          "ground_truth": "B",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 116.0
+        },
+        {
+          "question_id": "25",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 101.3
+        },
+        {
+          "question_id": "31",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 102.5
+        },
+        {
+          "question_id": "34",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "D",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 119.2
+        },
+        {
+          "question_id": "37",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 75.3
+        },
+        {
+          "question_id": "44",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "D",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 254.3
+        },
+        {
+          "question_id": "45",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 152.5
+        },
+        {
+          "question_id": "51",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 108.2
+        },
+        {
+          "question_id": "57",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 93.8
+        },
+        {
+          "question_id": "58",
+          "category": "direct_attributes",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 98.4
+        },
+        {
+          "question_id": "69",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 66.5
+        },
+        {
+          "question_id": "72",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 89.7
+        },
+        {
+          "question_id": "77",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 91.8
+        },
+        {
+          "question_id": "78",
+          "category": "direct_attributes",
+          "ground_truth": "C",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 92.8
+        },
+        {
+          "question_id": "80",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 97.3
+        },
+        {
+          "question_id": "81",
+          "category": "direct_attributes",
+          "ground_truth": "A",
+          "predicted": "C",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 101.0
+        },
+        {
+          "question_id": "82",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 80.3
+        },
+        {
+          "question_id": "99",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 92.5
+        },
+        {
+          "question_id": "110",
+          "category": "direct_attributes",
+          "ground_truth": "D",
+          "predicted": "D",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 85.8
+        },
+        {
+          "question_id": "120",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 166.4
+        },
+        {
+          "question_id": "130",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 173.7
+        },
+        {
+          "question_id": "132",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 123.9
+        },
+        {
+          "question_id": "135",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 149.7
+        },
+        {
+          "question_id": "138",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 68.6
+        },
+        {
+          "question_id": "149",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 102.5
+        },
+        {
+          "question_id": "151",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 60.7
+        },
+        {
+          "question_id": "152",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 123.8
+        },
+        {
+          "question_id": "153",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 76.0
+        },
+        {
+          "question_id": "154",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 106.8
+        },
+        {
+          "question_id": "156",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": false,
+          "elapsed": 102.1
+        },
+        {
+          "question_id": "159",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 85.2
+        },
+        {
+          "question_id": "168",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "E",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 120.8
+        },
+        {
+          "question_id": "178",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "A",
+          "correct": false,
+          "used_repair": true,
+          "elapsed": 132.6
+        },
+        {
+          "question_id": "179",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 108.6
+        },
+        {
+          "question_id": "184",
+          "category": "relative_position",
+          "ground_truth": "A",
+          "predicted": "A",
+          "correct": true,
+          "used_repair": false,
+          "elapsed": 60.3
+        },
+        {
+          "question_id": "189",
+          "category": "relative_position",
+          "ground_truth": "B",
+          "predicted": "B",
+          "correct": true,
+          "used_repair": true,
+          "elapsed": 100.6
+        }
+      ],
+      "stats": {
+        "total": 39,
+        "direct_attributes_total": 22,
+        "repaired": 17,
+        "correct": 15,
+        "direct_attributes_correct": 4,
+        "repair_correct": 5,
+        "relative_position_total": 17,
+        "relative_position_correct": 11
+      }
+    }
+  ],
+  "comparison": {
+    "round1_acc": 56.41025641025641,
+    "round2_acc": 30.76923076923077,
+    "round3_acc": 38.46153846153847
+  },
+  "skill_snapshot": {
+    "total": 162,
+    "with_tool_guidance": 16
+  }
+}

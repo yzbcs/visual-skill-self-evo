@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "person with white trousers on the left or right side",
+    "secondary": "person in blue?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      1
+    ],
+    "confidence": "high",
+    "reason": "In tile T1, a person wearing white trousers is clearly visible on the left side of the image, standing near the beach area. This matches the description of 'person with white trousers on the left or right side'. The person in blue is also present but not the primary focus; the question specifies 'person with white trousers', which is unambiguously located in T1."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a person in white trousers standing near the center-left, and a person in blue (on a bicycle) further to the right. The relative positions are unambiguous."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

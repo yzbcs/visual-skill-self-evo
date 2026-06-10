@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "steel ladder on the left or right side",
+    "secondary": "wagon?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "tile T5 contains a steel ladder on the right side of the building, near the center of the image, and also shows a wagon with a horse nearby on the grassy area to the right of the ladder."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a steel ladder on the left side of the wagon, which is being pulled by a horse. The ladder is positioned to the left of the wagon in the scene."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

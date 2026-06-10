@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "switch on the left or right side",
+    "secondary": "towel?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "The switch is visible on the wall in tile T5, located to the right of the sink and mirror area, which is the left side of the overall bathroom layout relative to the toilet on the right."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image does not show a towel, so the relative position of the switch to the towel cannot be determined. The switch is visible on the wall, but there's no towel in the frame to establish the spatial relationship."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

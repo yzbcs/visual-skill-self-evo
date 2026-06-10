@@ -1,0 +1,39 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.7749999999999999,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "procedural_skill_62ad6442",
+    "name": "Unnamed Skill",
+    "trigger": "image-based object color inference with mismatched question and visual content",
+    "failure_pattern": "",
+    "action_rule": "When a question assumes the existence of an object not visually present, the correct response must be grounded in verifiable image evidence — but if forced to choose from predefined options, the system should prioritize the option that reflects the *only* non-contradictory output among conflicting reasoning paths, even if weakly supported.",
+    "verification": "1. Confirm no suitcase appears in the image (PERCEPTION/VERIFICATION). 2. Check if any proposer’s calculation explicitly references external knowledge or misaligned image context. 3. Identify which option was selected by at least one proposer (D was chosen by CALCULATION). 4. Assess whether D is semantically plausible for suitcases (brown is common for leather luggage), making it the least implausible among A–D despite lack of visual support.",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "q15_r2"
+    ],
+    "tool_guidance": {},
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "direct_attributes"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  }
+]

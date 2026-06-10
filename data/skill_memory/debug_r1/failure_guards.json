@@ -1,0 +1,47 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.9333333333333332,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "failure_guard_a5aaf4f5",
+    "name": "Unnamed Guard",
+    "trigger": "当遇到以下情况时避免错误：The system incorrectly identified the woman's pose as 'standing' (D), but the correct answer is 'squ",
+    "failure_pattern": "The system incorrectly identified the woman's pose as 'standing' (D), but the correct answer is 'squatting' (C). This suggests a misinterpretation of body posture—specifically, failing to recognize the bent knees and lowered torso characteristic of squatting versus the upright stance of standing. The consensus reasoning chain (all three steps concluding D) indicates a persistent perceptual bias or failure in posture classification.",
+    "action_rule": "",
+    "verification": "",
+    "domain": "visual_reasoning",
+    "memory_type": "failure_guard",
+    "source_patches": [
+      "debug_r1_4"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "compare_positions"
+      ],
+      "when_to_use": "When distinguishing between standing and squatting poses, especially when visual cues are subtle",
+      "how_to_use": [
+        "Use detect_objects to locate the woman and her yellow backpack",
+        "Extract key body landmarks (e.g., knees, hips, shoulders) using pose estimation if available",
+        "Compare vertical alignment and joint angles: squatting shows significant knee flexion and hip drop relative to shoulder height; standing shows near-vertical spine and straight legs"
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "direct_attributes"
+    },
+    "anti_pattern": "The system incorrectly identified the woman's pose as 'standing' (D), but the correct answer is 'squatting' (C). This suggests a misinterpretation of ",
+    "constraint": "根因：The aggregator's consensus was incorrectly overridden by a flawed final prediction step; despite una",
+    "rationale": "The system incorrectly identified the woman's pose as 'standing' (D), but the correct answer is 'squatting' (C). This suggests a misinterpretation of body posture—specifically, failing to recognize the bent knees and lowered torso characteristic of squatting versus the upright stance of standing. The consensus reasoning chain (all three steps concluding D) indicates a persistent perceptual bias or failure in posture classification.",
+    "scope": "general",
+    "support_count": 0,
+    "harm_rate": 0.0,
+    "conflict_keys": [],
+    "harmful_count": 0
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "n_convertible": 10,
+  "n_not_convertible": 4,
+  "n_baseline_wrong_convertible": 10,
+  "convertible_qids": [
+    "33",
+    "78",
+    "92",
+    "117",
+    "295",
+    "537",
+    "739",
+    "767",
+    "1301",
+    "1335"
+  ],
+  "annotations": {
+    "92": {
+      "type": "grid_path_count",
+      "convertible": true,
+      "fields": [
+        "nodes=3x3_grid",
+        "start=TL",
+        "target=BR",
+        "edges=right+down_arrows",
+        "task=count_paths"
+      ],
+      "unified_schema": true,
+      "notes": "3x3 grid, mouse to cheese, arrows show directions. Classic DP path count."
+    },
+    "1301": {
+      "type": "grid_path_count",
+      "convertible": true,
+      "fields": [
+        "nodes=4x4_grid",
+        "start=TL",
+        "target=BR",
+        "edges=king_moves_8dir",
+        "task=count_shortest_routes"
+      ],
+      "unified_schema": true,
+      "notes": "4x4 grid, king moves (8 directions), shortest routes. Same schema as Q92."
+    },
+    "295": {
+      "type": "graph_connectivity",
+      "convertible": true,
+      "fields": [
+        "nodes=islands",
+        "edges=bridges",
+        "task=min_bridges_to_disconnect"
+      ],
+      "unified_schema": true,
+      "notes": "10 islands, 15 bridges, min bridges to close for no path. Graph cut problem."
+    },
+    "1335": {
+      "type": "graph_path_sum",
+      "convertible": true,
+      "fields": [
+        "nodes=labeled_cells",
+        "edges=directed_arrows",
+        "start=A",
+        "target=B",
+        "task=count_distinct_path_sums"
+      ],
+      "unified_schema": true,
+      "notes": "Go from A to B along arrows, count distinct sums. Directed graph + values."
+    },
+    "739": {
+      "type": "grid_shortest_path",
+      "convertible": true,
+      "fields": [
+        "nodes=parking_grid",
+        "start=S",
+        "target=F",
+        "edges=adjacent_no_car",
+        "task=identify_shortest_route"
+      ],
+      "unified_schema": true,
+      "notes": "Parking lot, move S to F avoiding cars, shortest route. Grid with obstacles."
+    },
+    "33": {
+      "type": "grid_navigation",
+      "convertible": true,
+      "fields": [
+        "nodes=grid_cells",
+        "edges=arrow_directions",
+        "start=home",
+        "target=ladybird",
+        "task=follow_path"
+      ],
+      "unified_schema": true,
+      "notes": "Ant walks along arrow directions. Follow path on grid."
+    },
+    "117": {
+      "type": "graph_ordering",
+      "convertible": true,
+      "fields": [
+        "nodes=persons",
+        "edges=shorter_than_arrows",
+        "task=find_tallest"
+      ],
+      "unified_schema": true,
+      "notes": "Directed graph: arrows show who is shorter. Find partial order."
+    },
+    "78": {
+      "type": "grid_path_follow",
+      "convertible": true,
+      "fields": [
+        "nodes=path_junctions",
+        "edges=path_segments",
+        "start=dog",
+        "target=bone",
+        "task=match_path_to_turns"
+      ],
+      "unified_schema": true,
+      "notes": "Dog follows black line, 3R+2L turns. Match path to description."
+    },
+    "537": {
+      "type": "grid_path_follow",
+      "convertible": true,
+      "fields": [
+        "nodes=path_junctions",
+        "edges=road_segments",
+        "start=S",
+        "task=identify_path_from_description"
+      ],
+      "unified_schema": true,
+      "notes": "Bike follows turns at crossings. Identify which map matches."
+    },
+    "767": {
+      "type": "graph_route_length",
+      "convertible": true,
+      "fields": [
+        "nodes=stops",
+        "edges=bus_route_segments",
+        "task=compute_unknown_segment_length"
+      ],
+      "unified_schema": true,
+      "notes": "4 circular bus routes, known lengths, find unknown segment."
+    },
+    "118": {
+      "type": "coloring_connectivity",
+      "convertible": false,
+      "fields": [],
+      "unified_schema": false,
+      "notes": "Color houses so Maia can walk. Graph coloring + connectivity, not pure path count."
+    },
+    "293": {
+      "type": "grid_coloring",
+      "convertible": false,
+      "fields": [],
+      "unified_schema": false,
+      "notes": "5x5 grid, flip colors, not path counting."
+    },
+    "210": {
+      "type": "grid_collinear",
+      "convertible": false,
+      "fields": [],
+      "unified_schema": false,
+      "notes": "Grid points, count collinear triples. Not path/graph."
+    },
+    "675": {
+      "type": "graph_completion",
+      "convertible": false,
+      "fields": [],
+      "unified_schema": false,
+      "notes": "Missing hexagon in road network. Pattern matching, not algorithmic."
+    }
+  }
+}

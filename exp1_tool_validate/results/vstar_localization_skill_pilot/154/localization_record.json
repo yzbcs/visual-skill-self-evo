@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "pillar box on the left or right side",
+    "secondary": "telephone booth?\n(A) right.\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      3
+    ],
+    "confidence": "high",
+    "reason": "a red telephone booth (pillar box) is clearly visible in tile T3, located on the right side of the image."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows a brick building with arched windows and a roofline, but there is no pillar box or telephone booth visible in the frame."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

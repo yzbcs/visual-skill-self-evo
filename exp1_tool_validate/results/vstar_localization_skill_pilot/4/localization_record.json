@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "w",
+    "secondary": "",
+    "attribute": "pose"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No object matching 'w' is visible in the image."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

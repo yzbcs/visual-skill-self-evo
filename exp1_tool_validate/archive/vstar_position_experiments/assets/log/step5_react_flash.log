@@ -1,0 +1,85 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+/home/sun/miniconda/lib/python3.13/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/sun/miniconda/lib/python3.13/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+============================================================
+Exp1 v5: Model + Raw Tools (No Strategy)
+============================================================
+Total: 39 questions
+Model: qwen3-vl-flash, Max tool turns: 8
+
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 54/199 [00:00<00:00, 534.82it/s]Loading weights:  54%|█████▍    | 108/199 [00:00<00:00, 460.13it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 770.98it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+/home/sun/miniconda/lib/python3.13/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/sun/miniconda/lib/python3.13/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/sun/miniconda/lib/python3.13/site-packages/groundingdino/models/GroundingDINO/transformer.py:862: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+ID=  4 [direct_attributes   ] GT=C base=A(X) react=A(X) BOTH_WRONG  turns=3  time=19.0s
+ID= 15 [direct_attributes   ] GT=D base=C(X) react={(X) BOTH_WRONG  turns=8  time=26.2s
+ID= 18 [direct_attributes   ] GT=C base=C(O) react=A(X) HURT  turns=2  time=8.6s
+ID= 23 [direct_attributes   ] GT=B base=A(X) react=C(X) BOTH_WRONG  turns=8  time=22.8s
+ID= 25 [direct_attributes   ] GT=D base=A(X) react=A(X) BOTH_WRONG  turns=3  time=9.2s
+ID= 31 [direct_attributes   ] GT=C base=A(X) react=C(O) HELPED  turns=6  time=19.0s
+ID= 34 [direct_attributes   ] GT=A base=C(X) react=A(O) HELPED  turns=5  time=15.8s
+ID= 37 [direct_attributes   ] GT=C base=A(X) react=A(X) BOTH_WRONG  turns=4  time=13.3s
+ID= 44 [direct_attributes   ] GT=D base=A(X) react={(X) BOTH_WRONG  turns=8  time=25.5s
+ID= 45 [direct_attributes   ] GT=D base=B(X) react=B(X) BOTH_WRONG  turns=3  time=9.4s
+ID= 51 [direct_attributes   ] GT=A base=A(O) react=C(X) HURT  turns=8  time=22.8s
+ID= 57 [direct_attributes   ] GT=C base=C(O) react={(X) HURT  turns=8  time=22.8s
+ID= 58 [direct_attributes   ] GT=B base=B(O) react=C(X) HURT  turns=8  time=26.2s
+ID= 69 [direct_attributes   ] GT=C base=A(X) react=C(O) HELPED  turns=8  time=23.7s
+ID= 72 [direct_attributes   ] GT=C base=D(X) react=A(X) BOTH_WRONG  turns=2  time=8.0s
+ID= 77 [direct_attributes   ] GT=C base=A(X) react=A(X) BOTH_WRONG  turns=7  time=16.2s
+ID= 78 [direct_attributes   ] GT=C base=D(X) react=C(O) HELPED  turns=8  time=22.8s
+ID= 80 [direct_attributes   ] GT=A base=A(O) react=A(O) BOTH_OK  turns=3  time=32.6s
+ID= 81 [direct_attributes   ] GT=A base=A(O) react={(X) HURT  turns=8  time=28.6s
+ID= 82 [direct_attributes   ] GT=D base=D(O) react=A(X) HURT  turns=2  time=11.2s
+ID= 99 [direct_attributes   ] GT=D base=A(X) react=A(X) BOTH_WRONG  turns=7  time=29.0s
+ID=110 [direct_attributes   ] GT=D base=D(O) react=B(X) HURT  turns=8  time=21.3s
+ID=120 [relative_position   ] GT=B base=B(O) react=B(O) BOTH_OK  turns=5  time=17.2s
+ID=130 [relative_position   ] GT=B base=B(O) react=C(X) HURT  turns=8  time=19.2s
+ID=132 [relative_position   ] GT=B base=A(X) react=B(O) HELPED  turns=3  time=10.2s
+ID=135 [relative_position   ] GT=B base=A(X) react={(X) BOTH_WRONG  turns=9  time=24.0s
+ID=138 [relative_position   ] GT=A base=A(O) react=A(O) BOTH_OK  turns=2  time=6.3s
+ID=149 [relative_position   ] GT=B base=B(O) react=B(O) BOTH_OK  turns=4  time=10.3s
+ID=151 [relative_position   ] GT=B base=A(X) react=B(O) HELPED  turns=2  time=8.1s
+ID=152 [relative_position   ] GT=A base=A(O) react=C(X) HURT  turns=8  time=25.3s
+ID=153 [relative_position   ] GT=B base=A(X) react={(X) BOTH_WRONG  turns=8  time=27.3s
+ID=154 [relative_position   ] GT=A base=B(X) react=C(X) BOTH_WRONG  turns=8  time=28.7s
+ID=156 [relative_position   ] GT=A base=B(X) react={(X) BOTH_WRONG  turns=8  time=30.3s
+ID=159 [relative_position   ] GT=A base=B(X) react=B(X) BOTH_WRONG  turns=1  time=4.3s
+ID=168 [relative_position   ] GT=B base=B(O) react={(X) HURT  turns=8  time=21.8s
+ID=178 [relative_position   ] GT=B base=A(X) react=C(X) BOTH_WRONG  turns=8  time=36.3s
+ID=179 [relative_position   ] GT=A base=A(O) react={(X) HURT  turns=8  time=32.6s
+ID=184 [relative_position   ] GT=A base=B(X) react=C(X) BOTH_WRONG  turns=8  time=29.0s
+ID=189 [relative_position   ] GT=B base=A(X) react={(X) BOTH_WRONG  turns=8  time=35.1s
+
+============================================================
+COMPARISON
+============================================================
+Baseline (no tools):       15/39 = 38.5%
+ReAct (raw tools, no skill): 10/39 = 25.6%
+v2 (tools + skill):         16/39 = 41.0%
+Helped: 6  Hurt: 11  Net: -5
+[direct_attributes] 22q: baseline=8/22 react=5/22
+[relative_position] 17q: baseline=7/17 react=5/17
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/full_39_v5_react.json

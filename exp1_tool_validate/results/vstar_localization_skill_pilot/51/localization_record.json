@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "h",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      9
+    ],
+    "confidence": "high",
+    "reason": "The letter 'h' is clearly visible on the side of the boat in the bottom-right tile (T9), part of the text 'MOCKBA-101'."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The cropped image shows a boat on water but does not include a helmet or any person wearing one. The target object 'h' (helmet) is not visible."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

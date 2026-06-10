@@ -1,0 +1,320 @@
+{
+  "title": "Triangle Count in Girl Figure",
+  "primitives": [
+    {
+      "type": "polygon",
+      "id": "head",
+      "points": [
+        {
+          "x": 400,
+          "y": 150
+        },
+        {
+          "x": 300,
+          "y": 200
+        },
+        {
+          "x": 500,
+          "y": 200
+        }
+      ],
+      "label": "head",
+      "fill": "white"
+    },
+    {
+      "type": "polygon",
+      "id": "hair",
+      "points": [
+        {
+          "x": 200,
+          "y": 180
+        },
+        {
+          "x": 400,
+          "y": 100
+        },
+        {
+          "x": 600,
+          "y": 180
+        }
+      ],
+      "label": "hair",
+      "fill": "#FF7F00"
+    },
+    {
+      "type": "polygon",
+      "id": "bow",
+      "points": [
+        {
+          "x": 300,
+          "y": 60
+        },
+        {
+          "x": 400,
+          "y": 40
+        },
+        {
+          "x": 500,
+          "y": 60
+        }
+      ],
+      "label": "bow",
+      "fill": "#FF9999"
+    },
+    {
+      "type": "point",
+      "id": "bow-center",
+      "x": 400,
+      "y": 70,
+      "label": "red dot on bow"
+    },
+    {
+      "type": "polygon",
+      "id": "dress-top",
+      "points": [
+        {
+          "x": 250,
+          "y": 300
+        },
+        {
+          "x": 550,
+          "y": 300
+        },
+        {
+          "x": 450,
+          "y": 400
+        },
+        {
+          "x": 350,
+          "y": 400
+        }
+      ],
+      "label": "dress top",
+      "fill": "#90EE90"
+    },
+    {
+      "type": "polygon",
+      "id": "dress-bottom",
+      "points": [
+        {
+          "x": 200,
+          "y": 550
+        },
+        {
+          "x": 600,
+          "y": 550
+        },
+        {
+          "x": 400,
+          "y": 450
+        }
+      ],
+      "label": "dress bottom",
+      "fill": "#90EE90"
+    },
+    {
+      "type": "box",
+      "id": "belt",
+      "x": 300,
+      "y": 400,
+      "w": 200,
+      "h": 20,
+      "label": "belt",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "polygon",
+      "id": "left-arm",
+      "points": [
+        {
+          "x": 150,
+          "y": 350
+        },
+        {
+          "x": 250,
+          "y": 300
+        },
+        {
+          "x": 200,
+          "y": 400
+        }
+      ],
+      "label": "left arm",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "polygon",
+      "id": "right-arm",
+      "points": [
+        {
+          "x": 650,
+          "y": 350
+        },
+        {
+          "x": 550,
+          "y": 300
+        },
+        {
+          "x": 600,
+          "y": 400
+        }
+      ],
+      "label": "right arm",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "box",
+      "id": "left-leg",
+      "x": 300,
+      "y": 650,
+      "w": 30,
+      "h": 100,
+      "label": "left leg",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "box",
+      "id": "right-leg",
+      "x": 470,
+      "y": 650,
+      "w": 30,
+      "h": 100,
+      "label": "right leg",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "polygon",
+      "id": "left-shoe",
+      "points": [
+        {
+          "x": 250,
+          "y": 850
+        },
+        {
+          "x": 350,
+          "y": 800
+        },
+        {
+          "x": 300,
+          "y": 850
+        }
+      ],
+      "label": "left shoe",
+      "fill": "#A0522D"
+    },
+    {
+      "type": "polygon",
+      "id": "right-shoe",
+      "points": [
+        {
+          "x": 450,
+          "y": 850
+        },
+        {
+          "x": 550,
+          "y": 800
+        },
+        {
+          "x": 500,
+          "y": 850
+        }
+      ],
+      "label": "right shoe",
+      "fill": "#A0522D"
+    },
+    {
+      "type": "polygon",
+      "id": "eye-left",
+      "points": [
+        {
+          "x": 375,
+          "y": 160
+        },
+        {
+          "x": 390,
+          "y": 160
+        },
+        {
+          "x": 382,
+          "y": 175
+        }
+      ],
+      "label": "left eye",
+      "fill": "#00BFFF"
+    },
+    {
+      "type": "polygon",
+      "id": "eye-right",
+      "points": [
+        {
+          "x": 430,
+          "y": 160
+        },
+        {
+          "x": 445,
+          "y": 160
+        },
+        {
+          "x": 437,
+          "y": 175
+        }
+      ],
+      "label": "right eye",
+      "fill": "#00BFFF"
+    },
+    {
+      "type": "polygon",
+      "id": "nose",
+      "points": [
+        {
+          "x": 400,
+          "y": 180
+        },
+        {
+          "x": 410,
+          "y": 190
+        },
+        {
+          "x": 390,
+          "y": 190
+        }
+      ],
+      "label": "nose",
+      "fill": "#000000"
+    },
+    {
+      "type": "polygon",
+      "id": "mouth",
+      "points": [
+        {
+          "x": 380,
+          "y": 220
+        },
+        {
+          "x": 420,
+          "y": 220
+        },
+        {
+          "x": 400,
+          "y": 230
+        }
+      ],
+      "label": "mouth",
+      "fill": "#FF0000"
+    },
+    {
+      "type": "point",
+      "id": "button1",
+      "x": 450,
+      "y": 350,
+      "label": "yellow button"
+    },
+    {
+      "type": "point",
+      "id": "button2",
+      "x": 450,
+      "y": 400,
+      "label": "yellow button"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "verdict": "PARTIAL: train works but holdout fails, no transfer",
+  "q92_match": 3,
+  "q1301_match": 0,
+  "results": {
+    "92": {
+      "qid": "92",
+      "gt_answer": "6",
+      "question": "The picture shows a mouse and a piece of cheese. The mouse is only allowed to move to the neighbouring fields in the direction of the arrows. How many paths are there from the mouse to the cheese?\n<im",
+      "valid_n": 3,
+      "match_n": 3,
+      "n_rounds": 3,
+      "results": [
+        {
+          "round": 1,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "all",
+            "grid": {
+              "rows": 3,
+              "cols": 3
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ],
+            "allowed_moves": [
+              "right",
+              "down"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "6",
+          "matches_gt": true,
+          "raw_content": "{\n  \"task\": \"count_paths\",\n  \"path_set\": \"all\",\n  \"grid\": {\"rows\": 3, \"cols\": 3},\n  \"start\": [1, 1],\n  \"target\": [3, 3],\n  \"allowed_moves\": [\"right\", \"down\"],\n  \"blocked_cells\": [],\n  \"blocked_edges\": []\n}",
+          "error": null,
+          "solver_result": {
+            "valid": true,
+            "answer": 6,
+            "path_set": "all",
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "all",
+            "grid": {
+              "rows": 3,
+              "cols": 3
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ],
+            "allowed_moves": [
+              "right",
+              "down"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "6",
+          "matches_gt": true,
+          "raw_content": "{\n  \"task\": \"count_paths\",\n  \"path_set\": \"all\",\n  \"grid\": {\"rows\": 3, \"cols\": 3},\n  \"start\": [1, 1],\n  \"target\": [3, 3],\n  \"allowed_moves\": [\"right\", \"down\"],\n  \"blocked_cells\": [],\n  \"blocked_edges\": []\n}",
+          "error": null,
+          "solver_result": {
+            "valid": true,
+            "answer": 6,
+            "path_set": "all",
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "round": 3,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "all",
+            "grid": {
+              "rows": 3,
+              "cols": 3
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ],
+            "allowed_moves": [
+              "right",
+              "down"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "6",
+          "matches_gt": true,
+          "raw_content": "{\n  \"task\": \"count_paths\",\n  \"path_set\": \"all\",\n  \"grid\": {\"rows\": 3, \"cols\": 3},\n  \"start\": [1, 1],\n  \"target\": [3, 3],\n  \"allowed_moves\": [\"right\", \"down\"],\n  \"blocked_cells\": [],\n  \"blocked_edges\": []\n}",
+          "error": null,
+          "solver_result": {
+            "valid": true,
+            "answer": 6,
+            "path_set": "all",
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ]
+          }
+        }
+      ]
+    },
+    "1301": {
+      "qid": "1301",
+      "gt_answer": "4",
+      "question": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, includi",
+      "valid_n": 3,
+      "match_n": 0,
+      "n_rounds": 3,
+      "results": [
+        {
+          "round": 1,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "shortest",
+            "grid": {
+              "rows": 4,
+              "cols": 4
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              4,
+              4
+            ],
+            "allowed_moves": [
+              "right",
+              "down",
+              "down_right"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "1",
+          "matches_gt": false,
+          "raw_content": "{\n  \"task\": \"count_paths\",\n  \"path_set\": \"shortest\",\n  \"grid\": {\"rows\": 4, \"cols\": 4},\n  \"start\": [1, 1],\n  \"target\": [4, 4],\n  \"allowed_moves\": [\"right\", \"down\", \"down_right\"],\n  \"blocked_cells\": [],\n  \"blocked_edges\": []\n}",
+          "error": null,
+          "solver_result": {
+            "valid": true,
+            "answer": 1,
+            "path_set": "shortest",
+            "shortest_dist": 3,
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "shortest",
+            "grid": {
+              "rows": 4,
+              "cols": 4
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              4,
+              4
+            ],
+            "allowed_moves": [
+              "right",
+              "down",
+              "down_right"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "1",
+          "matches_gt": false,
+          "raw_content": "{\n  \"task\": \"count_paths\",\n  \"path_set\": \"shortest\",\n  \"grid\": {\"rows\": 4, \"cols\": 4},\n  \"start\": [1, 1],\n  \"target\": [4, 4],\n  \"allowed_moves\": [\"right\", \"down\", \"down_right\"],\n  \"blocked_cells\": [],\n  \"blocked_edges\": []\n}",
+          "error": null,
+          "solver_result": {
+            "valid": true,
+            "answer": 1,
+            "path_set": "shortest",
+            "shortest_dist": 3,
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "round": 3,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "shortest",
+            "grid": {
+              "rows": 4,
+              "cols": 4
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              4,
+              4
+            ],
+            "allowed_moves": [
+              "right",
+              "down",
+              "down_right"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "1",
+          "matches_gt": false,
+          "raw_content": "{\n  \"task\": \"count_paths\",\n  \"path_set\": \"shortest\",\n  \"grid\": {\"rows\": 4, \"cols\": 4},\n  \"start\": [1, 1],\n  \"target\": [4, 4],\n  \"allowed_moves\": [\"right\", \"down\", \"down_right\"],\n  \"blocked_cells\": [],\n  \"blocked_edges\": []\n}",
+          "error": null,
+          "solver_result": {
+            "valid": true,
+            "answer": 1,
+            "path_set": "shortest",
+            "shortest_dist": 3,
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              4,
+              4
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

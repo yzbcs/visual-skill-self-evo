@@ -1,0 +1,859 @@
+{
+  "n_rounds": 3,
+  "n_questions": 15,
+  "n_stable_c": 3,
+  "n_strong_c": 2,
+  "n_visual_specific": 3,
+  "n_stable_b": 3,
+  "verdict": "STOP: B ≥ C, visual intermediate has no independent value",
+  "per_question": {
+    "90": {
+      "gt": "E",
+      "baseline_correct": false,
+      "a_correct_n": 3,
+      "b_correct_n": 0,
+      "c_correct_n": 2,
+      "stable_help_c": true,
+      "strong_help_c": false,
+      "visual_specific": true,
+      "stable_help_b": false,
+      "a_preds": [
+        "E",
+        "E",
+        "E"
+      ],
+      "b_preds": [
+        null,
+        null,
+        null
+      ],
+      "c_preds": [
+        null,
+        "E",
+        "E"
+      ]
+    },
+    "35": {
+      "gt": "3",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 3,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": true,
+      "a_preds": [
+        "4",
+        "4",
+        "4"
+      ],
+      "b_preds": [
+        "3",
+        "3",
+        "3"
+      ],
+      "c_preds": [
+        null,
+        null,
+        null
+      ]
+    },
+    "99": {
+      "gt": "C",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "E",
+        "E",
+        "E"
+      ],
+      "b_preds": [
+        "A",
+        "A",
+        "A"
+      ],
+      "c_preds": [
+        "B",
+        "B",
+        "B"
+      ]
+    },
+    "92": {
+      "gt": "6",
+      "baseline_correct": false,
+      "a_correct_n": 3,
+      "b_correct_n": 1,
+      "c_correct_n": 3,
+      "stable_help_c": true,
+      "strong_help_c": true,
+      "visual_specific": true,
+      "stable_help_b": false,
+      "a_preds": [
+        "6",
+        "6",
+        "6"
+      ],
+      "b_preds": [
+        null,
+        "6",
+        null
+      ],
+      "c_preds": [
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    "1301": {
+      "gt": "4",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "6",
+        "6",
+        "6"
+      ],
+      "b_preds": [
+        null,
+        null,
+        null
+      ],
+      "c_preds": [
+        null,
+        null,
+        null
+      ]
+    },
+    "210": {
+      "gt": "20",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "8",
+        "8",
+        "8"
+      ],
+      "b_preds": [
+        "8",
+        "8",
+        "8"
+      ],
+      "c_preds": [
+        "24",
+        "24",
+        "24"
+      ]
+    },
+    "157": {
+      "gt": "B",
+      "baseline_correct": false,
+      "a_correct_n": 3,
+      "b_correct_n": 3,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": true,
+      "a_preds": [
+        "B",
+        "B",
+        "B"
+      ],
+      "b_preds": [
+        "B",
+        "B",
+        "B"
+      ],
+      "c_preds": [
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    "231": {
+      "gt": "C",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "B",
+        "B",
+        "B"
+      ],
+      "b_preds": [
+        null,
+        null,
+        null
+      ],
+      "c_preds": [
+        null,
+        null,
+        null
+      ]
+    },
+    "126": {
+      "gt": "12",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 3,
+      "stable_help_c": true,
+      "strong_help_c": true,
+      "visual_specific": true,
+      "stable_help_b": false,
+      "a_preds": [
+        "2",
+        "2",
+        "2"
+      ],
+      "b_preds": [
+        "8",
+        "8",
+        "8"
+      ],
+      "c_preds": [
+        "12",
+        "12",
+        "12"
+      ]
+    },
+    "213": {
+      "gt": "D",
+      "baseline_correct": false,
+      "a_correct_n": 3,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "D",
+        "D",
+        "D"
+      ],
+      "b_preds": [
+        null,
+        null,
+        null
+      ],
+      "c_preds": [
+        null,
+        null,
+        null
+      ]
+    },
+    "286": {
+      "gt": "E",
+      "baseline_correct": false,
+      "a_correct_n": 3,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "E",
+        "E",
+        "E"
+      ],
+      "b_preds": [
+        null,
+        null,
+        null
+      ],
+      "c_preds": [
+        null,
+        null,
+        null
+      ]
+    },
+    "59": {
+      "gt": "C",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        null,
+        null,
+        null
+      ],
+      "b_preds": [
+        "A",
+        "A",
+        "A"
+      ],
+      "c_preds": [
+        null,
+        null,
+        null
+      ]
+    },
+    "4": {
+      "gt": "6",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "2",
+        "2",
+        "2"
+      ],
+      "b_preds": [
+        "3",
+        "3",
+        "3"
+      ],
+      "c_preds": [
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    "41": {
+      "gt": "5",
+      "baseline_correct": false,
+      "a_correct_n": 0,
+      "b_correct_n": 0,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": false,
+      "a_preds": [
+        "7",
+        "7",
+        "7"
+      ],
+      "b_preds": [
+        "7",
+        "7",
+        "7"
+      ],
+      "c_preds": [
+        "12",
+        "12",
+        "12"
+      ]
+    },
+    "11": {
+      "gt": "7",
+      "baseline_correct": false,
+      "a_correct_n": 3,
+      "b_correct_n": 3,
+      "c_correct_n": 0,
+      "stable_help_c": false,
+      "strong_help_c": false,
+      "visual_specific": false,
+      "stable_help_b": true,
+      "a_preds": [
+        "7",
+        "7",
+        "7"
+      ],
+      "b_preds": [
+        "7",
+        "7",
+        "7"
+      ],
+      "c_preds": [
+        "6",
+        "18",
+        "18"
+      ]
+    }
+  },
+  "raw_rounds": [
+    {
+      "90": {
+        "a_pred": "E",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "To determine the order in which the cards are collected (top to bottom), we need to identify which card is on top of which — i.e., which card covers parts of others.\n\nLet’s analyze overlaps:\n\n- Card 5",
+        "c_raw": "Looking at the top image, it shows a \"Card Stacking Structure (top-to-bottom reading)\" with a diagram on the right that explicitly lists the order from topmost to bottommost: 5 → 2 → 3 → 1 → 4. The la"
+      },
+      "35": {
+        "a_pred": "4",
+        "b_pred": "3",
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: 3\n\nThe description explicitly states the order from top to bottom is: 6, 1, 7, 4, 3, 5, 2. Since there are 7 sticks, the middle one is the 4th in this sequence (positions 1 through 7), which i",
+        "c_raw": "ANSWER: Stick 3\n\nThe top diagram explicitly lists the stick layer order from top to bottom: Stick 6 (top), then Stick 1, Stick 7, Stick 4, **Stick 3 (MIDDLE)**, Stick 5, and Stick 2 (bottom). Since th"
+      },
+      "99": {
+        "a_pred": "E",
+        "b_pred": "A",
+        "c_pred": "B",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: A\n\nThe white triangle is on top of all other shapes in the stack (it covers parts of the beige rectangle, the brown rectangle, and the beige pentagon), meaning it was placed last. The beige pe",
+        "c_raw": "ANSWER: B\n\nThe top image shows the stacking order from top to bottom as: 1. Piece A, 2. Piece B, 3. Piece C, 4. Piece D, 5. Piece E. Since the question asks for the *second piece she put on the table*"
+      },
+      "92": {
+        "a_pred": "6",
+        "b_pred": null,
+        "c_pred": "6",
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "The mouse starts at the top-left cell (row 0, column 0), and the cheese is at the bottom-right cell (row 2, column 2) in a 3×3 grid. The mouse can only move right or down (as indicated by the arrows: ",
+        "c_raw": "ANSWER: 6\n\nThe top image shows a 3×3 grid with arrows indicating allowed moves: red arrows = down, blue arrows = right. The mouse (S) is at the top-left corner (row 1, column 1), and the cheese (E) is"
+      },
+      "1301": {
+        "a_pred": "6",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "The grid is 4×4, meaning there are 4 rows and 4 columns of squares. The king starts at the top-left square (row 1, column 1) and must reach the bottom-right square (row 4, column 4). To minimize moves",
+        "c_raw": "The top image shows a 4×4 grid (so 4 rows and 4 columns of cells), with S in the top-left cell and E in the bottom-right cell. The king moves to any adjacent cell (8 directions: up/down/left/right/dia"
+      },
+      "210": {
+        "a_pred": "8",
+        "b_pred": "8",
+        "c_pred": "24",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 8\n\nThere are 4 horizontal lines (each with 4 points), each contributing C(4,3) = 4 collinear triples → 4 × 4 = 16.  \nThere are 3 vertical lines (each with 3 points), each contributing C(3,3) =",
+        "c_raw": "ANSWER: 24\n\nThe 3×4 grid has 3 rows and 4 columns (12 points total). We count collinear triples in three directions:\n\n- Horizontal: Each row has 4 points, so number of ways to choose 3 collinear point"
+      },
+      "157": {
+        "a_pred": "B",
+        "b_pred": "B",
+        "c_pred": "A",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: B\n\nWhen the paper is folded in half (as shown by the dashed line), and two holes are stamped on the folded side — one circle near the top and one square near the bottom — unfolding it creates ",
+        "c_raw": "ANSWER: A\n\nThe top image shows the “Paper Fold — Hole Mirror Effect” rule: each hole mirrors across the fold line. In the bottom image, the paper is folded vertically (as indicated by the dashed line "
+      },
+      "231": {
+        "a_pred": "B",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "Looking at the folding process: the strip is folded three times, and the angle α = 70° is given at the initial orientation (with a dashed line indicating a reference direction). In paper folding, each",
+        "c_raw": "Looking at the bottom image, we see a paper strip folded three times, and the angle α = 70° is shown on the original strip before folding. The key is to understand how folding creates symmetric angles"
+      },
+      "126": {
+        "a_pred": "2",
+        "b_pred": "8",
+        "c_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "ANSWER: 8\n\nThe ribbon is folded into 4 layers (visible as 4 horizontal “bands” of the ribbon, each with a top and bottom edge, but actually the cut goes through 4 distinct parallel segments — counting",
+        "c_raw": "ANSWER: 12  \nThe ribbon is folded into 6 layers, and one cut goes through all layers simultaneously. Since each layer produces 2 separate pieces when cut, and there are 6 layers, the total number of p"
+      },
+      "213": {
+        "a_pred": "D",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "We are given square $ABCD$ with side length 1, so area = 1. Let’s assign coordinates to make computation precise:\n\n- Let $A = (0,0)$, $B = (1,0)$, $C = (1,1)$, $D = (0,1)$.\n- Since $M$ is the midpoint",
+        "c_raw": "The top image shows a square ABCD with side length 1, M the midpoint of AB, and the shaded region being the polygon D-M-B-C (a quadrilateral), bounded by lines D→M, D→B, and M→C — but actually, from t"
+      },
+      "286": {
+        "a_pred": "E",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "The angle between a tangent and a secant drawn from an external point X is equal to half the difference of the intercepted arcs. Here, the tangent touches at P, and the secant passes through A and B o",
+        "c_raw": "The problem gives the formula for the angle between a secant and a tangent:  \nangle = (arc_AP - arc_BP) / 2.\n\nGiven:  \narc_AP = 20  \narc_BP = 16  \n\nSo,  \nangle AXP = (20 − 16) / 2 = 4 / 2 = 2.\n\nBut wa"
+      },
+      "59": {
+        "a_pred": null,
+        "b_pred": "A",
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: A\n\nThe cube in <image1> shows two views. In the left cube, we see the top face (a square with a smaller square inside), the front face (a horizontal line dividing the face), and the right face",
+        "c_raw": "Looking at the cube net, we can determine face adjacencies. The net shows: top above front, bottom below front, left and right adjacent to front, and back opposite front.\n\nPosition 1 shows: front, top"
+      },
+      "4": {
+        "a_pred": "2",
+        "b_pred": "3",
+        "c_pred": "5",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 3  \nThe image contains the digits 0 (in the eyes), 5 (on the nose), and 9 (in the tail), making three distinct digits. The body and feet are formed by shapes that are not digits (e.g., the bod",
+        "c_raw": "ANSWER: 5  \nThe digits visibly present in the cat image are 0 (in the eyes), 5 (on the face), and the tail appears to be shaped like a 9 (as indicated in the text: '9' — appears in: tail?), and the bo"
+      },
+      "41": {
+        "a_pred": "7",
+        "b_pred": "7",
+        "c_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 7\n\nThe figure contains: 1 triangle for the nose, 2 triangles for the bow (left and right flaps), 2 triangles for the arms (each arm is a triangle), 1 triangle for the dress top (the green uppe",
+        "c_raw": "ANSWER: 12\n\nThe top image shows 5 labeled triangles (T1–T5) as examples, and the text says “there may be more.” In the bottom girl figure, we count: head (1), hair (2 sides → 2 triangles), bow (2 tria"
+      },
+      "11": {
+        "a_pred": "7",
+        "b_pred": "7",
+        "c_pred": "6",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: 7\n\nThe original construction is a 3×3×2 rectangular prism, which contains 3 × 3 × 2 = 18 cubes. In the lower picture, we count the visible cubes: bottom layer has 9 cubes (since it's mostly fu",
+        "c_raw": "ANSWER: 6\n\nThe original construction (top image) is a 3×3×2 block, totaling 18 cubes. The bottom image shows the remaining structure after Lily removed some cubes; by counting the visible cubes in the"
+      }
+    },
+    {
+      "90": {
+        "a_pred": "E",
+        "b_pred": null,
+        "c_pred": "E",
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "To determine the order in which the cards are collected (from top to bottom), we need to identify which card is on top of which — i.e., which card covers parts of others.\n\nLet’s analyze overlaps:\n\n- C",
+        "c_raw": "ANSWER: E\n\nLooking at the top-to-bottom reading diagram on the right side of the top image, the stack is shown as 5 (topmost) → 2 → 3 → 1 → 4 (bottommost). Since the cards are collected “up from top t"
+      },
+      "35": {
+        "a_pred": "4",
+        "b_pred": "3",
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: 3\n\nThe description explicitly states the order from top to bottom is: 6, 1, 7, 4, 3, 5, 2. Since there are 7 sticks, the middle one is the 4th in this sequence (positions 1 through 7), which i",
+        "c_raw": "ANSWER: Stick 3\n\nThe top diagram explicitly lists the stick layer order from top to bottom: Stick 6 (top), then Stick 1, Stick 7, Stick 4, **Stick 3 (MIDDLE)**, Stick 5, Stick 2 (bottom). Since there "
+      },
+      "99": {
+        "a_pred": "E",
+        "b_pred": "A",
+        "c_pred": "B",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: A\n\nThe white triangle is on top of all other shapes in the stack (it covers parts of the beige rectangle, the brown rectangle, and the beige pentagon), meaning it was placed last. The beige pe",
+        "c_raw": "ANSWER: B\n\nThe top image shows the stacking order from top to bottom as: 1. Piece A, 2. Piece B, 3. Piece C, 4. Piece D, 5. Piece E. Since the pieces are stacked with A on top and E at the bottom, the"
+      },
+      "92": {
+        "a_pred": "6",
+        "b_pred": "6",
+        "c_pred": "6",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": true,
+        "b_raw": "The mouse starts at the top-left cell (row 1, column 1), and the cheese is at the bottom-right cell (row 3, column 3). The mouse can only move right or down (as indicated by the arrows: right arrow ab",
+        "c_raw": "ANSWER: 6\n\nThe top image shows a 3×3 grid with arrows indicating allowed moves: red arrows = down, blue arrows = right. The mouse (S) is at the top-left corner (row 1, column 1), and the cheese (E) is"
+      },
+      "1301": {
+        "a_pred": "6",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "The grid is 4×4, meaning there are 4 rows and 4 columns of squares. The king starts at the top-left square (row 1, column 1) and must reach the bottom-right square (row 4, column 4). To minimize moves",
+        "c_raw": "The top image shows a 4×4 grid (so 4 rows and 4 columns of cells), with S in the top-left cell and E in the bottom-right cell. The king moves to any adjacent cell (8 directions: up/down/left/right + 4"
+      },
+      "210": {
+        "a_pred": "8",
+        "b_pred": "8",
+        "c_pred": "24",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 8\n\nThere are 4 horizontal lines (each with 4 points), each contributing C(4,3) = 4 collinear triples → 4 × 4 = 16.  \nThere are 3 vertical lines (each with 3 points), each contributing C(3,3) =",
+        "c_raw": "ANSWER: 24\n\nThe 3×4 grid has 3 rows and 4 columns (12 points total). We count collinear triples in three directions:\n\n- Horizontal: Each row has 4 points, so number of ways to choose 3 collinear point"
+      },
+      "157": {
+        "a_pred": "B",
+        "b_pred": "B",
+        "c_pred": "A",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: B\n\nWhen the paper is folded in half (as shown by the dashed line), and two holes are stamped on the folded side — one circle near the top and one square near the bottom — unfolding it creates ",
+        "c_raw": "ANSWER: A\n\nThe top image shows the “Paper Fold — Hole Mirror Effect” where folding creates mirror images across the fold line. In the bottom image, the paper is folded vertically (as indicated by the "
+      },
+      "231": {
+        "a_pred": "B",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "Looking at the folding process: the strip is folded three times, and the key is to track how angles are preserved or reflected through each fold.\n\nIn paper folding, when you fold a strip, the angle be",
+        "c_raw": "Looking at the bottom image, we see a paper strip folded three times, and the angle α = 70° is shown on the original (unfolded) strip. The key is to understand how folding creates symmetric angles.\n\nI"
+      },
+      "126": {
+        "a_pred": "2",
+        "b_pred": "8",
+        "c_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "ANSWER: 8\n\nThe ribbon is folded into 4 layers (visible as 4 horizontal “bands” of the ribbon, each with a top and bottom edge, but actually the cut goes through 4 distinct parallel segments — counting",
+        "c_raw": "ANSWER: 12  \nThe ribbon is folded into 6 layers, and one cut goes through all layers simultaneously. Since each layer produces 2 separate pieces when cut, and there are 6 layers, the total number of p"
+      },
+      "213": {
+        "a_pred": "D",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "We are given square $ABCD$ with side length 1, so area = 1. Let’s assign coordinates to make computation precise:\n\n- Let $A = (0,0)$, $B = (1,0)$, $C = (1,1)$, $D = (0,1)$.\n- Since $M$ is the midpoint",
+        "c_raw": "The top image shows a square ABCD with side length 1, M the midpoint of AB, and the shaded region being the polygon D-M-B-C (a quadrilateral), bounded by lines D→M, D→B, and M→C. The bottom image appe"
+      },
+      "286": {
+        "a_pred": "E",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "The angle between a tangent and a secant drawn from an external point X is equal to half the difference of the intercepted arcs. Here, the tangent touches at P, and the secant passes through A and B o",
+        "c_raw": "The problem gives the formula for the angle between a secant and a tangent:  \nangle = (arc_AP - arc_BP) / 2.\n\nGiven:  \narc_AP = 20  \narc_BP = 16  \n\nSo,  \nangle AXP = (20 - 16) / 2 = 4 / 2 = 2.\n\nBut wa"
+      },
+      "59": {
+        "a_pred": null,
+        "b_pred": "A",
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: A\n\nThe cube in <image1> shows two views: left cube (top, front, right faces visible) and right cube (top, front, left faces visible). From the left cube, top face has a square-within-square (i",
+        "c_raw": "Looking at the cube net, we can determine face adjacencies. The net shows: top above front, bottom below front, left and right adjacent to front, and back below bottom.\n\nPosition 1 shows: front, top, "
+      },
+      "4": {
+        "a_pred": "2",
+        "b_pred": "3",
+        "c_pred": "5",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 3  \nThe image contains the digits 0 (in the eyes), 5 (on the nose), and 9 (in the tail), making three distinct digits. The body and feet are formed by shapes that are not digits (e.g., the bod",
+        "c_raw": "ANSWER: 5  \nThe digits visibly present in the cat image are 0 (in the eyes), 1 (in the body parts — though not clearly visible, the problem lists '1' as appearing in body parts and the image shows a p"
+      },
+      "41": {
+        "a_pred": "7",
+        "b_pred": "7",
+        "c_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 7\n\nThe figure contains: 1 triangle for the nose, 2 triangles for the bow (left and right flaps), 2 triangles for the arms (each arm is a triangle), 1 triangle for the dress top (the green uppe",
+        "c_raw": "ANSWER: 12\n\nThe top image shows 5 labeled triangles (T1–T5) as examples, and the text says “there may be more.” In the bottom girl figure, we count: head (1), hair (2 left/right sides of hair), bow (2"
+      },
+      "11": {
+        "a_pred": "7",
+        "b_pred": "7",
+        "c_pred": "18",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: 7\n\nThe original construction is a 3×3×2 rectangular prism, which contains 3 × 3 × 2 = 18 cubes. In the lower picture, we count the visible cubes: bottom layer has 9 cubes (since it's mostly fu",
+        "c_raw": "ANSWER: 18\n\nThe top image shows the original 3×3×2 block, which contains 3×3×2 = 18 cubes total. The bottom image shows the modified structure after Lily removed some cubes. The problem statement expl"
+      }
+    },
+    {
+      "90": {
+        "a_pred": "E",
+        "b_pred": null,
+        "c_pred": "E",
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "To determine the order in which the cards are collected (top to bottom), we need to identify which card is on top of which — i.e., which card covers parts of others.\n\nLet’s analyze overlaps:\n\n- Card 5",
+        "c_raw": "ANSWER: E  \nThe top image shows the stacking order from top to bottom as 5 → 2 → 3 → 1 → 4 (with 5 on top, then 2, then 3, then 1, then 4 at the bottom). The question says cards are collected “up from"
+      },
+      "35": {
+        "a_pred": "4",
+        "b_pred": "3",
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: 3\n\nThe description explicitly states the order from top to bottom is: 6, 1, 7, 4, 3, 5, 2. Since there are 7 sticks, the middle one is the 4th in this sequence (positions 1 through 7), which i",
+        "c_raw": "ANSWER: Stick 3\n\nThe top diagram explicitly lists the stick layer order from top to bottom: Stick 6 (top), then Stick 1, Stick 7, Stick 4, **Stick 3 (MIDDLE)**, Stick 5, and Stick 2 (bottom). Since th"
+      },
+      "99": {
+        "a_pred": "E",
+        "b_pred": "A",
+        "c_pred": "B",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: A\n\nThe white triangle is on top of all other pieces (it covers parts of the beige rectangle, the brown rectangle, and the beige pentagon), meaning it was placed last. The beige pentagon is ben",
+        "c_raw": "ANSWER: B\n\nThe top image shows the stacking order from top to bottom as: 1. Piece A, 2. Piece B, 3. Piece C, 4. Piece D, 5. Piece E. Since the question asks for the *second piece she put on the table*"
+      },
+      "92": {
+        "a_pred": "6",
+        "b_pred": null,
+        "c_pred": "6",
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "The mouse starts at the top-left cell (row 0, column 0), and the cheese is at the bottom-right cell (row 2, column 2) in a 3×3 grid. The mouse can only move right or down (as indicated by the arrows: ",
+        "c_raw": "ANSWER: 6\n\nThe top image shows a 3×3 grid with arrows indicating allowed moves: red arrows = down, blue arrows = right. The mouse (S) is at the top-left corner (row 1, column 1), and the cheese (E) is"
+      },
+      "1301": {
+        "a_pred": "6",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "The grid is 4×4, meaning there are 4 rows and 4 columns of squares. The king starts at the top-left square (row 1, column 1) and must reach the bottom-right square (row 4, column 4). To minimize moves",
+        "c_raw": "The top image shows a 4×4 grid (so 4 rows and 4 columns of cells), with S in the top-left cell and E in the bottom-right cell. The king moves to any adjacent cell (8 directions), so shortest path mean"
+      },
+      "210": {
+        "a_pred": "8",
+        "b_pred": "8",
+        "c_pred": "24",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 8\n\nThere are 4 horizontal lines (each with 4 points), each contributing C(4,3) = 4 collinear triples → 4 × 4 = 16.  \nThere are 3 vertical lines (each with 3 points), each contributing C(3,3) =",
+        "c_raw": "ANSWER: 24\n\nThe 3×4 grid has 3 rows and 4 columns (12 points total). We count collinear triples in three directions:\n\n- Horizontal: Each row has 4 points, so number of ways to choose 3 collinear point"
+      },
+      "157": {
+        "a_pred": "B",
+        "b_pred": "B",
+        "c_pred": "A",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: B\n\nThe original folded paper (as shown in <image1>) has a black circle in the top half and a black square in the bottom half of the *right* side (since the right panel shows the folded state w",
+        "c_raw": "ANSWER: A\n\nThe top image shows the “Paper Fold — Hole Mirror Effect” where folding creates mirror images across the fold line. In the bottom image, the paper is folded vertically (as indicated by the "
+      },
+      "231": {
+        "a_pred": "B",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "Looking at the folding process: the strip is folded three times, and the key is to track how angles are preserved or reflected through each fold.\n\nIn paper folding, when you fold a strip, the angle be",
+        "c_raw": "Looking at the bottom image, we see a paper strip folded three times, and the angle α = 70° is shown on the original strip before folding. The key is to understand how folding creates symmetric angles"
+      },
+      "126": {
+        "a_pred": "2",
+        "b_pred": "8",
+        "c_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": true,
+        "b_raw": "ANSWER: 8\n\nThe ribbon is folded into 4 layers (visible as 4 horizontal “bands” of the ribbon, each with a top and bottom edge, but actually the cut goes through 4 distinct parallel segments — counting",
+        "c_raw": "ANSWER: 12\n\nThe ribbon is folded into 6 layers, and one cut goes through all layers simultaneously. Since each layer produces 2 separate pieces when cut, and there are 6 layers, the total number of pi"
+      },
+      "213": {
+        "a_pred": "D",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "We are given square $ABCD$ with side length 1, so area = 1. Let’s assign coordinates to make computation precise:\n\n- Let $A = (0,0)$, $B = (1,0)$, $C = (1,1)$, $D = (0,1)$.\n- Since $M$ is the midpoint",
+        "c_raw": "The top image shows a square ABCD with side length 1, M the midpoint of AB, and the shaded region being the polygon D-M-B-C (a quadrilateral), bounded by lines D→M, D→B, and M→C. The bottom image appe"
+      },
+      "286": {
+        "a_pred": "E",
+        "b_pred": null,
+        "c_pred": null,
+        "a_correct": true,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "The angle between a tangent and a secant drawn from an external point X is equal to half the difference of the intercepted arcs. Here, the tangent touches at P, and the secant passes through A and B o",
+        "c_raw": "The problem gives the formula for the angle between a secant and a tangent:  \nangle = (arc_AP - arc_BP) / 2.\n\nGiven:  \narc_AP = 20  \narc_BP = 16  \n\nSo,  \nangle AXP = (20 - 16) / 2 = 4 / 2 = 2.\n\nBut wa"
+      },
+      "59": {
+        "a_pred": null,
+        "b_pred": "A",
+        "c_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: A\n\nThe cube in <image1> shows two views. In the left cube, we see the top face (a square with a smaller square inside), the front face (a horizontal line dividing the face), and the right face",
+        "c_raw": "Looking at the cube net, we can identify the face adjacencies: front is adjacent to top, bottom, left, and right; top is adjacent to front, left, right, and back (since top and bottom are opposite); b"
+      },
+      "4": {
+        "a_pred": "2",
+        "b_pred": "3",
+        "c_pred": "5",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 3  \nThe image contains the digits 0 (in the eyes), 5 (on the nose), and 9 (in the tail), making three distinct digits. The body and feet are formed by shapes that are not digits (e.g., ovals, ",
+        "c_raw": "ANSWER: 5  \nThe digits visibly present in the cat image are 0 (in the eyes), 5 (on the face), and the tail appears to be shaped like a 9 (as indicated in the text: '9' — appears in: tail?), and the bo"
+      },
+      "41": {
+        "a_pred": "7",
+        "b_pred": "7",
+        "c_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "c_correct": false,
+        "b_raw": "ANSWER: 7\n\nThe figure contains: 1 triangle for the nose, 2 triangles for the bow (left and right flaps), 2 triangles for the arms (each arm is a triangle), 1 triangle for the dress top (inverted), and",
+        "c_raw": "ANSWER: 12\n\nThe top image shows 5 labeled triangles (T1–T5) as examples, and the text says “there may be more.” In the bottom girl figure, we count: head (1), hair (2 sides = 2 triangles), bow (2 tria"
+      },
+      "11": {
+        "a_pred": "7",
+        "b_pred": "7",
+        "c_pred": "18",
+        "a_correct": true,
+        "b_correct": true,
+        "c_correct": false,
+        "b_raw": "ANSWER: 7\n\nThe original construction is a 3×3×2 rectangular prism, which contains 3 × 3 × 2 = 18 cubes. In the lower picture, we count the visible cubes: bottom layer has 9 cubes (since it's mostly fu",
+        "c_raw": "ANSWER: 18\n\nThe top image shows the original 3×3×2 block, which contains 3 × 3 × 2 = 18 cubes total. The bottom image shows the modified structure after Lily removed some cubes. The text explicitly st"
+      }
+    }
+  ]
+}

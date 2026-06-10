@@ -1,0 +1,121 @@
+{
+  "title": "String Knot Probability with Coins",
+  "primitives": [
+    {
+      "type": "label",
+      "id": "label1",
+      "text": "<image1>:",
+      "x": 30,
+      "y": 20
+    },
+    {
+      "type": "line",
+      "id": "line1",
+      "points": [
+        {
+          "x": 380,
+          "y": 70
+        },
+        {
+          "x": 420,
+          "y": 110
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "line2",
+      "points": [
+        {
+          "x": 380,
+          "y": 110
+        },
+        {
+          "x": 420,
+          "y": 70
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "label",
+      "id": "label2",
+      "text": "<image2>:",
+      "x": 30,
+      "y": 150
+    },
+    {
+      "type": "line",
+      "id": "line3",
+      "points": [
+        {
+          "x": 380,
+          "y": 160
+        },
+        {
+          "x": 420,
+          "y": 200
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "line4",
+      "points": [
+        {
+          "x": 380,
+          "y": 200
+        },
+        {
+          "x": 420,
+          "y": 160
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "label",
+      "id": "label3",
+      "text": "<image3>:",
+      "x": 30,
+      "y": 290
+    },
+    {
+      "type": "graph",
+      "id": "graph1",
+      "nodes": [
+        {
+          "id": "node1",
+          "label": "1"
+        },
+        {
+          "id": "node2",
+          "label": "1"
+        },
+        {
+          "id": "node3",
+          "label": "1"
+        }
+      ],
+      "edges": [
+        {
+          "from": "node1",
+          "to": "node2",
+          "label": "string"
+        },
+        {
+          "from": "node2",
+          "to": "node3",
+          "label": "string"
+        },
+        {
+          "from": "node3",
+          "to": "node1",
+          "label": "string"
+        }
+      ]
+    }
+  ]
+}

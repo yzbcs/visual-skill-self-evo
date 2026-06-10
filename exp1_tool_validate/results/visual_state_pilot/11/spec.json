@@ -1,0 +1,55 @@
+{
+  "title": "Cubes removed from 3x3x2 block to form L-shaped structure",
+  "primitives": [
+    {
+      "type": "box",
+      "id": "original_block",
+      "x": 64,
+      "y": 24,
+      "w": 672,
+      "h": 384,
+      "label": "original 3x3x2 cube block",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "box",
+      "id": "remaining_structure",
+      "x": 64,
+      "y": 512,
+      "w": 672,
+      "h": 384,
+      "label": "remaining structure after removal",
+      "fill": "#FFFFFF"
+    },
+    {
+      "type": "label",
+      "id": "original_count_label",
+      "text": "9 cubes in top layer, 9 in bottom = 18 total",
+      "x": 384,
+      "y": 220,
+      "label": "original total cubes"
+    },
+    {
+      "type": "label",
+      "id": "remaining_count_label",
+      "text": "count remaining cubes in lower figure",
+      "x": 384,
+      "y": 680,
+      "label": "remaining cubes count"
+    },
+    {
+      "type": "relation",
+      "id": "original_total",
+      "subject": "original_block",
+      "relation": "has",
+      "object": "18 cubes"
+    },
+    {
+      "type": "relation",
+      "id": "remaining_cubes",
+      "subject": "remaining_structure",
+      "relation": "contains",
+      "object": "14 cubes"
+    }
+  ]
+}

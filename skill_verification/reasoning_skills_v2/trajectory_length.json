@@ -1,0 +1,9 @@
+{
+  "name": "运动轨迹长度计算",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": "rolled around, rolling, trajectory, path length, around a square",
+  "tools": ["trace_path_length", "match_to_options"],
+  "action": "解决滚动轨迹长度问题：\n1. 从图片中提取正方形边长（unit square = 1）、等边三角形边长 b、P点位置\n2. 判断P点是顶点(vertex)还是中心(center)\n3. 用 trace_path_length(square_side=1, triangle_side=b, point_type='vertex'或'center', num_rolls=圈数) 计算\n4. 用 match_to_options(计算结果, 选项列表) 匹配正确答案\n\n重要：square_side 固定为 1（unit square）。num_rolls=1 表示完整绕正方形一圈。",
+  "example": "等边三角形绕正方形一圈，轨迹长度 trace_path_length(1, 2, 'vertex', 1) → 计算后用 match_to_options 匹配选项"
+}

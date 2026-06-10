@@ -1,0 +1,22 @@
+{
+  "task": "count_paths",
+  "path_set": "all",
+  "grid": {
+    "rows": 3,
+    "cols": 3
+  },
+  "start": [
+    1,
+    1
+  ],
+  "target": [
+    3,
+    3
+  ],
+  "allowed_moves": [
+    "right",
+    "down"
+  ],
+  "blocked_cells": [],
+  "blocked_edges": []
+}

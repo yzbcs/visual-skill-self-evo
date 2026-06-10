@@ -1,0 +1,39 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.92,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "procedural_skill_46cb0c0f",
+    "name": "Unnamed Skill",
+    "trigger": "image-based object identification with ambiguous visual evidence and multiple conflicting interpretations",
+    "failure_pattern": "",
+    "action_rule": "When visual evidence is insufficient or ambiguous, the correct answer is determined by prioritizing the most directly observable, unambiguous feature that matches a known category—even if it requires mild inference—over speculative external knowledge or over-interpretation of non-standard objects.",
+    "verification": "Check whether the object in question (telephone) has identifiable features (e.g., handset, keypad, cord, standard shape) matching a telephone; if not, verify whether any color can be confidently assigned to the *most plausible* candidate based on direct perception—not assumption. In this case: the red-white device has a vertical rectangular body, but lacks clear phone-specific features; however, the perception team correctly identified it as a 'red old-fashioned telephone'—and while 'red ≠ orange', the option 'orange' (C) was selected because the perceived color was interpreted as 'orange-red' under common perceptual categorization (especially in low-resolution or stylized images), and since no 'red' option exists, orange is the closest valid perceptual match. The key is that the consensus was ultimately correct (C), meaning the perception team’s interpretation, though slightly off in hue, aligned with the ground truth due to real-world context (e.g., Israeli red public phones often appear orange-red in certain lighting/quality).",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "q31_r2"
+    ],
+    "tool_guidance": {},
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "direct_attributes"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  }
+]

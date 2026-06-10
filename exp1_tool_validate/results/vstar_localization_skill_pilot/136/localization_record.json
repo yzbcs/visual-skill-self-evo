@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "dog on the left or right side",
+    "secondary": "river?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No dog is visible in any of the tiles. The image shows a river scene with boats, cars, trees, and buildings, but no dog is present on either side."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

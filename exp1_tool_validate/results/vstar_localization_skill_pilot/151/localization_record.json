@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "red chair on the left or right side",
+    "secondary": "road?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No red chair is visible in any of the tiles. There is a red flag on the left side (T1), but no red chair. The road is present across multiple tiles, but the target object (red chair) is not found."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

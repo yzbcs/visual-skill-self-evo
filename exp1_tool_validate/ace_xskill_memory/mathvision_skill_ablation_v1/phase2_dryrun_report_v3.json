@@ -1,0 +1,70 @@
+{
+  "total_records": 33,
+  "total_samples": 11,
+  "expected": 33,
+  "unique_api_calls": 23,
+  "errors": [],
+  "validation_passed": true,
+  "probe_results": {
+    "1301": {
+      "cell_rows": 5,
+      "cell_cols": 4
+    },
+    "417": {
+      "cell_rows": 4,
+      "cell_cols": 4
+    },
+    "29": {
+      "cell_rows": 5,
+      "cell_cols": 4
+    },
+    "526": {
+      "cell_rows": 5,
+      "cell_cols": 3
+    },
+    "1709": {
+      "cell_rows": 2,
+      "cell_cols": 4
+    }
+  },
+  "occupancy_results": {
+    "417": {
+      "total_occupied": 8,
+      "row_counts": [
+        2,
+        3,
+        2,
+        1
+      ],
+      "col_counts": [
+        2,
+        1,
+        3,
+        2
+      ]
+    }
+  },
+  "roles": {
+    "debug_anchor": [
+      "1301"
+    ],
+    "development_anchor": [
+      "195",
+      "417",
+      "27"
+    ],
+    "held_out_scored": [
+      "29",
+      "526",
+      "1781",
+      "819"
+    ],
+    "negative_control_gate": [
+      "1813",
+      "418"
+    ],
+    "stress_misinjection": [
+      "1709"
+    ]
+  }
+}

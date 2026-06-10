@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "scooter on the left or right side",
+    "secondary": "cyclist?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      1
+    ],
+    "confidence": "high",
+    "reason": "a scooter is visible on the left side of the image, near the bottom-left corner, in tile T1."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The image shows a tree, a building, and a street lamp, but no cyclist or scooter is visible."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

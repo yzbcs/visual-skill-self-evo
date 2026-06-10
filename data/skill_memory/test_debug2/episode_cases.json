@@ -1,0 +1,21 @@
+{
+  "case_test_rel_1779191515822": {
+    "case_id": "case_test_rel_1779191515822",
+    "task_family": "relative_position",
+    "failure_signature": "perception_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "Analyze the failure case carefully",
+      "Consult repair operators from memory for specific guidance",
+      "Apply the repair actions from matched operators",
+      "Verify the repaired answer matches expected outcome"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1779191515.8224678,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "test_rel"
+  }
+}

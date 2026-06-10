@@ -1,0 +1,9 @@
+{
+  "name": "网格共线点计数",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": "collinear, grid, points, line, combinatorial, take three",
+  "tools": ["count_collinear_points", "match_to_options"],
+  "action": "解决网格共线点计数问题：\n1. 从图片中分析网格尺寸（几行几列的点）\n2. 确认题目要求取几个点（通常是3个）\n3. 调用 count_collinear_points(grid_width, grid_height, points_count=3) 计算\n4. 用 match_to_options 匹配选项\n\n重要：\n- grid_width = 网格列数，grid_height = 网格行数\n- 如果图片是4列×3行的点阵，传入 (4, 3, 3)\n- 不能自己数，必须用工具计算确保正确",
+  "example": "4×3网格取3个共线点: count_collinear_points(4, 3, 3)"
+}

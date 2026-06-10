@@ -1,0 +1,1721 @@
+[
+  {
+    "question_id": "0",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(A) rubber"
+  },
+  {
+    "question_id": "1",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(C) blue"
+  },
+  {
+    "question_id": "2",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(A) dove"
+  },
+  {
+    "question_id": "3",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.6,
+    "raw_response": "(B) red"
+  },
+  {
+    "question_id": "4",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.1,
+    "raw_response": "(A) walking"
+  },
+  {
+    "question_id": "5",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(D) green"
+  },
+  {
+    "question_id": "6",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(B) yellow"
+  },
+  {
+    "question_id": "7",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) polychromatic"
+  },
+  {
+    "question_id": "8",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(B) blue"
+  },
+  {
+    "question_id": "9",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(D) blue"
+  },
+  {
+    "question_id": "10",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(C) yellow"
+  },
+  {
+    "question_id": "11",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(B) purple"
+  },
+  {
+    "question_id": "12",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(C) blue"
+  },
+  {
+    "question_id": "13",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(A) green"
+  },
+  {
+    "question_id": "14",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(B) Mickey Mouse"
+  },
+  {
+    "question_id": "15",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "C",
+    "correct": false,
+    "elapsed": 2.0,
+    "raw_response": "(C) black"
+  },
+  {
+    "question_id": "16",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) pink"
+  },
+  {
+    "question_id": "17",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(D) red"
+  },
+  {
+    "question_id": "18",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(C) plastic"
+  },
+  {
+    "question_id": "19",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.2,
+    "raw_response": "(A) white"
+  },
+  {
+    "question_id": "20",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(C) blue"
+  },
+  {
+    "question_id": "21",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.1,
+    "raw_response": "(A) spider"
+  },
+  {
+    "question_id": "22",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(C) silver"
+  },
+  {
+    "question_id": "23",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 3.2,
+    "raw_response": "The image shows three people walking near the entrance of the building. The woman with pink hair is on the right side of the group (from the viewer’s perspective), wearing a light-colored coat and car"
+  },
+  {
+    "question_id": "24",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "C",
+    "correct": false,
+    "elapsed": 1.2,
+    "raw_response": "(C) silver"
+  },
+  {
+    "question_id": "25",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.5,
+    "raw_response": "The bicycle is visible near the small green kiosk on the right side of the image. Looking closely, the frame appears to be **black**, with some red or orange accents on the rear wheel area, but the ma"
+  },
+  {
+    "question_id": "26",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(B) yellow"
+  },
+  {
+    "question_id": "27",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(B) orange"
+  },
+  {
+    "question_id": "28",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 3.0,
+    "raw_response": "(C) blue"
+  },
+  {
+    "question_id": "29",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(B) red"
+  },
+  {
+    "question_id": "30",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(A) purple"
+  },
+  {
+    "question_id": "31",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.7,
+    "raw_response": "The telephone in the image is a red public payphone, located in the small stone building with the red sign above the door. The phone itself is red/orange in color.\n\nLooking at the options:\n(A) green  "
+  },
+  {
+    "question_id": "32",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.3,
+    "raw_response": "(B) red"
+  },
+  {
+    "question_id": "33",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(C) gray"
+  },
+  {
+    "question_id": "34",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "C",
+    "correct": false,
+    "elapsed": 1.9,
+    "raw_response": "(C) red"
+  },
+  {
+    "question_id": "35",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(C) black"
+  },
+  {
+    "question_id": "36",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 2.4,
+    "raw_response": "(D) white"
+  },
+  {
+    "question_id": "37",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 3.4,
+    "raw_response": "The image shows a bookstore with various decorations, but there is no visible clock in the scene. The question asks for the color of the clock, but since no clock appears in the image, none of the opt"
+  },
+  {
+    "question_id": "38",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(B) orange"
+  },
+  {
+    "question_id": "39",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(C) purple"
+  },
+  {
+    "question_id": "40",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(B) blue"
+  },
+  {
+    "question_id": "41",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(C) black"
+  },
+  {
+    "question_id": "42",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(A) red"
+  },
+  {
+    "question_id": "43",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.4,
+    "raw_response": "(B) white"
+  },
+  {
+    "question_id": "44",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.8,
+    "raw_response": "The image shows a dental clinic with various equipment, but there is no toothbrush visible in the scene. The question appears to be a trick or based on a misinterpretation — perhaps confusing a tool o"
+  },
+  {
+    "question_id": "45",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.4,
+    "raw_response": "(B) black"
+  },
+  {
+    "question_id": "46",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(A) white"
+  },
+  {
+    "question_id": "47",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) yellow"
+  },
+  {
+    "question_id": "48",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(B) red"
+  },
+  {
+    "question_id": "49",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 3.1,
+    "raw_response": "The image shows a large historic building with Christmas decorations, a busy street intersection with crosswalks, and many pedestrians. However, after carefully examining the entire scene — including "
+  },
+  {
+    "question_id": "50",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) white"
+  },
+  {
+    "question_id": "51",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.7,
+    "raw_response": "The image shows a river cruise boat named “МОСКВА-101” (Moskva-101) on a river, with a historic white arched colonnade and churches in the background. There are no visible helmets in the image — neith"
+  },
+  {
+    "question_id": "52",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.2,
+    "raw_response": "(A) red"
+  },
+  {
+    "question_id": "53",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(C) green"
+  },
+  {
+    "question_id": "54",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(A) orange"
+  },
+  {
+    "question_id": "55",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(D) red"
+  },
+  {
+    "question_id": "56",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(A) green"
+  },
+  {
+    "question_id": "57",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(C) red"
+  },
+  {
+    "question_id": "58",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(B) blue and yellow"
+  },
+  {
+    "question_id": "59",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 3.6,
+    "raw_response": "Looking at the image, there is a cyclist visible near the right side of the road, just in front of the large glass building. The cyclist is wearing a blue top and appears to be carrying a bag on their"
+  },
+  {
+    "question_id": "60",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(D) golden retriever"
+  },
+  {
+    "question_id": "61",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(A) white"
+  },
+  {
+    "question_id": "62",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 2.3,
+    "raw_response": "(D) black"
+  },
+  {
+    "question_id": "63",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(D) silver"
+  },
+  {
+    "question_id": "64",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.1,
+    "raw_response": "(A) curly hair"
+  },
+  {
+    "question_id": "65",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(A) black"
+  },
+  {
+    "question_id": "66",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(B) white"
+  },
+  {
+    "question_id": "67",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(B) green"
+  },
+  {
+    "question_id": "68",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) white"
+  },
+  {
+    "question_id": "69",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.2,
+    "raw_response": "Looking at the image, there is a framed oil painting (or picture) hanging on the blue pillar. It shows a figure holding a child — so that’s **2 people**.\n\nThe painting is small and in the upper right "
+  },
+  {
+    "question_id": "70",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.1,
+    "raw_response": "(B) black"
+  },
+  {
+    "question_id": "71",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) blue"
+  },
+  {
+    "question_id": "72",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "D",
+    "correct": false,
+    "elapsed": 2.6,
+    "raw_response": "(D) white"
+  },
+  {
+    "question_id": "73",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(B) red"
+  },
+  {
+    "question_id": "74",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(A) purple"
+  },
+  {
+    "question_id": "75",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 4.4,
+    "raw_response": "The image shows a park scene with a pond, fountains, trees, and people. In the lower-left corner, near the water’s edge, there is a person sitting on a chair, and next to them is a backpack.\n\nLooking "
+  },
+  {
+    "question_id": "76",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(D) purple"
+  },
+  {
+    "question_id": "77",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 1.4,
+    "raw_response": "(A) red"
+  },
+  {
+    "question_id": "78",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "D",
+    "correct": false,
+    "elapsed": 1.3,
+    "raw_response": "(D) black"
+  },
+  {
+    "question_id": "79",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(B) red"
+  },
+  {
+    "question_id": "80",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 3.6,
+    "raw_response": "The image shows a person holding a microphone on a stand, not a flute. There is no flute visible in the image.\n\nHowever, if this is a trick question or there’s a misidentification — perhaps the microp"
+  },
+  {
+    "question_id": "81",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.7,
+    "raw_response": "The image shows a large modern building with a glass dome and landscaped grounds. In the background, on the left side, there is a white umbrella with some red text or logo, but no clear flag is visibl"
+  },
+  {
+    "question_id": "82",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(D) green"
+  },
+  {
+    "question_id": "83",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(D) yellow"
+  },
+  {
+    "question_id": "84",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) black"
+  },
+  {
+    "question_id": "85",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 2.4,
+    "raw_response": "(D) white"
+  },
+  {
+    "question_id": "86",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "D",
+    "correct": false,
+    "elapsed": 1.3,
+    "raw_response": "(D) green"
+  },
+  {
+    "question_id": "87",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(B) white"
+  },
+  {
+    "question_id": "88",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(C) purple"
+  },
+  {
+    "question_id": "89",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(D) yellow"
+  },
+  {
+    "question_id": "90",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(C) yellow"
+  },
+  {
+    "question_id": "91",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(B) yellow"
+  },
+  {
+    "question_id": "92",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(D) black"
+  },
+  {
+    "question_id": "93",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) white"
+  },
+  {
+    "question_id": "94",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(A) red"
+  },
+  {
+    "question_id": "95",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) purple"
+  },
+  {
+    "question_id": "96",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(C) red"
+  },
+  {
+    "question_id": "97",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) blue"
+  },
+  {
+    "question_id": "98",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "The flag visible on the boat is the flag of Russia, which has three horizontal stripes: white on top, blue in the middle, and red on the bottom.\n\nTherefore, the flag has **three colors**.\n\nAnswer: (B)"
+  },
+  {
+    "question_id": "99",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 3.2,
+    "raw_response": "The image shows a beach scene with thatched umbrellas, colorful houses, and the sea. In the middle-left area, near the water’s edge, there are a few people on the beach. One of them appears to be walk"
+  },
+  {
+    "question_id": "100",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 2.3,
+    "raw_response": "(C) brown"
+  },
+  {
+    "question_id": "101",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.5,
+    "raw_response": "(B) red and white"
+  },
+  {
+    "question_id": "102",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(C) black"
+  },
+  {
+    "question_id": "103",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.1,
+    "raw_response": "(B) silver"
+  },
+  {
+    "question_id": "104",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 4.0,
+    "raw_response": "(B) green"
+  },
+  {
+    "question_id": "105",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(D) blue"
+  },
+  {
+    "question_id": "106",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(A) blue"
+  },
+  {
+    "question_id": "107",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.2,
+    "raw_response": "(A) green"
+  },
+  {
+    "question_id": "108",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(D) orange"
+  },
+  {
+    "question_id": "109",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) green"
+  },
+  {
+    "question_id": "110",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(D) white"
+  },
+  {
+    "question_id": "111",
+    "category": "direct_attributes",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) blue and yellow"
+  },
+  {
+    "question_id": "112",
+    "category": "direct_attributes",
+    "ground_truth": "D",
+    "prediction": "D",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(D) green"
+  },
+  {
+    "question_id": "113",
+    "category": "direct_attributes",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) green"
+  },
+  {
+    "question_id": "114",
+    "category": "direct_attributes",
+    "ground_truth": "C",
+    "prediction": "C",
+    "correct": true,
+    "elapsed": 2.3,
+    "raw_response": "(C) pink"
+  },
+  {
+    "question_id": "115",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "116",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.6,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "117",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "118",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "119",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "120",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.5,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "121",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "122",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) below"
+  },
+  {
+    "question_id": "123",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "124",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "A"
+  },
+  {
+    "question_id": "125",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(B) above"
+  },
+  {
+    "question_id": "126",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.7,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "127",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "128",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "129",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "130",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.2,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "131",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "132",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 3.1,
+    "raw_response": "To determine the position of the soccer ball relative to the water dispenser, we need to locate both items in the image.\n\n- The **water dispenser** is typically a large, often white or gray, container"
+  },
+  {
+    "question_id": "133",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 1.7,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "134",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.1,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "135",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 3.3,
+    "raw_response": "In the background on the left side of the image, we can see a few people near the water’s edge.\n\n- There is a person in blue (possibly a blue jacket or shirt) — this is the “person in blue”.\n- To thei"
+  },
+  {
+    "question_id": "136",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "137",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "138",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "139",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "140",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 2.0,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "141",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "142",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "143",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "144",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "145",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "146",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "147",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "148",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "149",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.4,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "150",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.3,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "151",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 1.7,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "152",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "A"
+  },
+  {
+    "question_id": "153",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.0,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "154",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 2.0,
+    "raw_response": "(B) left."
+  },
+  {
+    "question_id": "155",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.1,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "156",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.8,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "157",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "158",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "159",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.8,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "160",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "161",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.3,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "162",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.1,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "163",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "164",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "165",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "166",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "167",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "168",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.4,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "169",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "170",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.1,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "171",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.9,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "172",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.2,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "173",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "174",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "175",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 2.7,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "176",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "177",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.8,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "178",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 1.5,
+    "raw_response": "A"
+  },
+  {
+    "question_id": "179",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.7,
+    "raw_response": "(A) right"
+  },
+  {
+    "question_id": "180",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.5,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "181",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.6,
+    "raw_response": "(A) below"
+  },
+  {
+    "question_id": "182",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(A) black vehicle"
+  },
+  {
+    "question_id": "183",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.5,
+    "raw_response": "(A) water bottle"
+  },
+  {
+    "question_id": "184",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.6,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "185",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 1.8,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "186",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "B",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(B) left"
+  },
+  {
+    "question_id": "187",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 2.0,
+    "raw_response": "(A) left"
+  },
+  {
+    "question_id": "188",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "B",
+    "correct": false,
+    "elapsed": 2.2,
+    "raw_response": "(B) right"
+  },
+  {
+    "question_id": "189",
+    "category": "relative_position",
+    "ground_truth": "B",
+    "prediction": "A",
+    "correct": false,
+    "elapsed": 2.7,
+    "raw_response": "A red suitcase is not visible in the image. There is a red stool (or small red object) near the center-left, but no red suitcase can be identified anywhere in the scene.\n\nTherefore, the question canno"
+  },
+  {
+    "question_id": "190",
+    "category": "relative_position",
+    "ground_truth": "A",
+    "prediction": "A",
+    "correct": true,
+    "elapsed": 1.3,
+    "raw_response": "(A) right"
+  }
+]

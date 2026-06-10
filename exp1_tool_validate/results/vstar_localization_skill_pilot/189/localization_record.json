@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "red suitcase on the left or right side",
+    "secondary": "red stool?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No red suitcase or red stool is visible in any of the tiles."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

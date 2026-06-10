@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "trash can on the left or right side",
+    "secondary": "baby carriage?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No clear trash can or baby carriage is visible in any of the tiles; the image shows a town square with buildings, a monument, and people, but no obvious trash cans or baby carriages are present."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "qid": "1301",
+    "question": "How many routes are possible for the king to travel from the top left square to the bottom right square of the grid with the minimum number of moves. (The king can move to any adjacent square, including that adjacent diagonally.)",
+    "options": [],
+    "answer_gt": "4",
+    "image_hash": "786fd50b223b73bd",
+    "task_type": "king_shortest_path",
+    "skill_applicable": true,
+    "skill_name": "grid_square_shortest_path",
+    "needs_tool_probe": true,
+    "reason": "King moves on grid, count shortest paths. Used to develop skill; regression test only.",
+    "role": "debug_anchor"
+  },
+  {
+    "qid": "195",
+    "question": "A die is in the position shown in the picture. It can be rolled along the path of 12 squares as shown. How many times must the die go around the path in order for it to return to its initial position with all faces in the initial positions?",
+    "options": [],
+    "answer_gt": "3",
+    "image_hash": "17397ae5765f24a0",
+    "task_type": "grid_path_following",
+    "skill_applicable": true,
+    "skill_name": "grid_square_shortest_path",
+    "needs_tool_probe": true,
+    "reason": "Die rolled along path of 12 squares in a grid layout. Grid probe can extract path shape. Tests whether grid structure extraction helps path-following questions.",
+    "role": "held_out_scored"
+  },
+  {
+    "qid": "417",
+    "question": "In the diagram every of the eight kangaroos can jump to any empty square. What is the least number of kangaroos that must jump so that each row and each column have exactly two kangaroos?",
+    "options": [],
+    "answer_gt": "1",
+    "image_hash": "fd3f690c806c7812",
+    "task_type": "grid_move_optimization",
+    "skill_applicable": true,
+    "skill_name": "grid_square_shortest_path",
+    "needs_tool_probe": true,
+    "reason": "Kangaroos jump to empty squares on a grid. Grid probe can extract dimensions. Tests whether grid structure helps movement optimization.",
+    "role": "held_out_scored"
+  },
+  {
+    "qid": "27",
+    "question": "Theresa moves a pencil along the line. She starts at the arrow shown. In which order will she go past the shapes?",
+    "options": [
+      "$\\Delta, \\square, \\bullet$",
+      "$\\Delta, \\bullet, \\square$",
+      "$\\bullet, \\Delta, \\square$",
+      "$\\square, \\Delta, \\bullet$",
+      "$\\square, \\bullet, \\Delta$"
+    ],
+    "answer_gt": "A",
+    "image_hash": "6cab5ec70549c1f4",
+    "task_type": "arrow_path",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Pencil moves along a line following arrows. Arrow-directed path, no grid probe needed. Tests skill-only prompt for non-probe path questions.",
+    "role": "held_out_scored"
+  },
+  {
+    "qid": "118",
+    "question": "Maia the bee can only walk on colorful houses. How many ways can you color exactly three white houses with the same color so that Maia can walk from $A$ to $B$ ?",
+    "options": [],
+    "answer_gt": "16",
+    "image_hash": "4ebad91e986de77a",
+    "task_type": "graph_coloring_path",
+    "skill_applicable": true,
+    "skill_name": "path_on_grid",
+    "needs_tool_probe": false,
+    "reason": "Color houses so bee can walk from A to B. Graph connectivity + path constraint. Tests skill on connectivity questions.",
+    "role": "held_out_scored"
+  },
+  {
+    "qid": "437",
+    "question": "In each of the nine cells of the square we will write down one of the digits 1 , 2 or 3. We will do this in such a way that in each horizontal row and vertical column each of the digits 1, 2 and 3 will be written. In the upper left cell we will start with 1. How many different squares can we then make?",
+    "options": [],
+    "answer_gt": "4",
+    "image_hash": "a1c0dde6bfc46638",
+    "task_type": "grid_fill",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": false,
+    "reason": "Latin square: digits 1-3 in cells with row/column constraints. Grid operation, NOT path counting. Skill should NOT help.",
+    "role": "negative_control"
+  },
+  {
+    "qid": "1709",
+    "question": "Evita wants to write the numbers 1 to 8 in the boxes of the grid shown, so that the sums of the numbers in the boxes in each row are equal and the sums of the numbers in the boxes in each column are equal. She has already written numbers 3,4 and 8 , as shown. What number should she write in the shaded box?",
+    "options": [],
+    "answer_gt": "7",
+    "image_hash": "3f9d78f094f1a5bb",
+    "task_type": "grid_fill",
+    "skill_applicable": false,
+    "skill_name": "",
+    "needs_tool_probe": true,
+    "reason": "Fill grid boxes with numbers so row/column sums equal. Grid filling, NOT path counting. Skill should NOT help. Has probe to test if tool misleads.",
+    "role": "negative_control"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "wristband on the left or right side",
+    "secondary": "dog?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "In tile T5, the woman is holding a paddle and a wristband is clearly visible on her left wrist (from the viewer's perspective, it's on the right side of her body). The dog is also in this tile, wearing an orange life vest, confirming the location."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a wristband on the person's left wrist, and the dog is positioned in front of the person (to their right from the viewer's perspective). From the dog's perspective, the wristband is on the left side. The spatial relationship is unambiguous."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

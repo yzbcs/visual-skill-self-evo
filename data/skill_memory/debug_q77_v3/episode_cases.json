@@ -1,0 +1,20 @@
+{
+  "case_q77_r2_v3_1778779665065": {
+    "case_id": "case_q77_r2_v3_1778779665065",
+    "task_family": "direct_attributes",
+    "failure_signature": "perception_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "调用感知工具获取客观数据（如 count_frogs_on_island）",
+      "用工具结果替代 VLM 主观描述",
+      "重新执行推理步骤，使用工具数据"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1778779665.0658438,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "q77_r2_v3"
+  }
+}

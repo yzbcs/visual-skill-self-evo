@@ -1,0 +1,123 @@
+[
+  {
+    "qid": "1301",
+    "task_type": "king_shortest_path",
+    "skill_applicable": true,
+    "skill_name": "grid_square_shortest_path",
+    "tool_template": "king_path_grid",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "debug_anchor",
+    "reason": "King moves on grid. Regression test, not scored."
+  },
+  {
+    "qid": "195",
+    "task_type": "die_orientation_path",
+    "skill_applicable": true,
+    "skill_name": "die_orientation_path",
+    "tool_template": "die_path_shape",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "development_anchor",
+    "reason": "Die rolling path. Development anchor, not scored."
+  },
+  {
+    "qid": "417",
+    "task_type": "grid_occupancy_optimization",
+    "skill_applicable": true,
+    "skill_name": "grid_occupancy_optimization",
+    "tool_template": "occupancy_grid",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "development_anchor",
+    "reason": "Kangaroo grid jumping. Development anchor, not scored."
+  },
+  {
+    "qid": "27",
+    "task_type": "arrow_path",
+    "skill_applicable": true,
+    "skill_name": "arrow_path",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "development_anchor",
+    "reason": "Arrow-directed movement. Development anchor, not scored."
+  },
+  {
+    "qid": "29",
+    "task_type": "grid_counting",
+    "skill_applicable": true,
+    "skill_name": "grid_dimensions",
+    "tool_template": "grid_dimensions",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "held_out_scored",
+    "reason": "5x5 grid with missing squares. Tests grid structure extraction on counting task."
+  },
+  {
+    "qid": "526",
+    "task_type": "grid_optimization",
+    "skill_applicable": true,
+    "skill_name": "grid_dimensions",
+    "tool_template": "grid_dimensions",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "held_out_scored",
+    "reason": "Grid painting optimization (max grey squares, no 2x2). Tests grid extraction."
+  },
+  {
+    "qid": "1781",
+    "task_type": "graph_structure",
+    "skill_applicable": true,
+    "skill_name": "graph_connectivity",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "held_out_scored",
+    "reason": "Cities and roads, count missing roads. Tests visual structure extraction for graphs."
+  },
+  {
+    "qid": "819",
+    "task_type": "constrained_path",
+    "skill_applicable": true,
+    "skill_name": "arrow_path",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "held_out_scored",
+    "reason": "Right-turn-only path from A to B. Tests visual path planning with constraints."
+  },
+  {
+    "qid": "1813",
+    "task_type": "grid_fill",
+    "skill_applicable": false,
+    "skill_name": "",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "negative_control_gate",
+    "reason": "Latin square card placement. Skill does NOT apply. Gate should block."
+  },
+  {
+    "qid": "418",
+    "task_type": "grid_counting_simple",
+    "skill_applicable": false,
+    "skill_name": "",
+    "tool_template": "",
+    "needs_tool_probe": false,
+    "tool_supported": false,
+    "role": "negative_control_gate",
+    "reason": "Chocolate tablet counting. Skill does NOT apply."
+  },
+  {
+    "qid": "1709",
+    "task_type": "grid_fill_stress",
+    "skill_applicable": false,
+    "skill_name": "",
+    "tool_template": "grid_dimensions",
+    "needs_tool_probe": true,
+    "tool_supported": true,
+    "role": "stress_misinjection",
+    "reason": "Grid number filling. Primary: no skill. C group: forced grid_dimensions injection. Tracked separately, not in main score."
+  }
+]

@@ -1,0 +1,4862 @@
+{
+  "case_mathvision_mini_41_1777203412980": {
+    "case_id": "case_mathvision_mini_41_1777203412980",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the number of triangles in the image, leading to an overcount. Despite verification confirming the initial perception, the error persisted, indicating a failure in visual pattern recognition rather than calculation or logic. The discrepancy between the predicted answer (8) and correct answer (5) suggests that additional triangles were falsely identified due to misinterpretation of overlapping or composite shapes.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的三角形数量为8，而实际正确数量为5。该错误被后续的验证模块（verification）错误地确认，导致最终答案错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203412.9808304,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_41"
+  },
+  "case_mathvision_mini_58_1777203490249": {
+    "case_id": "case_mathvision_mini_58_1777203490249",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "在推理过程中，系统正确地识别了花朵E是唯一满足两个条件的花，但未能正确理解题目意图：题目问的是‘哪朵花没有瓢虫’，而图像中五只瓢虫分别位于A、B、C、D、E上。由于只有E满足条件，其他四朵花上的瓢虫不应存在，因此逻辑上应推断出A、B、C、D中的某朵花没有瓢虫。然而，系统错误地假设所有花都有瓢虫，导致最终答案错误。这表明感知阶段对图像内容的理解存在偏差，未能准确捕捉到‘哪朵花没有瓢虫’这一关键问题与图像显示之间的矛盾。",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203490.2496388,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_58"
+  },
+  "case_mathvision_mini_79_1777203491050": {
+    "case_id": "case_mathvision_mini_79_1777203491050",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the visual information in the image, leading to a wrong identification of the leftover piece. Despite consistent internal agreement (consensus) across proposers and verification steps, the initial perception was flawed, resulting in an incorrect final answer. The error occurred at the perception stage, where the model misidentified which piece does not fit the jigsaw pattern.",
+    "repair_hints": "模型在感知阶段错误地识别了图像内容，将本应属于正确拼图组合的A块误判为多余，而实际上D块才是无法匹配的多余部分。尽管后续计算和验证阶段均输出了D，但最终答案却错误地预测为C，表明存在内部推理逻辑与输出结果之间的不一致。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203491.050082,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_79"
+  },
+  "case_mathvision_mini_90_1777203495946": {
+    "case_id": "case_mathvision_mini_90_1777203495946",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as B, which suggests a misinterpretation of the visual arrangement of the squares. Despite subsequent calculation and verification steps correcting this to C, the final answer still failed to match the correct answer E, indicating that the perceptual error was not fully resolved and may have propagated through later stages. The failure likely stems from an incorrect understanding of the overlapping order in the image.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的卡片顺序，输出了错误的答案B，而计算和验证模块虽然纠正为C，但未能识别出图像中实际的视觉排列逻辑，导致最终答案仍与正确答案E不符。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777203495.9462812,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_90"
+  },
+  "case_mathvision_mini_124_1777203547572": {
+    "case_id": "case_mathvision_mini_124_1777203547572",
+    "task_family": "pose",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the number of children holding hands with their right hand as 4, which deviates from the correct count of 6. This suggests a failure in accurately interpreting visual cues related to hand positions and orientations in the image. The subsequent calculation and verification steps corrected this to 3, but still failed to reach the correct answer, indicating that the perception error was not fully resolved by later stages.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的手部接触关系，将实际为6个的右手牵手儿童数误判为4，导致后续计算和验证模块基于错误输入得出3的结果。尽管计算和验证模块逻辑正确，但初始感知错误无法被纠正。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203547.5725179,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_124"
+  },
+  "case_mathvision_mini_157_1777203558563": {
+    "case_id": "case_mathvision_mini_157_1777203558563",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the visual outcome of folding and stamping the paper. Despite the correct logical reasoning process, the initial perception of the image led to an incorrect conclusion. The model likely misinterpreted the symmetry or position of the holes after unfolding, resulting in selecting option A instead of the correct answer B.",
+    "repair_hints": "模型在感知阶段错误地识别了图像内容，将折叠后打孔的对称模式误判为选项A，而实际上正确的对称展开应为选项B。这表明模型在视觉推理中未能正确理解折叠与对称展开的几何关系。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203558.5635555,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_157"
+  },
+  "case_mathvision_mini_210_1777203620572": {
+    "case_id": "case_mathvision_mini_210_1777203620572",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the number of collinear triplets in the grid, likely due to miscounting or overlooking certain lines (e.g., diagonal or non-axis-aligned lines). The perception module returned 8, which was propagated through calculation and verification without correction, indicating a failure in visual pattern recognition.",
+    "repair_hints": "模型在计数问题中未能正确识别所有可能的共线三元组，特别是忽略了斜率为非整数或非简单分数的直线上的点组合，导致低估了总数。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203620.5729084,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_210"
+  },
+  "case_mathvision_mini_231_1777203695847": {
+    "case_id": "case_mathvision_mini_231_1777203695847",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the geometric configuration of the folded paper, leading to a wrong angle calculation. Despite multiple reasoning steps and high confidence, the initial perception of the diagram (likely misinterpreting the fold angles or symmetry) resulted in an incorrect answer. The error occurred at the perception stage, where the visual interpretation of the folding pattern failed to correctly map the angular relationships.",
+    "repair_hints": "推理过程缺乏对几何折叠逻辑的正确建模，错误地假设了角度关系，导致得出错误答案D而非正确答案C。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203695.8473225,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_231"
+  },
+  "case_mathvision_mini_175_1777203733349": {
+    "case_id": "case_mathvision_mini_175_1777203733349",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "在感知阶段，对函数图像的顶点位置和函数形式存在系统性误判。例如，将f(x)的顶点误认为在(0,2)，而实际图像显示其在原点；同样，g(x)的顶点被错误识别为(0,-2)，但实际可能位于原点。这种错误导致后续推导出的函数表达式（如f(x) = -|x| + 2）与真实图像不符，进而影响所有选项的验证过程。此外，关键点值的读取也出现偏差（如f(-1)被误读为-1而非1），进一步放大了感知误差。",
+    "repair_hints": "推理过程中对函数 f 和 g 的表达式识别错误，导致后续验证选项时出现偏差。具体而言，在 perception 阶段误将 f(x) 识别为 -|x| + 2，g(x) 识别为 |x| - 2，但实际图像中 f 和 g 的顶点位于原点 (0,0)，而非 (0,2) 和 (0,-2)，因此正确表达式应为 f(x) = |x|，g(x) = -|x|。这一根本性误解导致所有选项验证均基于错误假设。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203733.3490622,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_175"
+  },
+  "case_mathvision_mini_259_1777203912828": {
+    "case_id": "case_mathvision_mini_259_1777203912828",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly identified the correct graph based on visual perception, selecting option C while the actual correct answer is A. Despite consistent internal agreement among proposers and high confidence, the initial perception of the graph's features (such as roots, multiplicity, and shape) was flawed, leading to a wrong conclusion. This indicates a failure in accurately interpreting graphical characteristics of the function f(x) = (a-x)(b-x)^2 with a < b.",
+    "repair_hints": "模型在推理过程中未能正确分析函数 f(x) = (a-x)(b-x)^2 的图像特征，特别是忽略了 a < b 条件下根的顺序和函数行为。尽管多个模块（perception, calculation, verification）均输出 C，但最终答案却为 B，表明存在内部逻辑不一致或后处理阶段的错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203912.8289688,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_259"
+  },
+  "case_mathvision_mini_263_1777203982589": {
+    "case_id": "case_mathvision_mini_263_1777203982589",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The perception module incorrectly interpreted the visual structure of the solid, leading to an overestimation of the number of cubes. Despite the calculation and verification steps aligning with the initial perception (both yielding 89), the final answer was corrected to 61, which is still incorrect. This suggests a persistent misinterpretation of the spatial configuration in the image, possibly due to misjudging pillar heights or missing gaps in the base layer. The discrepancy between perceived and actual structure indicates a failure in visual parsing rather than in arithmetic or logical reasoning.",
+    "repair_hints": "感知模块（perception）和计算模块（calculation）均错误地输出了89，而验证模块（verification）正确识别出答案为61，但最终答案却采用了61而非共识的89，表明系统在决策阶段存在逻辑矛盾或权重分配错误。尽管共识为89，但最终输出61，这与共识机制冲突，导致错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203982.5897763,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_263"
+  },
+  "case_mathvision_mini_242_1777203984585": {
+    "case_id": "case_mathvision_mini_242_1777203984585",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "推理过程中存在逻辑偏差：虽然正确识别了 a + b + c = -10 恒成立，因此选项 (C) 不可能为假，但最终选择 (C) 作为答案时，误将 '可能为假' 的问题理解为 '哪个一定为真'。实际上题目问的是 'which could be false?'（哪一个可能为假），而 (C) 是唯一不可能为假的选项，因此不应被选为答案。正确的逻辑应是：找出那些**不一定为真**的选项，即可能为假的选项。然而，系统在共识阶段错误地将 (C) 作为答案，反映出对问题意图的误解——混淆了 'could be false' 与 'must be true' 的逻辑关系。",
+    "repair_hints": "推理过程中对选项 (C) 的判断正确（a + b + c = -10 < 0 恒成立），但最终选择 (C) 作为答案是错误的，因为题目问的是 '哪一个可能为假'，而 (C) 是唯一不可能为假的选项。正确的逻辑应是：找出哪个选项**可能为假**，即不是必然为真。由于 (C) 恒为真，它不能是答案；而其他选项都可能为假。然而，共识答案选择了 (C)，这表明在聚合阶段出现了逻辑混淆，将 '恒为真' 误认为是 '可能为假' 的反例，导致错误选择。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777203984.5850468,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_242"
+  },
+  "case_mathvision_mini_255_1777204027143": {
+    "case_id": "case_mathvision_mini_255_1777204027143",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "模型错误地将'inscribed diagonals'理解为正八边形的边或内切圆的切线，从而误认为所求圆是内切圆。实际上，'inscribed diagonals'应指从中心到顶点的对角线（即外接圆半径），而题目中的圆与这些对角线相切，意味着它是一个以中心为圆心、半径等于从中心到对角线距离的圆。但由于对角线经过中心，唯一可能的情况是该圆退化为点，这不合理。正确理解应为：'inscribed diagonals'指的是正八边形内部的对角线，而圆与这些对角线相切，但实际几何中不存在一个圆能同时与所有不同方向的对角线相切，除非是特定构型。然而，结合最终答案5，推测题意可能是求正八边形的内切圆半径的一半或其他几何量，但模型误判了术语含义，导致计算出12.07这一错误结果。",
+    "repair_hints": "对'inscribed diagonals'的误解导致错误推理。分析者误将'inscribed diagonals'解释为正八边形的内切圆或与边相关的结构，而实际上题目中的'inscribed diagonals'应理解为从中心到顶点的线段（即外接圆半径），但更关键的是，分析者混淆了'与对角线相切'的几何含义，未能识别出该圆实际上是正八边形的内切圆，其半径应基于边长和内切圆公式计算，而非通过复杂对角线分析。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204027.1435573,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_255"
+  },
+  "case_mathvision_mini_254_1777204064164": {
+    "case_id": "case_mathvision_mini_254_1777204064164",
+    "task_family": "yesno",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The reasoning incorrectly assumes that the triangle must complete 12 rotations (LCM of 3 and 4) to return to its original orientation, but this overlooks the actual geometric behavior of rolling without slipping. The error arises from conflating rotational symmetry with the physical motion of rolling: while the LCM suggests a periodicity, the correct path length depends on the arc traced during each corner pivot and edge traversal. Specifically, the verification step incorrectly computes the arc length using a radius of 1 (side length), but the correct radius is the distance from the pivot point to the tracked vertex, which varies depending on the configuration. Additionally, the assumption that each flip produces a 120° arc of radius 1 is flawed because the center of rotation changes at each corner, and the arc geometry is not consistently defined. This leads to an overestimation of the total path length.",
+    "repair_hints": "错误的根本原因是假设等边三角形的边长为1，从而错误地推导出顶点轨迹的圆弧半径为1。实际上，当三角形围绕单位正方形滚动时，其边长并未指定，且必须满足无滑动条件。正确的分析应基于几何对称性和旋转周期，而非假设边长。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777204064.16407,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_254"
+  },
+  "case_mathvision_mini_270_1777204100364": {
+    "case_id": "case_mathvision_mini_270_1777204100364",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777204100.3649013,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_270"
+  },
+  "case_mathvision_mini_272_1777204145871": {
+    "case_id": "case_mathvision_mini_272_1777204145871",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the number of shapes that can be drawn with one continuous line as 5, which is inconsistent with the correct answer of 3. This suggests a misinterpretation or miscounting of the shapes' connectivity and Eulerian path properties in the image. The subsequent calculation and verification steps corrected this to 4, but still failed to reach the true answer, indicating a persistent perceptual error in shape analysis.",
+    "repair_hints": "感知模块（perception）错误地识别了可一笔画成的图形数量为5，而实际正确答案是3。该错误源于对图像中图形拓扑结构的误判，可能由于视觉特征提取不准确或对欧拉路径条件理解偏差导致。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777204145.8714397,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_272"
+  },
+  "case_mathvision_mini_273_1777204169982": {
+    "case_id": "case_mathvision_mini_273_1777204169982",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the answer as B across all stages (perception, calculation, verification), despite the correct answer being E. This indicates a failure in correctly interpreting or recognizing the visual or geometric aspects of the truncated cone problem, leading to a consistent but incorrect perception throughout the reasoning pipeline.",
+    "repair_hints": "系统在推理过程中未能正确解析几何问题的表面展开需求，错误地将截头圆锥的侧面积展开误判为简单平面图形，导致选择错误答案。尽管多个模块（perception, calculation, verification）均输出B，但最终预测答案为C，表明存在内部决策逻辑不一致或后处理阶段的错误映射。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204169.9826198,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_273"
+  },
+  "case_mathvision_mini_279_1777204279261": {
+    "case_id": "case_mathvision_mini_279_1777204279261",
+    "task_family": "yesno",
+    "failure_signature": "logic_error",
+    "failed_trace": "感知阶段正确识别了图像中的几何特征和对称性，但错误地将最左侧的线a判断为y轴（x=0），而实际上根据曲线关于x=1对称的性质，y轴应位于对称轴左侧一个单位处。然而，视觉判断中未能准确对应坐标系原点位置，导致将线a误认为是y轴。该错误源于对图像中相对位置与坐标系原点关系的误解，属于典型的视觉-数学映射偏差。",
+    "repair_hints": "感知阶段的推理过程存在根本性错误：将曲线的对称轴误认为是y轴，而实际上y轴是x=0，与对称轴x=1不同。尽管正确识别了对称轴为x=1，但未能准确判断图像中哪条线对应x=0，导致最终选择错误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204279.261243,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_279"
+  },
+  "case_mathvision_mini_285_1777204281638": {
+    "case_id": "case_mathvision_mini_285_1777204281638",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "推理过程在初始阶段错误地感知了图像中矩形的尺寸关系，假设S₁和S₂的边长为x、y和y、(x-y)，导致建立错误的面积等式xy = y(x-y)。该等式推导出y=0，与几何现实矛盾，但未能及时修正对图像的解读。尽管后续尝试其他模型（如黄金比例），但始终未正确识别图像中的实际结构，表明对视觉信息的初始理解存在根本性偏差。",
+    "repair_hints": "推理过程中对图像的尺寸假设错误，导致建立的面积等式不成立。关键错误在于假设S₁和S₂的边长关系为x、y和y、(x-y)，但该假设与图像实际结构不符，从而推导出矛盾（y=0）。尽管多次尝试修正，仍未能正确解析图像中的几何关系，最终导致错误的方程和结论。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204281.638959,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_285"
+  },
+  "case_mathvision_mini_291_1777204366334": {
+    "case_id": "case_mathvision_mini_291_1777204366334",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the image content or misinterpreted the marked points, leading to an incorrect count of quadratic functions. The perception module returned 16, which was not corrected by subsequent calculation or verification steps, indicating a failure in initial visual interpretation.",
+    "repair_hints": "推理过程中对问题的理解存在根本性偏差，错误地将'通过至少3个标记点的二次函数数量'简化为一个固定值（如16），而未系统枚举所有可能的三点组合并验证其是否能唯一确定一个二次函数。此外，verification阶段输出与calculation和perception不一致，表明验证逻辑存在严重缺陷。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204366.334967,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_291"
+  },
+  "case_mathvision_mini_286_1777204367056": {
+    "case_id": "case_mathvision_mini_286_1777204367056",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "The trajectory consistently misinterprets the geometric configuration due to missing diagram information, particularly regarding the position of point X and the relationship between arcs AP and BP. The reasoning assumes that ∠AXP is a string-tangent angle corresponding to arc AP, but fails to account for potential ambiguity in the diagram (e.g., whether A and B are on the same side of P or if X is defined differently). This leads to an incorrect application of the tangent-chord angle theorem without verifying the actual intercepted arc. The error stems from over-reliance on standard assumptions without validating them against the incomplete visual context.",
+    "repair_hints": "推理过程中未能正确识别弧长与圆心角之间的比例关系，且错误地假设了弧AP和弧BP的几何配置，导致无法准确计算弦切角∠AXP。关键在于未明确总圆周或半径信息，但通过选项反推时忽略了弧长单位与角度之间的转换逻辑。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204367.0564191,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_286"
+  },
+  "case_mathvision_mini_290_1777204436159": {
+    "case_id": "case_mathvision_mini_290_1777204436159",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中存在逻辑闭环错误：在发现计算结果（108°）与选项不符后，未能有效修正假设，而是反复验证同一错误路径。尽管意识到矛盾，但未重新审视角x的几何定义或点的分布方式，导致持续依赖不成立的五等分假设。最终输出72°是基于对弧长的误用（可能将弦切角误认为圆周角），而非正确推导∠ABD。该错误模式表现为‘确认偏误’——坚持初始假设并忽略矛盾证据。",
+    "repair_hints": "推理过程中错误地假设了五个角x是切线与从A出发的弦形成的弦切角，并由此推断五点等距分布，导致计算出的∠ABD为108°，但该值不在选项中。然而，实际问题中五个角x可能并非全部由A点切线形成，而是其他几何结构中的等角，例如圆周角或三角形内角。关键错误在于对图示的误解和对角x位置的误判。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204436.1599681,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_290"
+  },
+  "case_mathvision_mini_296_1777204442810": {
+    "case_id": "case_mathvision_mini_296_1777204442810",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the outlier as 'B', which suggests a misinterpretation of the visual features in the images. Despite subsequent calculation and verification steps converging on 'D', the final prediction reverted to the incorrect perception-based answer 'B'. This indicates a failure in overriding an early perceptual error with later reasoning, leading to a final output that contradicts both the consensus and correct answer.",
+    "repair_hints": "感知模块（perception）错误地识别了不匹配的图像片段，将B误判为异常项，而实际正确答案是C。这表明感知模块在图像特征提取或模式识别上存在偏差，未能准确捕捉二次函数图像的关键几何特性（如对称性、开口方向、顶点位置等），导致初始判断错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204442.8100717,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_296"
+  },
+  "case_mathvision_mini_293_1777204477205": {
+    "case_id": "case_mathvision_mini_293_1777204477205",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The reasoning correctly identifies the parity issue but fails to recognize that the total number of flips required depends on the target coloring choice. It initially assumes 13 flips are needed (incorrectly assuming black is dominant), then later considers 12 flips (correct), but does not resolve the contradiction between the need for non-overlapping moves and the geometric impossibility of tiling the required cells. The key logical flaw is in assuming that if the total flip count is divisible by 3, it's sufficient — ignoring the spatial constraint that no three adjacent black cells exist, making any move necessarily flip at least one white cell. This leads to an incorrect conclusion about feasibility despite correct intermediate steps.",
+    "repair_hints": "推理过程中在步骤8和后续步骤中错误地假设了目标棋盘颜色的分配，导致对所需翻转次数的判断出现偏差。具体来说，虽然12是3的倍数，但忽略了棋盘上黑色格子的分布特性——它们不相邻，因此无法通过任何水平或垂直的三格连续操作来覆盖这些格子而不影响其他格子。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204477.2055814,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_293"
+  },
+  "case_mathvision_mini_325_1777204565281": {
+    "case_id": "case_mathvision_mini_325_1777204565281",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the correct configuration, likely due to misinterpreting the spatial arrangement of the triangles in the image. This error propagated through the calculation and verification stages, where subsequent steps failed to correct the initial misperception, leading to a final answer that is inconsistent with the correct solution.",
+    "repair_hints": "验证阶段（verification）的输出与感知和计算阶段的输出不一致，且最终答案被错误地设定为B，而正确答案是D。这表明在验证阶段存在逻辑或判断错误，导致了对正确选项的误判。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204565.2813745,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_325"
+  },
+  "case_mathvision_mini_351_1777204639501": {
+    "case_id": "case_mathvision_mini_351_1777204639501",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as A, which suggests a misinterpretation of the visual input (diagram of weather and temperatures). Despite subsequent calculation and verification steps correcting this to D, the final answer still failed to match the correct answer E. This indicates that the error originated in the perception phase and was not fully corrected by downstream reasoning, suggesting a persistent misreading of the diagram.",
+    "repair_hints": "感知模块（perception）错误地识别了答案为A，而计算模块（calculation）和验证模块（verification）虽然修正为D，但未能识别出正确答案E，表明模型在理解图表与温度趋势对应关系上存在系统性偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777204639.5010521,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_351"
+  },
+  "case_mathvision_mini_333_1777204694177": {
+    "case_id": "case_mathvision_mini_333_1777204694177",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777204694.177577,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_333"
+  },
+  "case_mathvision_mini_364_1777204729540": {
+    "case_id": "case_mathvision_mini_364_1777204729540",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The perception module incorrectly interpreted the visual information from the image, leading to an erroneous initial answer of 10. This misperception likely stemmed from a misunderstanding of the geometric configuration or area relationships in the triangle division. The subsequent calculation and verification steps were based on this flawed perception, resulting in inconsistent outputs (16 and 9) and ultimately failing to converge on the correct answer (12). The error originated at the perception stage and propagated through the reasoning chain.",
+    "repair_hints": "错误源于对几何图形中面积比例关系的误判，特别是对两条直线分割三角形后形成的区域面积之间的依赖关系理解不准确。计算者可能错误地假设了某些小三角形面积的比例关系或共线点的面积分配规则，导致最终面积求和错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777204729.5407004,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_364"
+  },
+  "case_mathvision_mini_386_1777204766928": {
+    "case_id": "case_mathvision_mini_386_1777204766928",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the answer as 25, which was not corrected by subsequent calculation or verification steps. Despite the calculation and verification stages converging on 15, the final prediction reverted to the incorrect perception-based answer (25), indicating a failure in integrating correct intermediate results. This suggests a misalignment between perception and reasoning modules, where the system prioritized an early incorrect guess over validated computation.",
+    "repair_hints": "感知模块（perception）错误地输出了答案25，而计算和验证模块均正确得出15，但最终答案仍被错误地设为25，表明系统在聚合阶段未能正确采纳多数一致的正确结果，而是错误地保留了感知模块的输出。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204766.9282355,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_386"
+  },
+  "case_mathvision_mini_403_1777204796634": {
+    "case_id": "case_mathvision_mini_403_1777204796634",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204796.6347928,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_403"
+  },
+  "case_mathvision_mini_366_1777204801625": {
+    "case_id": "case_mathvision_mini_366_1777204801625",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the answer as B, which suggests a misinterpretation of the visual diagram or the sorting logic in the problem. Despite subsequent calculation and verification steps producing different answers (A and C), the final prediction reverted to B, indicating that the perception error was not corrected by later stages. The correct answer is E, implying that the system failed to accurately perceive or interpret the key information from the diagram.",
+    "repair_hints": "感知模块（perception）错误地识别了答案为B，而计算模块（calculation）和验证模块（verification）分别输出A和C，导致最终共识答案为C。然而，正确答案是E，说明所有模块均未能正确理解或解析问题，尤其是感知模块的初始判断存在根本性偏差，且后续模块未有效纠正该错误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204801.6250336,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_366"
+  },
+  "case_mathvision_mini_390_1777204826466": {
+    "case_id": "case_mathvision_mini_390_1777204826466",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中对螺旋构造方向的理解存在根本性错误。在感知阶段，正确识别了625位于右上角，但后续推断其后数字的移动方向时出现逻辑偏差：误认为从625开始向下移动，而实际上在标准数字螺旋中，从右上角开始应向左移动（水平向左），而非向下。该错误源于对螺旋填充顺序的误解，导致最终方向判断完全错误。尽管verification阶段修正了部分逻辑并得出E，但与真实答案B不符，表明整体逻辑链条存在系统性偏差。",
+    "repair_hints": "推理过程中对螺旋构造方向的理解存在根本性错误。具体而言，误认为从完全平方数（如625）开始后向下移动，但实际上在标准数字螺旋中，从右上角的完全平方数开始，下一个数字是向左移动，而非向下。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204826.4665163,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_390"
+  },
+  "case_mathvision_mini_427_1777204856640": {
+    "case_id": "case_mathvision_mini_427_1777204856640",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the number of cubes taken as 1, which propagated through the calculation and verification stages. Despite the verification step correcting to 3, the final answer was still incorrect (7), indicating a persistent misperception of the visual input. The error likely stems from misinterpreting the spatial arrangement or missing cubes in the image.",
+    "repair_hints": "感知模块（perception）和计算模块（calculation）均错误地识别出仅移除了1个立方体，而验证模块（verification）虽然给出了3，但仍未达到正确答案7。这表明模型在视觉理解阶段未能准确解析图像中被移除的立方体数量，可能由于对三维结构的遮挡关系或空间推理能力不足导致。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204856.6405678,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_427"
+  },
+  "case_mathvision_mini_423_1777204910735": {
+    "case_id": "case_mathvision_mini_423_1777204910735",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "The error stems from a misinterpretation of the visual layout in the diagram. The analysis assumed the flowerbeds are arranged in a 2×3 grid (two rows, three columns) filling the entire garden, leading to dimensions of 8m × 6.67m and a perimeter of 88/3 ≈ 29.33m. However, the correct answer is 24, indicating that the actual arrangement or shape of the flowerbeds differs significantly—likely they are not rectangles filling the space, or their configuration results in a simpler perimeter calculation. The perception phase failed to accurately interpret the spatial relationship between the flowerbeds and the garden boundaries, possibly due to over-reliance on typical problem patterns without sufficient validation against the actual image.",
+    "repair_hints": "错误的根本原因是假设花坛完全填满花园并采用2×3排列，而实际问题中花坛可能并非填满整个区域或排列方式不同。尽管图像显示花坛为两行三列，但计算出的周长88/3 ≈ 29.33与正确答案24不符，表明尺寸推断有误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204910.7354004,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_423"
+  },
+  "case_mathvision_mini_474_1777204967993": {
+    "case_id": "case_mathvision_mini_474_1777204967993",
+    "task_family": "general",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The system incorrectly perceived the visual information in the problem, likely misinterpreting the numbers on the lines or the folding pattern. Despite correct calculation and verification steps, the initial perception of the input led to an incorrect answer. This suggests a failure in accurately extracting or interpreting the visual elements from the image.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的数字或折叠后的可见区域，导致后续计算和验证均基于错误的输入进行，从而得出错误答案25而非正确答案20。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777204967.9939883,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_474"
+  },
+  "case_mathvision_mini_526_1777205010117": {
+    "case_id": "case_mathvision_mini_526_1777205010117",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "推理过程错误地假设了网格大小为4x4，而实际问题可能涉及更大的网格（如5x5或6x6），导致对最大灰色方块数量的估计严重偏低。尽管在4x4网格中12是正确答案，但题目未明确图像尺寸，且最终正确答案为21，表明原始感知阶段对图像结构的识别存在偏差，从而引发后续所有计算和验证的连锁错误。",
+    "repair_hints": "推理过程中错误地假设了网格大小为4x4，而实际问题中的图像可能为更大的网格（如5x5或6x6），导致最大灰色方块数量的计算严重偏低。此外，对构造策略的探索不足，未能发现更优配置。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205010.1172984,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_526"
+  },
+  "case_mathvision_mini_534_1777205021204": {
+    "case_id": "case_mathvision_mini_534_1777205021204",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the number of frogs on the island as 4, likely due to miscounting or missing frogs that are partially obscured or in ambiguous positions. This error propagated through subsequent steps, where calculation and verification failed to correct it despite the correct answer being 6. The discrepancy suggests a visual interpretation failure rather than a logical or computational one.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的青蛙数量，导致初始答案为4，而后续的计算和验证模块未能纠正这一错误，反而引入了新的不一致，最终导致共识答案偏离正确值6。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205021.2048826,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_534"
+  },
+  "case_mathvision_mini_549_1777205092346": {
+    "case_id": "case_mathvision_mini_549_1777205092346",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the mirrored image, likely due to misinterpreting the reflection symmetry. The initial perception step selected 'D', which is a common mistake when confusing left-right inversion with other transformations. Despite subsequent calculation and verification steps correcting to 'B', the final output reverted to 'D', indicating a failure in maintaining consistency between stages. This suggests a perceptual bias or error in interpreting visual symmetry.",
+    "repair_hints": "感知模块（perception）错误地识别了镜像反射的正确选项，将实际应为A的答案误判为D，导致后续计算和验证模块基于错误输入进行推理，尽管计算和验证模块一致选择了B，但整体系统未能纠正初始感知错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205092.3460274,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_549"
+  },
+  "case_mathvision_mini_524_1777205128048": {
+    "case_id": "case_mathvision_mini_524_1777205128048",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The reasoning process correctly identifies the core logic (initial cost 130 KC, final cost 125 KC after exchange of a toy 5 KC cheaper), but fails to properly validate against the given options. The calculation step constructs a plausible scenario where Option C (Carriage and Tram) could be correct under certain price assumptions, but this contradicts the actual answer (A). The error stems from assuming flexible prices without anchoring to the image-based price labels, leading to an incorrect inference that Option C satisfies all conditions when in fact the correct answer is A. This indicates a failure in maintaining consistency between perceived evidence (image prices) and logical deductions.",
+    "repair_hints": "推理过程中对玩具价格的假设与实际图像中的价格标签不一致，导致计算出的组合总价错误。特别是，在没有准确获取图像中价格信息的情况下，进行了多次不一致的价格假设，最终得出错误的选项C。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205128.0484514,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_524"
+  },
+  "case_mathvision_mini_556_1777205197245": {
+    "case_id": "case_mathvision_mini_556_1777205197245",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777205197.245968,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_556"
+  },
+  "case_mathvision_mini_662_1777205240707": {
+    "case_id": "case_mathvision_mini_662_1777205240707",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the path of the laser beam in the diagram, leading to an incorrect conclusion despite correct calculation and verification steps. The perception module likely misinterpreted the reflection angles or mirror orientations, resulting in a wrong final answer (C instead of B). This indicates a failure in visual interpretation rather than logical reasoning.",
+    "repair_hints": "感知模块（perception）和计算模块（calculation）均错误地将激光路径解读为指向D，而实际路径应根据镜面反射规律正确追踪至B。尽管三个模块一致输出D，但该共识基于对图像的误读，导致最终答案错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777205240.7079701,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_662"
+  },
+  "case_mathvision_mini_706_1777205485061": {
+    "case_id": "case_mathvision_mini_706_1777205485061",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The model incorrectly perceived the answer from the initial perception step as 16, which was not aligned with the subsequent calculation and verification steps that both converged to 1. This indicates a failure in accurately interpreting or extracting information from the visual input (the board configuration), leading to an erroneous initial hypothesis that propagated through the reasoning process despite being contradicted by later steps.",
+    "repair_hints": "感知模块（perception）错误地将正确答案识别为16，而计算和验证模块均正确输出1，导致最终预测答案错误。尽管计算和验证一致，但感知模块的错误输入主导了最终结果。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205485.0615685,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_706"
+  },
+  "case_mathvision_mini_675_1777205488970": {
+    "case_id": "case_mathvision_mini_675_1777205488970",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777205488.9709358,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_675"
+  },
+  "case_mathvision_mini_739_1777205511403": {
+    "case_id": "case_mathvision_mini_739_1777205511403",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly identifies the shortest path based on visual perception and calculation, but fails to correctly interpret the spatial relationships in the image. Despite the verification step agreeing with the perception output (A), the final answer is E, which contradicts both perception and verification. This indicates a logic error in the aggregation or decision-making process where the correct answer (B) is not recognized, possibly due to misalignment between reasoning steps and the actual optimal path.",
+    "repair_hints": "计算模块（calculation）错误地输出了答案E，而感知模块（perception）和验证模块（verification）均正确识别为A，但最终答案却选择了E，表明聚合逻辑或决策机制存在缺陷，未能正确采纳多数一致的正确判断。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205511.403391,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_739"
+  },
+  "case_mathvision_mini_654_1777205525353": {
+    "case_id": "case_mathvision_mini_654_1777205525353",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "在感知阶段，系统错误地识别了卡片上的数字或其倒置状态，导致后续计算和推理基于错误的初始数据。尽管多次验证计算过程，但核心输入（如卡片D、F、G的数字）可能存在误读，尤其是在无法访问图像的情况下依赖假设。这种感知误差传播至整个推理链，最终导致选择错误答案D而非正确答案E。",
+    "repair_hints": "推理过程中对卡片数字的识别存在系统性错误，特别是对倒置数字的解读不准确，导致后续所有计算和逻辑推导基于错误前提。例如，卡片D的倒置数字被误认为是7，而实际可能是其他值；同时，在翻转效果分析中忽略了某些卡片可能具有更大的数值变化潜力。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205525.3538623,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_654"
+  },
+  "case_mathvision_mini_773_1777205631870": {
+    "case_id": "case_mathvision_mini_773_1777205631870",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system exhibits a logic error where the final prediction (B) does not align with the consensus of the proposers (E), despite the aggregator reporting a high confidence in E. This indicates a failure in the aggregation or decision-making process, where the final output overrides the collective judgment without justification. Additionally, the perception and calculation steps provide conflicting answers (A and B), but the verification step correctly identifies E, suggesting that the logic flow is inconsistent and the final answer selection mechanism is flawed.",
+    "repair_hints": "错误的根源在于推理过程中的感知与计算阶段输出不一致，且验证阶段未能正确识别真实答案。感知阶段直接给出答案A，计算阶段得出B，而验证阶段却选择E，这表明各阶段对图像内容的理解存在偏差，尤其是验证阶段可能未充分参考图像细节或逻辑判断出现失误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205631.8701305,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_773"
+  },
+  "case_mathvision_mini_813_1777205720570": {
+    "case_id": "case_mathvision_mini_813_1777205720570",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The initial perception step incorrectly identified the answer as B, which was later confirmed by calculation but contradicted by verification. The error originated in the visual interpretation of the folding and cutting process, leading to a consistent but incorrect perception across multiple reasoning stages. Despite the verification step correcting the output, the final prediction still followed the consensus (B), indicating a failure in integrating corrective feedback from verification into the final decision.",
+    "repair_hints": "验证阶段（verification）的输出与感知和计算阶段的输出不一致，且最终答案被错误地设定为验证阶段的输出（A），而正确答案是C。这表明验证模块可能在逻辑推理或几何变换理解上存在根本性错误，导致其输出偏离了正确的解题路径。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777205720.570922,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_813"
+  },
+  "case_mathvision_mini_819_1777205722829": {
+    "case_id": "case_mathvision_mini_819_1777205722829",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the problem's spatial constraints or path requirements, leading to an underestimation of the required right turns. Despite the calculation and verification stages converging on 1, the initial perception stage output 3, which is closer but still incorrect. The correct answer is 4, indicating a failure in accurately interpreting the geometric layout or movement constraints in the image.",
+    "repair_hints": "感知模块（perception）错误地将正确答案识别为3，而计算和验证模块均输出1，导致最终预测答案与正确答案4不一致。感知模块的错误可能是由于对图像中路径结构的误解或视觉解析偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205722.8294325,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_819"
+  },
+  "case_mathvision_mini_823_1777205940464": {
+    "case_id": "case_mathvision_mini_823_1777205940464",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777205940.4641113,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_823"
+  },
+  "case_mathvision_mini_893_1777205943319": {
+    "case_id": "case_mathvision_mini_893_1777205943319",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The error stems from a logical inconsistency in the verification step, where the correct answer (E) was not properly identified despite the perception and calculation steps providing conflicting but potentially valid inputs. The verification step incorrectly selected C as the answer, indicating a failure in reasoning about the spatial constraints of die nets and opposite face color rules. This suggests a breakdown in applying the rule that opposite faces must be different colors across all net configurations.",
+    "repair_hints": "Aggregator错误地选择了共识答案D，而正确答案是E。尽管感知模块和计算模块分别输出了D和E，但验证模块输出了C，导致最终答案被错误修正为C。这表明验证模块的判断存在根本性错误，且Aggregator未能正确处理分歧，尤其是在验证模块输出与感知/计算模块不一致时。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777205943.3191748,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_893"
+  },
+  "case_mathvision_mini_850_1777205977804": {
+    "case_id": "case_mathvision_mini_850_1777205977804",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中存在逻辑断层：尽管通过方程组证明了从(0,0)到(7,7)无法用整数步长的(3,1)和(1,3)组合实现，但未能正确识别目标点坐标可能并非(7,7)，也未系统性地探索其他可能的目标位置或路径。最终结论依赖于‘典型问题’的外部知识而非严谨推导，导致错误地推测答案为4，而实际正确答案为3。这表明在缺乏图像信息时，对问题假设的过度依赖与逻辑验证不足共同导致了错误。",
+    "repair_hints": "推理过程中对目标位置A的坐标假设错误，且未能正确识别Kangaroo移动模式下的可达性条件。尽管尝试了多种路径组合，但未系统验证所有可能的坐标设定或利用数学方法（如线性组合与模运算）分析最小步数，导致最终结论偏离正确答案。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777205977.804537,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_850"
+  },
+  "case_mathvision_mini_913_1777206064935": {
+    "case_id": "case_mathvision_mini_913_1777206064935",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The perception module incorrectly interpreted the problem or visual input, leading to an incorrect initial answer (5). This error propagated through subsequent steps, despite calculation and verification modules producing different outputs. The final prediction (4) diverges from both the correct answer (2) and the consensus (5), indicating a failure in accurately perceiving the task requirements or diagram structure.",
+    "repair_hints": "感知模块（perception）错误地将答案识别为5，而计算模块（calculation）和验证模块（verification）分别输出0和2，表明存在对问题理解或执行逻辑的不一致。最终答案4是基于共识机制生成的，但该共识未能正确反映真实解，说明聚合器在处理分歧时未能准确判断哪个模块的输出更可靠。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206064.935732,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_913"
+  },
+  "case_mathvision_mini_946_1777206073658": {
+    "case_id": "case_mathvision_mini_946_1777206073658",
+    "task_family": "color",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as A, which suggests a misinterpretation of the visual configuration or coloring pattern in the square. Despite subsequent calculation and verification steps correcting this to C, the final answer still failed to match the correct answer D, indicating that the error in perception was not fully resolved by later stages. This reflects a persistent misreading of the geometric setup, possibly due to incorrect identification of regions or proportions.",
+    "repair_hints": "感知模块（perception）错误地识别了答案为A，而计算和验证模块均正确推导出答案为C，但最终答案仍为错误的D，表明存在未被检测到的下游逻辑或标签映射错误，可能在任务解析或答案映射阶段出现偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206073.6583316,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_946"
+  },
+  "case_mathvision_mini_934_1777206157890": {
+    "case_id": "case_mathvision_mini_934_1777206157890",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中未能正确识别选项之间的逻辑冲突，尤其是在处理组合唯一性约束时。尽管多个步骤指出所有选项在数量上都可能，但忽略了题目要求‘不重复’的组合意味着每个组合只能出现一次。关键错误在于未充分分析选项C和E中柠檬冰激凌与配料的搭配是否会导致重复组合，且最终选择D作为答案时未考虑芒果冰激凌与华夫饼的组合是否与其他约束冲突。此外，验证阶段输出B，而最终预测为D，表明存在内部一致性问题，反映出逻辑推理链中的断裂。",
+    "repair_hints": "推理过程中未能正确识别选项E（柠檬冰激凌 + 樱桃）在满足唯一性约束下的可行性，错误地认为其不可能，而实际上只要不重复使用相同组合，该组合是可能的。同时，最终答案选择D而非E，表明对选项之间的数量与唯一性关系判断失误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206157.890282,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_934"
+  },
+  "case_mathvision_mini_961_1777206158064": {
+    "case_id": "case_mathvision_mini_961_1777206158064",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as D, which suggests a misinterpretation of the diagram. Despite subsequent calculation and verification steps correcting this to A, the final answer still diverges from the correct answer E. This indicates that the perception phase introduced an error that was not fully corrected by downstream reasoning, possibly due to ambiguous visual interpretation or failure to accurately track the boat's path around each buoy.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的路径方向，将顺时针误判为逆时针，导致初始答案错误。尽管计算和验证模块修正了答案为A，但该修正基于错误的感知输入，未能纠正根本的视觉理解偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206158.06441,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_961"
+  },
+  "case_mathvision_mini_923_1777206169300": {
+    "case_id": "case_mathvision_mini_923_1777206169300",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中对图像内容的感知存在根本性错误。系统错误地假设图像显示为'2:48'，但未正确识别数字时钟在倒置后的视觉映射规则，导致后续所有时间推导基于错误的前提。特别是忽略了只有0、1、6、8、9等数字在倒置后仍可读的关键约束，从而无法正确构建倒置时间与原时间之间的对应关系。这种感知偏差贯穿整个推理链，导致最终计算和验证阶段均建立在错误基础上。",
+    "repair_hints": "推理过程中未能正确识别数字时钟倒置后的视觉映射规则，导致错误地假设时间差。关键错误在于未准确应用数字旋转180度的映射（如6↔9, 8↔8, 9↔6），且在构建倒置后时间时忽略了顺序反转和数字可读性约束，最终得出的时间差与实际不符。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206169.3002982,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_923"
+  },
+  "case_mathvision_mini_951_1777206195951": {
+    "case_id": "case_mathvision_mini_951_1777206195951",
+    "task_family": "yesno",
+    "failure_signature": "logic_error",
+    "failed_trace": "The system incorrectly perceived the visual information in the image, leading to a wrong initial answer. Despite correct calculation and verification steps, the error originated from misinterpreting the arrangement or labels in the image, which propagated through the reasoning chain. The perception module failed to correctly identify the configuration of letters on the balls, resulting in an incorrect final answer.",
+    "repair_hints": "感知模块（perception）在图像理解阶段错误地识别了关键信息，导致后续计算和验证模块基于错误前提得出错误结论。尽管所有模块一致输出C，但初始感知错误是根本原因。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206195.951805,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_951"
+  },
+  "case_mathvision_mini_1039_1777206201594": {
+    "case_id": "case_mathvision_mini_1039_1777206201594",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system consistently perceived the number of string pieces as 5 across all stages (perception, calculation, verification), but the correct answer is 4. This indicates a failure in visual perception or interpretation of the image, where an extra piece was incorrectly identified. The error persisted through all reasoning stages, suggesting a robust but incorrect initial perception.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的字符串数量，将实际的4根弦误判为5根，导致后续计算和验证模块沿用了错误的初始输入，最终输出错误答案。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206201.594763,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1039"
+  },
+  "case_mathvision_mini_1060_1777206243478": {
+    "case_id": "case_mathvision_mini_1060_1777206243478",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the number of lines of symmetry in the figure, likely due to misinterpretation of the image's geometric structure. Despite consistent agreement across perception, calculation, and verification stages, the initial perception was flawed, leading to a wrong final answer. The error propagated through all stages without detection, indicating a failure in visual interpretation rather than logical or computational reasoning.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的对称线数量，将实际为2条对称线的图形误判为5条，导致后续计算和验证模块沿用了错误的初始输入，从而得出错误答案。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206243.4786475,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1060"
+  },
+  "case_mathvision_mini_965_1777206264757": {
+    "case_id": "case_mathvision_mini_965_1777206264757",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The initial perception step incorrectly identified the answer as B, likely due to misinterpreting the image or the relative positions of the gondolas. This error propagated through the reasoning process, despite later calculation and verification steps attempting to correct it. The final answer (C) was still incorrect, indicating that the perception error was not fully resolved by subsequent stages, even though the calculation step correctly identified D. The discrepancy suggests a failure in aligning visual interpretation with accurate geometric reasoning.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的关键信息，导致初始答案为B，而计算模块（calculation）虽然正确推导出D，但被后续验证模块（verification）错误修正为C，说明验证逻辑存在缺陷，未能正确评估计算结果的合理性。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206264.7579753,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_965"
+  },
+  "case_mathvision_mini_1050_1777206288642": {
+    "case_id": "case_mathvision_mini_1050_1777206288642",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777206288.642964,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1050"
+  },
+  "case_mathvision_mini_1137_1777206311182": {
+    "case_id": "case_mathvision_mini_1137_1777206311182",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the answer as E, which suggests a misinterpretation of the 3D structure or its projections. This error propagated through subsequent steps, despite the calculation and verification stages producing different answers (B and D), indicating inconsistent perception of the visual input. The final prediction (E) contradicts the correct answer (A), highlighting a fundamental failure in spatial reasoning or image interpretation.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的视图，将无法获得的视图误判为可获得的视图，导致最终答案错误。尽管计算和验证模块分别输出了B和D，但感知模块的初始错误主导了后续推理方向，且聚合器未能有效纠正该错误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206311.1829588,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1137"
+  },
+  "case_mathvision_mini_1174_1777206363050": {
+    "case_id": "case_mathvision_mini_1174_1777206363050",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the answer as 'A' during the initial perception phase, which propagated through subsequent stages (calculation and verification) without correction. Despite the final prediction being 'D', the correct answer is 'B', indicating a fundamental misinterpretation of the problem's geometric constraints or diagram. The perception error likely stemmed from misreading the perpendicularity conditions or misidentifying key points in the equilateral triangle setup.",
+    "repair_hints": "系统在推理过程中未能正确处理几何条件，导致最终答案错误。尽管感知和验证阶段均输出A，但计算阶段给出9 cm²（可能对应面积），而最终预测却为D，与正确答案B不符，表明存在内部逻辑不一致或模型对问题理解偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777206363.050791,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1174"
+  },
+  "case_mathvision_mini_1211_1777206404482": {
+    "case_id": "case_mathvision_mini_1211_1777206404482",
+    "task_family": "yesno",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "在感知阶段，系统错误地识别了图像中的数字（如将3、4误读为可旋转数字），导致后续推理基于错误的输入。尽管后续计算和验证步骤尝试修正逻辑，但初始感知错误无法被纠正，最终导致答案错误。该错误源于对图像内容的不准确解读，尤其是在缺乏实际图像的情况下依赖假设。",
+    "repair_hints": "感知阶段对图像中数字的识别错误，导致后续推理基于错误输入进行。具体而言，将图像中的数字误读为6384，而实际应为其他可旋转数字组合（如3579），但关键问题是3、5、7等数字在180度旋转后无法形成有效数字，因此推理过程未能正确处理非标准数字映射或视觉错觉，最终导致计算和验证阶段均基于无效假设。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206404.4820356,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1211"
+  },
+  "case_mathvision_mini_1203_1777206409409": {
+    "case_id": "case_mathvision_mini_1203_1777206409409",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "The system exhibits a logic error where the final answer is determined by the aggregator's output (D) despite the verification step correctly identifying A as the correct answer. The calculation step incorrectly outputs E, and the perception step outputs D, but the verification step correctly identifies A. However, the final prediction is E, which contradicts both the verification result and the consensus. This indicates a failure in the decision-making logic, possibly due to incorrect weighting or override of the verification step.",
+    "repair_hints": "推理过程中各模块（perception, calculation, verification）输出不一致，且最终答案选择未正确反映验证阶段的修正结果，导致错误预测。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206409.4096434,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1203"
+  },
+  "case_mathvision_mini_1167_1777206430999": {
+    "case_id": "case_mathvision_mini_1167_1777206430999",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "The error stems from a misinterpretation of the visual information in the diagram, which is critical for solving the problem. The reasoning process assumes various geometric configurations (e.g., alternating deflection angles, mirror reflection paths) without sufficient grounding in the actual image. The perception step incorrectly identifies the answer as D, while the calculation step arrives at B, indicating a disconnect between visual interpretation and mathematical deduction. The lack of access to the image leads to speculative assumptions about angle roles (deflection vs. inclination), resulting in flawed logic. This pattern reflects a failure in accurately perceiving or representing the spatial relationships in the diagram, leading to incorrect modeling of the zig-zag path.",
+    "repair_hints": "推理过程中对角度的物理意义理解错误，误将路径偏转角当作与边的夹角进行代数求和，导致计算出的φ为-3°，而实际应基于几何关系（如平行线内错角、三角形外角定理）或镜像法分析。此外，缺乏图像信息导致无法准确判断角度位置关系，进而影响模型对题型结构的正确建模。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206430.9999037,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1167"
+  },
+  "case_mathvision_mini_1226_1777206487114": {
+    "case_id": "case_mathvision_mini_1226_1777206487114",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "The trajectory shows a disagreement among the proposers (perception, calculation, verification) with conflicting outputs (D, A, B), leading to a consensus on D despite the correct answer being A. The final prediction (C) diverges from both the consensus and the correct answer, indicating a failure in logical aggregation or reasoning alignment. This suggests that the system failed to correctly resolve conflicting signals, possibly due to flawed weighting or integration of evidence.",
+    "repair_hints": "Aggregator在存在分歧的情况下未能正确识别并纠正感知模块（perception）与计算模块（calculation）之间的冲突，错误地将共识答案D作为最终预测，而忽略了计算模块的正确输出A。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206487.1140728,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1226"
+  },
+  "case_mathvision_mini_1335_1777206550512": {
+    "case_id": "case_mathvision_mini_1335_1777206550512",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as 4, which was not corrected by subsequent calculation or verification steps. Despite the calculation and verification both converging on 3, the final prediction reverted to the incorrect perceived value of 4, indicating a failure in aligning the final output with the consensus of reasoning steps.",
+    "repair_hints": "感知模块（perception）错误地将答案识别为4，而计算和验证模块均正确得出3，但最终预测答案仍被设定为4，表明系统在聚合阶段未能正确采纳多数一致的正确结果，导致输出与真实答案2不符。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206550.5123,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1335"
+  },
+  "case_mathvision_mini_1301_1777206583350": {
+    "case_id": "case_mathvision_mini_1301_1777206583350",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "推理过程中错误地假设了从起点到终点的最短路径只有一条，忽略了国王在移动时可能通过不同的中间点组合达到目标。具体来说，在3x3网格中，从(1,1)到(3,3)的最短路径为2步，但存在多种方式实现：例如，可以通过(2,2)直接到达，也可以通过其他相邻格子（如(2,1)或(1,2)）进行迂回，只要总步数仍为2。然而，由于每步必须改变行和列，实际上只有对角线移动才能满足条件。关键错误在于未充分枚举所有可能的两步路径，误判为唯一路径。正确的分析应考虑所有满足位移要求的移动序列，最终得出4条路径。",
+    "repair_hints": "推理过程中错误地假设从(1,1)到(3,3)的最短路径必须经过中心点(2,2)，并认为只有唯一一条路径。实际上，国王在最少步数（2步）内可以从(1,1)到(3,3)通过多种方式移动，只要每一步改变行和列各1单位即可。但关键在于：虽然路径必须满足总位移为(2,2)，但第一步可以是任意一个能最终到达终点的合法移动，而不仅仅是(2,2)。然而，在3x3网格中，从(1,1)出发，要两步到达(3,3)，必须每步移动(+1,+1)，因此路径只能是(1,1)→(2,2)→(3,3)。这表明初始分析正确，但实际正确答案为4，说明问题可能不在路径枚举，而在对‘最小步数’的理解或网格大小的误判。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206583.350615,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1301"
+  },
+  "case_mathvision_mini_1388_1777206659204": {
+    "case_id": "case_mathvision_mini_1388_1777206659204",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The system incorrectly perceived the answer as D across all stages (perception, calculation, verification), despite the correct answer being B. This indicates a failure in correctly interpreting or processing the problem's constraints, likely due to misreading or misunderstanding the spatial conditions described in the question.",
+    "repair_hints": "模型在推理过程中未能正确解析问题的几何约束条件，导致错误地选择了选项D，而正确答案是B。尽管多个模块（perception, calculation, verification）均输出了D，但该结果与真实答案不符，表明核心逻辑推理存在缺陷。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777206659.2042372,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1388"
+  },
+  "case_mathvision_mini_1414_1777206691832": {
+    "case_id": "case_mathvision_mini_1414_1777206691832",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the length of the chain as 4, likely due to misinterpreting the interlinking structure of the rings. This error propagated through the calculation and verification steps, where the verification step corrected it to 7, but still failed to arrive at the correct answer of 5. The failure stems from a visual misinterpretation of how the rings are connected, leading to an incorrect count of the chain length.",
+    "repair_hints": "感知模块（perception）和计算模块（calculation）均错误地将答案识别为4，而验证模块（verification）正确识别为7，但最终答案却输出为7，与正确答案5不符。这表明在聚合阶段存在逻辑错误或对验证模块的误用，导致最终答案偏离正确值。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777206691.8329065,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1414"
+  },
+  "case_mathvision_mini_1426_1777206701103": {
+    "case_id": "case_mathvision_mini_1426_1777206701103",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly identified the measuring jug with a different amount of water based on visual perception. Despite the correct answer being B, the initial perception step incorrectly selected D, indicating a failure in accurately interpreting the visual input. The subsequent calculation and verification steps corrected this to E, but the final prediction reverted to D, suggesting inconsistency in the reasoning chain and a failure in aligning perception with final output.",
+    "repair_hints": "感知阶段（perception）错误地识别了图像内容，将实际应为B的正确答案误判为D，导致后续计算和验证阶段基于错误输入进行推理，最终输出错误答案。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206701.103122,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1426"
+  },
+  "case_mathvision_mini_1399_1777206766074": {
+    "case_id": "case_mathvision_mini_1399_1777206766074",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "推理过程中存在逻辑断言错误，特别是在判断3种颜色是否可行时。尽管尝试了多种构造方案并发现对角线无法满足条件，但未能正确识别最小颜色数的下界和上界之间的矛盾。最终错误地认为4是答案，而实际正确答案为5，表明在逻辑推导中忽略了某些约束条件或构造可能性，导致结论错误。",
+    "repair_hints": "推理过程中错误地假设了3种颜色无法满足条件，但未能正确构造或证明4种颜色的可行性，最终错误地得出答案为3，而实际最小颜色数为5。关键错误在于对‘对角线拉丁方’存在性的误判以及在尝试构造时未穷尽所有可能性。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206766.0746963,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1399"
+  },
+  "case_mathvision_mini_1547_1777206766802": {
+    "case_id": "case_mathvision_mini_1547_1777206766802",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception phase incorrectly identified the answer as B, which was later corrected by the verification phase to C. However, both were incorrect, and the correct answer is A. This indicates a failure in accurately perceiving the spatial relationships and rotational symmetry of the 3D cube structures, leading to an incorrect initial judgment that was not fully corrected despite verification.",
+    "repair_hints": "验证阶段（verification）的输出与感知和计算阶段的输出不一致，且最终答案被错误地采纳为验证阶段的输出（C），而正确答案是A。这表明验证模块存在逻辑或判断错误，导致对旋转后图形匹配的误判。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206766.8027184,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1547"
+  },
+  "case_mathvision_mini_1564_1777206832398": {
+    "case_id": "case_mathvision_mini_1564_1777206832398",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777206832.398952,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1564"
+  },
+  "case_mathvision_mini_1668_1777206861452": {
+    "case_id": "case_mathvision_mini_1668_1777206861452",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The system incorrectly perceived the final configuration of the paper after folding and cutting, leading to an overestimation of square pieces. The perception module likely misinterpreted the symmetry or overlap in the folded state, resulting in a count of 9 squares instead of the correct number. This error propagated through the calculation and verification stages, where subsequent reasoning failed to correct the initial misperception.",
+    "repair_hints": "推理过程中感知模块（perception）错误地将最终图形的结构理解为产生9个正方形，而计算模块（calculation）基于错误的折叠和切割逻辑得出4个正方形，验证模块（verification）未能纠正这两个错误，导致共识答案错误。实际正确答案为5，说明对折叠、切割与展开后形状的几何分析存在系统性偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206861.452276,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1668"
+  },
+  "case_mathvision_mini_1512_1777206862129": {
+    "case_id": "case_mathvision_mini_1512_1777206862129",
+    "task_family": "yesno",
+    "failure_signature": "logic_error",
+    "failed_trace": "在感知阶段，系统错误地假设了图形的对称性或点的位置关系，尤其是在推断∠CAE = 30°时，基于对称性进行了未经验证的假设。尽管AB = AC且AD = AE，但未充分证明D和E关于角平分线对称，导致后续角度计算依赖于不成立的前提。此外，在多个推理步骤中重复出现对∠DAE的误判，混淆了∠BAC的组成部分，最终影响了对∠CDE的正确求解。",
+    "repair_hints": "推理过程中对角度关系的假设存在错误，特别是关于∠DAE和∠DAC的等价性。在多个步骤中，错误地将∠DAE与∠DAC视为相等，而实际上∠DAE是∠BAC的一部分，但其大小依赖于点D和E的具体位置。此外，在计算∠CDE时，虽然最终得出15°，但该结论基于不严谨的特殊值假设（如∠BAC = 80°），并未验证其普遍性，导致逻辑链断裂。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206862.1295524,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1512"
+  },
+  "case_mathvision_mini_1781_1777206921162": {
+    "case_id": "case_mathvision_mini_1781_1777206921162",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the image content, leading to an incorrect count of existing roads. Despite correct calculation and verification steps assuming the perceived input, the initial perception of the map's structure was flawed, resulting in a wrong final answer. The error originated from misinterpreting the number of roads present in the incomplete map.",
+    "repair_hints": "模型在感知阶段错误地识别了图像中的道路连接情况，导致计算出的缺失道路数量不正确。尽管后续的计算和验证步骤均基于错误的感知输入，因此得出的答案为4，而实际正确答案是3。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777206921.1624475,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1781"
+  },
+  "case_mathvision_mini_1696_1777206928724": {
+    "case_id": "case_mathvision_mini_1696_1777206928724",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "在初始感知阶段，错误地假设每个区域恰好有一棵树，忽略了图像中区域D实际有两棵树的细节。这一错误导致后续所有推理基于不准确的树分布假设进行，最终得出错误结论。尽管后期发现了区域D有两棵树，但未能及时修正前期推理路径，导致逻辑链断裂。",
+    "repair_hints": "推理过程中对初始树分布的假设错误，误认为每个区域各有一棵树，而实际上区域D有两棵树，其他区域各一棵。这一错误导致后续所有路径平衡分析基于错误前提，最终得出错误结论。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777206928.724118,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1696"
+  },
+  "case_mathvision_mini_1814_1777207008547": {
+    "case_id": "case_mathvision_mini_1814_1777207008547",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The perception module incorrectly interpreted the visual information in Figure 1, leading to an incorrect initial answer of 4. This error propagated through the system despite verification and calculation steps producing conflicting outputs (7), indicating a failure in accurately extracting or interpreting the mountain profile data. The final prediction (7) diverges from both the perceived (4) and correct (3) values, suggesting that the perception error was not corrected by subsequent reasoning stages.",
+    "repair_hints": "感知模块（perception）和验证模块（verification）均输出答案为4，但计算模块（calculation）错误地输出7，导致最终答案被错误地预测为7。尽管共识机制选择了4，但系统最终采纳了计算模块的输出，表明存在决策流程缺陷。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207008.547915,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1814"
+  },
+  "case_mathvision_mini_1813_1777207062107": {
+    "case_id": "case_mathvision_mini_1813_1777207062107",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception phase incorrectly identified the answer as 1, which was carried forward through calculation and consensus, despite verification later suggesting 2. This indicates a failure in accurately interpreting the problem or diagram (likely due to incomplete or incorrect visual parsing), leading to a cascading error where subsequent reasoning built upon a flawed initial perception. The final answer of 2 still does not match the correct answer of 4, suggesting that the perception error was not fully corrected even after verification.",
+    "repair_hints": "推理过程中感知和计算阶段均错误地输出了1，而验证阶段修正为2，但最终答案仍为2而非正确答案4，表明系统未能正确识别或处理拉丁方排列的计数问题，可能由于对约束条件（每行每列各色唯一）的组合数量理解不足。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207062.1078312,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1813"
+  },
+  "case_mathvision_mini_1787_1777207062629": {
+    "case_id": "case_mathvision_mini_1787_1777207062629",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the problem or its constraints, leading to a wrong answer despite consistent internal reasoning across proposers and aggregator. The perception phase likely misinterpreted the grid configuration or the counting logic from the table, resulting in an incorrect selection of answer E when the correct answer is D.",
+    "repair_hints": "尽管感知、计算和验证阶段均输出答案E，且Aggregator达成一致共识，但最终预测答案却为C，与正确答案D不符。这表明在从共识到最终预测的决策流程中存在逻辑断层或错误映射，可能是由于系统内部状态错误、答案标签混淆或后处理阶段的硬编码错误导致。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207062.6294835,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1787"
+  },
+  "case_mathvision_mini_1861_1777207101294": {
+    "case_id": "case_mathvision_mini_1861_1777207101294",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The system incorrectly perceived the diagram or misinterpreted the geometric relationships, leading to a wrong answer despite correct calculation and verification steps. The perception step returned 'A' without proper analysis of the diagram, suggesting a failure in visual interpretation or understanding of the reflex angle and perpendicular lines.",
+    "repair_hints": "系统在推理过程中未能正确解析几何关系，尤其是在处理反射角和垂直线段之间的角度关系时出现错误。尽管感知、计算和验证模块均输出了答案A，但最终预测答案为C，而正确答案是D，表明存在内部逻辑不一致或模型对几何图形的误读。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207101.2948592,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1861"
+  },
+  "case_mathvision_mini_1920_1777207142730": {
+    "case_id": "case_mathvision_mini_1920_1777207142730",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the correct diagram as D, which suggests a misinterpretation of the visual pattern or geometric behavior of the midpoint locus. This error was not corrected in subsequent calculation steps, indicating a persistent perceptual bias. The verification step correctly identified B, but this correction was overridden by the aggregator's consensus on D, showing a failure in resolving conflicting outputs. The final answer (B) still differs from the correct answer (E), indicating that the system failed to accurately model the physical motion of the wheel along the zig-zag path and the resulting midpoint trajectory.",
+    "repair_hints": "验证阶段（verification）的输出与感知和计算阶段的输出不一致，且最终答案被错误地确定为B，而正确答案是E。这表明验证模块可能在逻辑推理或图像理解上存在缺陷，导致其输出错误，从而影响了最终决策。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207142.7303214,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1920"
+  },
+  "case_mathvision_mini_1915_1777207240222": {
+    "case_id": "case_mathvision_mini_1915_1777207240222",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "在感知阶段，系统错误地识别了图像中的数字布局，特别是主对角线的数字。推理过程假设主对角线为10, 10, 100，但这一假设导致后续所有计算矛盾（如乘积不一致、所需数字不在集合中）。尽管多次验证中心数字为10，但未能正确识别其他位置的数字，尤其是右上角和左下角的数值。这种错误源于对视觉输入的误读，进而引发连锁推理失败。即使后续通过指数分析修正目标乘积为1000，仍因初始布局错误导致最终答案偏差。",
+    "repair_hints": "推理过程中对图像中数字的识别错误导致后续所有计算和逻辑推导偏离正确路径。具体而言，主对角线被误认为是10, 10, 100，但实际上应为其他组合；同时，在缺乏图像的情况下，假设了不正确的初始布局，导致最终答案错误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207240.2225933,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1915"
+  },
+  "case_mathvision_mini_2293_1777207287729": {
+    "case_id": "case_mathvision_mini_2293_1777207287729",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The agent misinterpreted the question due to a failure in accurately perceiving the task's intent. Despite recognizing that AB = a and noting the discrepancy between this fact and the options, the agent incorrectly assumed the question was asking for an expression involving both a and b, rather than correctly identifying that the problem likely contains a typo or requires image-based reasoning. This led to a flawed inference process where the agent attempted to derive a formula for AB when it was already given as 'a'. The error stems from over-reliance on option structure without validating the core question logic.",
+    "repair_hints": "题目存在表述错误或关键信息缺失，特别是'AB的度量等于什么？'这一问题与已知条件AB = a矛盾，且选项中无a本身，表明题目可能意图求其他边长但误写为AB。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207287.7299807,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2293"
+  },
+  "case_mathvision_mini_2565_1777207297595": {
+    "case_id": "case_mathvision_mini_2565_1777207297595",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The initial perception step incorrectly identified the answer as C, which suggests a misinterpretation of the visual data in the line graph. Despite subsequent calculation and verification steps correctly identifying D, the final prediction reverted to the incorrect perception-based answer (C), indicating a failure in integrating correct reasoning with visual interpretation.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的关键信息，将最大月度价格下跌误判为发生在某个非正确月份（输出C），而计算和验证模块虽然修正为D，但未能纠正感知阶段的根本性错误。最终答案仍受感知模块的初始错误影响，导致整体推理链偏离正确路径。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207297.5951278,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2565"
+  },
+  "case_mathvision_mini_2398_1777207389779": {
+    "case_id": "case_mathvision_mini_2398_1777207389779",
+    "task_family": "general",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "推理过程中对'acute angle'的定义存在根本性误解，误将星形中凹角（B类）的内角当作锐角处理，而实际上在正n角星形中，凹角的内角通常大于180°，其锐角应指外角或补角。尽管多个步骤尝试修正，但未能正确建立角度关系模型，导致最终方程推导虽形式自洽，却基于错误前提。此外，在验证阶段未充分考虑几何约束（如n必须为整数且满足星形构造条件），导致得出错误结论。",
+    "repair_hints": "错误源于对'acute angle at B₁'的误解，即误将B类顶点的内角视为锐角，而实际上在正n角星形中，B类顶点是凹角，其内角大于180°，因此题目中的'acute angle'指的是该顶点处的外角（或补角），而非内角。这一误解导致后续所有角度关系和方程建立错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207389.7795227,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2398"
+  },
+  "case_mathvision_mini_2659_1777207409443": {
+    "case_id": "case_mathvision_mini_2659_1777207409443",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "The reasoning process shows inconsistent outputs across perception, calculation, and verification stages (E, B, C respectively), indicating a failure in logical consistency. Despite the aggregator selecting B as the consensus with high confidence, the final answer was C, which still differs from the correct answer D. This suggests that the logic used to interpret the distance function over time was flawed—likely due to misjudging how straight-line distance changes as Tess moves around the rectangle. The error pattern is a persistent logical inconsistency in modeling the geometric relationship between position and distance.",
+    "repair_hints": "错误的根源在于推理过程中对问题的理解偏差，特别是对Tess在矩形块上运动时其到起点J的直线距离变化规律的误判。尽管多个组件（perception, calculation, verification）给出了不同答案，但最终决策依赖于Aggregator的共识，而该共识未能正确反映几何距离随路径变化的真实行为。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207409.443288,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2659"
+  },
+  "case_mathvision_mini_2474_1777207472946": {
+    "case_id": "case_mathvision_mini_2474_1777207472946",
+    "task_family": "yesno",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中假设正八面体的顶点在六条棱上以相同参数 t 分割，并基于对称性推导边长相等，但未正确识别正八面体的连接结构。关键错误在于将 AB 和 AD 作为相邻边进行比较，而实际上正八面体中从 P1 侧的点应连接到 P1' 侧的对应点（如 A 连接到 E、F 等），而非同组点或非对称点。此外，在计算距离时误用了连接关系，导致方程无解，进而错误地否定可能性。该错误源于对几何结构的误解，即未能准确建模正八面体在立方体中的内接方式。",
+    "repair_hints": "推理过程中对正八面体顶点连接方式的假设错误，导致距离计算和方程建立不成立。具体而言，错误地假设了AB和AD是正八面体的边，而实际上正八面体的边应连接来自P1组和P1'组的顶点（如A与E、F等），而非同组内的点（如A与B）。此外，多个步骤中重复使用错误的边长关系进行求解，最终导致无实数解的矛盾。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207472.946621,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2474"
+  },
+  "case_mathvision_mini_2648_1777207477009": {
+    "case_id": "case_mathvision_mini_2648_1777207477009",
+    "task_family": "position",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The error stems from a misperception of the 3D structure due to the absence of an image. The reasoning assumes a specific configuration (e.g., 2×2×2 block with extensions or a 3×3 base with upper layer) without sufficient justification, leading to incorrect face exposure counts. The perception phase incorrectly infers the figure's geometry, which cascades into flawed calculations and verification. This is a classic case where missing visual input leads to an erroneous mental model.",
+    "repair_hints": "推理过程中对立体结构的假设错误，导致对立方体暴露面数的计算偏差。具体而言，错误地假设了14个立方体组成的结构为2×2×2核心加6个外延立方体，或3×3底层加5个上层立方体，但未正确识别实际结构（如标准十字形或T形结构），从而错误推导出具有4个红面的立方体数量。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207477.0090911,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2648"
+  },
+  "case_mathvision_mini_2774_1777207526591": {
+    "case_id": "case_mathvision_mini_2774_1777207526591",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "The system reached a consensus on answer D during verification, but the final prediction was B, indicating a discrepancy between the aggregation logic and the final output. This suggests a failure in the decision-making or aggregation process where the final answer does not align with the consensus result, despite high confidence. The correct answer is E, which was not considered by any proposer or aggregator, pointing to a systemic logic flaw in reasoning or answer selection.",
+    "repair_hints": "推理过程中存在计算错误，导致最终答案与正确答案不符。尽管感知和验证阶段均输出答案D，但计算阶段错误地输出了B，而最终答案却采用了计算阶段的输出（B），这表明系统在聚合时未能正确处理冲突或识别出计算阶段的错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207526.5916777,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2774"
+  },
+  "case_mathvision_mini_2786_1777207565603": {
+    "case_id": "case_mathvision_mini_2786_1777207565603",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the answer as 20, which suggests a misinterpretation of the graph or the question. Despite subsequent calculation and verification steps converging on 5, the final prediction reverted to the incorrect perception-based answer (20), indicating that the perception error was not corrected by downstream reasoning stages. This reflects a failure in cross-stage validation where the system failed to override an early erroneous perception.",
+    "repair_hints": "感知模块（perception）错误地将答案识别为20，而计算和验证模块正确得出5，但最终答案仍采用感知模块的输出，导致系统未能纠正感知错误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207565.6033134,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2786"
+  },
+  "case_mathvision_mini_26_1777207628672": {
+    "case_id": "case_mathvision_mini_26_1777207628672",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the correct flower based on visual features (e.g., number of petals or leaves), leading to an incorrect answer (A). Despite subsequent calculation and verification steps, the error persisted due to misinterpretation of the image content. The final answer (C) differs from both the perceived and calculated answers, indicating a possible inconsistency in the reasoning chain, but the root cause lies in the initial misperception of the image.",
+    "repair_hints": "验证阶段（verification）的输出与感知和计算阶段的输出不一致，且最终答案被错误地采纳为C，而正确答案是B。这表明在验证阶段存在逻辑或视觉判断错误，可能由于对图像细节（如花瓣和叶子数量）的误读导致。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207628.6722841,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_26"
+  },
+  "case_mathvision_mini_41_1777207638151": {
+    "case_id": "case_mathvision_mini_41_1777207638151",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207638.151572,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_41"
+  },
+  "case_mathvision_mini_79_1777207692225": {
+    "case_id": "case_mathvision_mini_79_1777207692225",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207692.2258382,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_79"
+  },
+  "case_mathvision_mini_90_1777207704364": {
+    "case_id": "case_mathvision_mini_90_1777207704364",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207704.364117,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_90"
+  },
+  "case_mathvision_mini_58_1777207759306": {
+    "case_id": "case_mathvision_mini_58_1777207759306",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207759.3064268,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_58"
+  },
+  "case_mathvision_mini_210_1777207848524": {
+    "case_id": "case_mathvision_mini_210_1777207848524",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207848.524449,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_210"
+  },
+  "case_mathvision_mini_231_1777207917739": {
+    "case_id": "case_mathvision_mini_231_1777207917739",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777207917.7395291,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_231"
+  },
+  "case_mathvision_mini_234_1777208158062": {
+    "case_id": "case_mathvision_mini_234_1777208158062",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "The initial perception step incorrectly identified the answer as 3, which influenced subsequent reasoning steps. Despite later calculation and verification stages producing different outputs (1 and 5), the final prediction was based on a flawed perception, indicating a failure in correctly interpreting the visual input or problem constraints.",
+    "repair_hints": "验证阶段的输出（5）与计算阶段的正确结果（1）不一致，导致最终答案错误。这表明验证模块可能未正确执行或存在逻辑缺陷，未能纠正计算阶段的错误。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208158.062231,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_234"
+  },
+  "case_mathvision_mini_254_1777208162643": {
+    "case_id": "case_mathvision_mini_254_1777208162643",
+    "task_family": "yesno",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208162.6433556,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_254"
+  },
+  "case_mathvision_mini_263_1777208250133": {
+    "case_id": "case_mathvision_mini_263_1777208250133",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208250.133346,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_263"
+  },
+  "case_mathvision_mini_242_1777208260212": {
+    "case_id": "case_mathvision_mini_242_1777208260212",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777208260.2128632,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_242"
+  },
+  "case_mathvision_mini_255_1777208312896": {
+    "case_id": "case_mathvision_mini_255_1777208312896",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208312.8966506,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_255"
+  },
+  "case_mathvision_mini_270_1777208342257": {
+    "case_id": "case_mathvision_mini_270_1777208342257",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777208342.2574937,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_270"
+  },
+  "case_mathvision_mini_272_1777208346195": {
+    "case_id": "case_mathvision_mini_272_1777208346195",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208346.195686,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_272"
+  },
+  "case_mathvision_mini_273_1777208388298": {
+    "case_id": "case_mathvision_mini_273_1777208388298",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208388.2987423,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_273"
+  },
+  "case_mathvision_mini_284_1777208541768": {
+    "case_id": "case_mathvision_mini_284_1777208541768",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "The error stems from a misperception of the diagram's structure. The reasoning assumes a specific configuration (e.g., a central circle with six outer circles forming 8 triangles, including two large ones like A1,A3,A5 and A2,A4,A6) without sufficient evidence. This leads to incorrect constraints and conclusions about the values in the circles. The actual diagram likely has a different topology, such as one where only 7 circles exist but with overlapping triangles that do not include both large equilateral triangles. The perception of the diagram is flawed, causing downstream logical errors in the calculation and verification steps.",
+    "repair_hints": "推理过程中对图的结构假设错误，导致建立的方程组和约束条件不准确。具体而言，错误地假设了8个三角形的构成方式（如6个小三角形加2个大三角形），而实际图的结构可能不同，使得后续推导出的变量关系（如所有外圈值相等）不成立，从而得出错误结论。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208541.7687006,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_284"
+  },
+  "case_mathvision_mini_285_1777208554981": {
+    "case_id": "case_mathvision_mini_285_1777208554981",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777208554.981408,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_285"
+  },
+  "case_mathvision_mini_290_1777208592714": {
+    "case_id": "case_mathvision_mini_290_1777208592714",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208592.7144334,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_290"
+  },
+  "case_mathvision_mini_291_1777208626631": {
+    "case_id": "case_mathvision_mini_291_1777208626631",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208626.631478,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_291"
+  },
+  "case_mathvision_mini_286_1777208649679": {
+    "case_id": "case_mathvision_mini_286_1777208649679",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208649.6797755,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_286"
+  },
+  "case_mathvision_mini_296_1777208663457": {
+    "case_id": "case_mathvision_mini_296_1777208663457",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777208663.4579532,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_296"
+  },
+  "case_mathvision_mini_293_1777208733250": {
+    "case_id": "case_mathvision_mini_293_1777208733250",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208733.250637,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_293"
+  },
+  "case_mathvision_mini_307_1777208736549": {
+    "case_id": "case_mathvision_mini_307_1777208736549",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as 3, which was later overwritten by a calculation step producing 5. However, the verification step reverted back to 3, indicating inconsistency in the reasoning chain. The final prediction (5) contradicts both perception and verification, suggesting a failure in aligning the final output with the most consistent intermediate result. This reflects a perception error where the visual interpretation of the diagram was misaligned with the actual path logic.",
+    "repair_hints": "感知模块（perception）和验证模块（verification）均输出答案为3，但计算模块（calculation）错误地输出了5，导致最终答案被错误地预测为5。尽管共识为3，但系统未正确处理模块间的冲突，而是以计算模块的输出作为最终答案，这表明决策机制存在缺陷。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208736.5496402,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_307"
+  },
+  "case_mathvision_mini_325_1777208810880": {
+    "case_id": "case_mathvision_mini_325_1777208810880",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208810.8807795,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_325"
+  },
+  "case_mathvision_mini_297_1777208832623": {
+    "case_id": "case_mathvision_mini_297_1777208832623",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中对图像中点C的位置和几何关系存在根本性误解。尽管多个步骤正确推导出△OBC为等边三角形且∠BOC = 60°，但关键错误在于假设OC = OB + BC（共线），导致误判C在圆外。实际上，由于CX是直径，C必须在圆上，因此OC = r，结合OB = BC = r，应得出△OBC为等边三角形，而非共线结构。此感知偏差引发后续所有面积计算错误，最终导致选择错误答案。",
+    "repair_hints": "推理过程中对阴影区域的假设错误，且未能正确识别图像中阴影部分的实际构成。尽管通过几何分析正确推导出∠BOC = 60°，并确认△OBC为等边三角形，但所有推理均基于‘阴影是扇形BOC’或类似小区域的假设，而实际阴影区域可能是由直径AB和CX分割形成的更大区域（如两个相邻扇形或弓形组合），导致面积比例计算偏差。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208832.6231477,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_297"
+  },
+  "case_mathvision_mini_351_1777208877236": {
+    "case_id": "case_mathvision_mini_351_1777208877236",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208877.2361403,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_351"
+  },
+  "case_mathvision_mini_319_1777208955977": {
+    "case_id": "case_mathvision_mini_319_1777208955977",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "推理过程中在镜像法的应用上存在逻辑错误。虽然正确识别了使用镜像法来处理反射路径，但在确定镜像方向和最终落点时出现了混淆。具体表现为：未能准确追踪球在多次反射后的镜像位置，错误地假设路径终点对应于(6,2)或类似坐标，并且在计算总位移时忽略了反射顺序对镜像方向的影响。此外，在计算最终落点时，误将x坐标取模3后得到1.8m作为答案，但未验证该点是否符合实际路径几何约束。这种错误源于对镜像展开中坐标变换规则的误解，导致路径终点定位错误。",
+    "repair_hints": "推理过程中错误地假设了镜像路径的终点坐标，导致最终落点计算错误。具体而言，在镜像法中，未能正确追踪反射顺序和对应的镜像方向，误将路径终点设为(4.8, 2)并取模3，从而得出x=1.8m的结论，而实际应通过精确的镜像展开和直线交点计算得到不同结果。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777208955.9778316,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_319"
+  },
+  "case_mathvision_mini_333_1777208962616": {
+    "case_id": "case_mathvision_mini_333_1777208962616",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777208962.6160374,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_333"
+  },
+  "case_mathvision_mini_364_1777209045549": {
+    "case_id": "case_mathvision_mini_364_1777209045549",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209045.5499198,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_364"
+  },
+  "case_mathvision_mini_403_1777209103272": {
+    "case_id": "case_mathvision_mini_403_1777209103272",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209103.2729769,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_403"
+  },
+  "case_mathvision_mini_427_1777209191905": {
+    "case_id": "case_mathvision_mini_427_1777209191905",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209191.9051335,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_427"
+  },
+  "case_mathvision_mini_386_1777209244235": {
+    "case_id": "case_mathvision_mini_386_1777209244235",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209244.235464,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_386"
+  },
+  "case_mathvision_mini_390_1777209250419": {
+    "case_id": "case_mathvision_mini_390_1777209250419",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209250.4199471,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_390"
+  },
+  "case_mathvision_mini_437_1777209343712": {
+    "case_id": "case_mathvision_mini_437_1777209343712",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "模型在感知阶段错误地将问题理解为求所有3x3拉丁方的数量（12），而忽略了题目中左上角固定为1的约束条件。尽管后续推理过程中尝试修正，但初始感知偏差导致整个推理路径偏离正确方向，最终输出错误答案。这种错误源于对问题关键约束（(1,1)=1）的忽视或误解。",
+    "repair_hints": "推理过程中对3x3拉丁方在左上角固定为1时的计数方法存在根本性错误，误将总数12除以3得到4，但未正确枚举所有合法情况，导致最终答案错误。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209343.7123756,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_437"
+  },
+  "case_mathvision_mini_474_1777209357015": {
+    "case_id": "case_mathvision_mini_474_1777209357015",
+    "task_family": "general",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209357.0153954,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_474"
+  },
+  "case_mathvision_mini_534_1777209425161": {
+    "case_id": "case_mathvision_mini_534_1777209425161",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209425.1616073,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_534"
+  },
+  "case_mathvision_mini_549_1777209515664": {
+    "case_id": "case_mathvision_mini_549_1777209515664",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209515.6646624,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_549"
+  },
+  "case_mathvision_mini_526_1777209532659": {
+    "case_id": "case_mathvision_mini_526_1777209532659",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209532.659219,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_526"
+  },
+  "case_mathvision_mini_568_1777209587611": {
+    "case_id": "case_mathvision_mini_568_1777209587611",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777209587.6117983,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_568"
+  },
+  "case_mathvision_mini_628_1777209648932": {
+    "case_id": "case_mathvision_mini_628_1777209648932",
+    "task_family": "color",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The model incorrectly perceived the problem structure or constraints, leading to an overestimation of valid colorings. Despite correct verification and consensus among proposers, the initial perception of the figure's adjacency relationships or coloring rules was flawed, resulting in a final answer that does not match the correct solution.",
+    "repair_hints": "感知模块（perception）错误地将正确答案识别为18，而计算模块（calculation）正确得出6，但验证模块（verification）错误地确认了18，导致最终共识错误。根本原因在于感知和验证模块的推理逻辑存在偏差，未能正确理解图中区域的相邻关系与染色约束。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209648.9326837,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_628"
+  },
+  "case_mathvision_mini_556_1777209650264": {
+    "case_id": "case_mathvision_mini_556_1777209650264",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777209650.264228,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_556"
+  },
+  "case_mathvision_mini_662_1777209721740": {
+    "case_id": "case_mathvision_mini_662_1777209721740",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209721.7407792,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_662"
+  },
+  "case_mathvision_mini_675_1777209765447": {
+    "case_id": "case_mathvision_mini_675_1777209765447",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777209765.447344,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_675"
+  },
+  "case_mathvision_mini_706_1777209776082": {
+    "case_id": "case_mathvision_mini_706_1777209776082",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209776.0820308,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_706"
+  },
+  "case_mathvision_mini_739_1777209790910": {
+    "case_id": "case_mathvision_mini_739_1777209790910",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209790.9109254,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_739"
+  },
+  "case_mathvision_mini_654_1777209823284": {
+    "case_id": "case_mathvision_mini_654_1777209823284",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209823.28408,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_654"
+  },
+  "case_mathvision_mini_773_1777209887349": {
+    "case_id": "case_mathvision_mini_773_1777209887349",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209887.3492858,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_773"
+  },
+  "case_mathvision_mini_771_1777209940547": {
+    "case_id": "case_mathvision_mini_771_1777209940547",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777209940.547579,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_771"
+  },
+  "case_mathvision_mini_819_1777209979405": {
+    "case_id": "case_mathvision_mini_819_1777209979405",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209979.4050133,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_819"
+  },
+  "case_mathvision_mini_813_1777209982520": {
+    "case_id": "case_mathvision_mini_813_1777209982520",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777209982.5200644,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_813"
+  },
+  "case_mathvision_mini_823_1777210051483": {
+    "case_id": "case_mathvision_mini_823_1777210051483",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210051.4831522,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_823"
+  },
+  "case_mathvision_mini_893_1777210063555": {
+    "case_id": "case_mathvision_mini_893_1777210063555",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210063.5551279,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_893"
+  },
+  "case_mathvision_mini_850_1777210103006": {
+    "case_id": "case_mathvision_mini_850_1777210103006",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210103.006311,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_850"
+  },
+  "case_mathvision_mini_913_1777210164831": {
+    "case_id": "case_mathvision_mini_913_1777210164831",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210164.8314085,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_913"
+  },
+  "case_mathvision_mini_946_1777210194494": {
+    "case_id": "case_mathvision_mini_946_1777210194494",
+    "task_family": "color",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210194.4943776,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_946"
+  },
+  "case_mathvision_mini_934_1777210264184": {
+    "case_id": "case_mathvision_mini_934_1777210264184",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210264.1845615,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_934"
+  },
+  "case_mathvision_mini_961_1777210273501": {
+    "case_id": "case_mathvision_mini_961_1777210273501",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210273.5012941,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_961"
+  },
+  "case_mathvision_mini_951_1777210278980": {
+    "case_id": "case_mathvision_mini_951_1777210278980",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210278.9803321,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_951"
+  },
+  "case_mathvision_mini_1039_1777210310587": {
+    "case_id": "case_mathvision_mini_1039_1777210310587",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210310.587449,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1039"
+  },
+  "case_mathvision_mini_965_1777210324135": {
+    "case_id": "case_mathvision_mini_965_1777210324135",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210324.1355102,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_965"
+  },
+  "case_mathvision_mini_1060_1777210324752": {
+    "case_id": "case_mathvision_mini_1060_1777210324752",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210324.7522686,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1060"
+  },
+  "case_mathvision_mini_1050_1777210372227": {
+    "case_id": "case_mathvision_mini_1050_1777210372227",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210372.2276282,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1050"
+  },
+  "case_mathvision_mini_1137_1777210407092": {
+    "case_id": "case_mathvision_mini_1137_1777210407092",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210407.0920546,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1137"
+  },
+  "case_mathvision_mini_1174_1777210438790": {
+    "case_id": "case_mathvision_mini_1174_1777210438790",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210438.7903597,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1174"
+  },
+  "case_mathvision_mini_1203_1777210470973": {
+    "case_id": "case_mathvision_mini_1203_1777210470973",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210470.9737031,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1203"
+  },
+  "case_mathvision_mini_1211_1777210490338": {
+    "case_id": "case_mathvision_mini_1211_1777210490338",
+    "task_family": "yesno",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210490.338114,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1211"
+  },
+  "case_mathvision_mini_1167_1777210556628": {
+    "case_id": "case_mathvision_mini_1167_1777210556628",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210556.6286902,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1167"
+  },
+  "case_mathvision_mini_1215_1777210576056": {
+    "case_id": "case_mathvision_mini_1215_1777210576056",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210576.0565376,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1215"
+  },
+  "case_mathvision_mini_1284_1777210628979": {
+    "case_id": "case_mathvision_mini_1284_1777210628979",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "在感知阶段，系统错误地假设所有10个角都围绕同一个中心点形成一个完整的圆周，从而得出总和为360°的结论。然而，实际图像中的10个角可能分布在多个顶点上（如正五角星的5个尖角和5个交点角），并非共顶点。尽管后续验证阶段正确识别了五角星结构并计算出360°，但初始感知错误导致推理路径偏差。更关键的是，正确答案为720°，说明这些角的总和应为两个完整圆周（例如，每个交点处的角对构成360°，共两组），表明系统未能准确捕捉角度分布的拓扑关系。",
+    "repair_hints": "推理过程中对图像几何结构的误判，将10个角错误地假设为围绕一个中心点的圆周角或正五角星的内外角，而实际上这些角可能属于多个独立三角形或复杂多边形的内角，其总和并非360°。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210628.9792264,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1284"
+  },
+  "case_mathvision_mini_1335_1777210643735": {
+    "case_id": "case_mathvision_mini_1335_1777210643735",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210643.735837,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1335"
+  },
+  "case_mathvision_mini_1301_1777210645587": {
+    "case_id": "case_mathvision_mini_1301_1777210645587",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210645.5877097,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1301"
+  },
+  "case_mathvision_mini_1388_1777210731505": {
+    "case_id": "case_mathvision_mini_1388_1777210731505",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210731.5055063,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1388"
+  },
+  "case_mathvision_mini_1336_1777210756259": {
+    "case_id": "case_mathvision_mini_1336_1777210756259",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210756.2590845,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1336"
+  },
+  "case_mathvision_mini_1426_1777210786578": {
+    "case_id": "case_mathvision_mini_1426_1777210786578",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210786.5784132,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1426"
+  },
+  "case_mathvision_mini_1414_1777210792948": {
+    "case_id": "case_mathvision_mini_1414_1777210792948",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210792.9484036,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1414"
+  },
+  "case_mathvision_mini_1547_1777210869923": {
+    "case_id": "case_mathvision_mini_1547_1777210869923",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210869.9231093,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1547"
+  },
+  "case_mathvision_mini_1399_1777210920159": {
+    "case_id": "case_mathvision_mini_1399_1777210920159",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210920.159653,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1399"
+  },
+  "case_mathvision_mini_1564_1777210944858": {
+    "case_id": "case_mathvision_mini_1564_1777210944858",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777210944.8589466,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1564"
+  },
+  "case_mathvision_mini_1512_1777210979095": {
+    "case_id": "case_mathvision_mini_1512_1777210979095",
+    "task_family": "yesno",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777210979.0950212,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1512"
+  },
+  "case_mathvision_mini_1781_1777211049431": {
+    "case_id": "case_mathvision_mini_1781_1777211049431",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211049.4315574,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1781"
+  },
+  "case_mathvision_mini_1696_1777211059433": {
+    "case_id": "case_mathvision_mini_1696_1777211059433",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211059.4336433,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1696"
+  },
+  "case_mathvision_mini_1787_1777211110936": {
+    "case_id": "case_mathvision_mini_1787_1777211110936",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777211110.9360087,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1787"
+  },
+  "case_mathvision_mini_1814_1777211120465": {
+    "case_id": "case_mathvision_mini_1814_1777211120465",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211120.4655504,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1814"
+  },
+  "case_mathvision_mini_1813_1777211162214": {
+    "case_id": "case_mathvision_mini_1813_1777211162214",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211162.2142987,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1813"
+  },
+  "case_mathvision_mini_1680_1777211168245": {
+    "case_id": "case_mathvision_mini_1680_1777211168245",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777211168.2451787,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1680"
+  },
+  "case_mathvision_mini_1920_1777211239671": {
+    "case_id": "case_mathvision_mini_1920_1777211239671",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211239.671149,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1920"
+  },
+  "case_mathvision_mini_1861_1777211243619": {
+    "case_id": "case_mathvision_mini_1861_1777211243619",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211243.6191976,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1861"
+  },
+  "case_mathvision_mini_1915_1777211337264": {
+    "case_id": "case_mathvision_mini_1915_1777211337264",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211337.2641537,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1915"
+  },
+  "case_mathvision_mini_2565_1777211439821": {
+    "case_id": "case_mathvision_mini_2565_1777211439821",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211439.8210714,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2565"
+  },
+  "case_mathvision_mini_2659_1777211568746": {
+    "case_id": "case_mathvision_mini_2659_1777211568746",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777211568.7462535,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_2659"
+  },
+  "case_mathvision_mini_2786_1777211635805": {
+    "case_id": "case_mathvision_mini_2786_1777211635805",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211635.8052552,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2786"
+  },
+  "case_mathvision_mini_2774_1777211654019": {
+    "case_id": "case_mathvision_mini_2774_1777211654019",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211654.0194416,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2774"
+  },
+  "case_mathvision_mini_41_1777211714122": {
+    "case_id": "case_mathvision_mini_41_1777211714122",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211714.1226618,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_41"
+  },
+  "case_mathvision_mini_26_1777211720671": {
+    "case_id": "case_mathvision_mini_26_1777211720671",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211720.671627,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_26"
+  },
+  "case_mathvision_mini_90_1777211784341": {
+    "case_id": "case_mathvision_mini_90_1777211784341",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211784.3416677,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_90"
+  },
+  "case_mathvision_mini_79_1777211787364": {
+    "case_id": "case_mathvision_mini_79_1777211787364",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211787.3646114,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_79"
+  },
+  "case_mathvision_mini_210_1777211890975": {
+    "case_id": "case_mathvision_mini_210_1777211890975",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211890.975837,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_210"
+  },
+  "case_mathvision_mini_231_1777211966714": {
+    "case_id": "case_mathvision_mini_231_1777211966714",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777211966.7142031,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_231"
+  },
+  "case_mathvision_mini_223_1777211972626": {
+    "case_id": "case_mathvision_mini_223_1777211972626",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777211972.6265981,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_223"
+  },
+  "case_mathvision_mini_254_1777212168109": {
+    "case_id": "case_mathvision_mini_254_1777212168109",
+    "task_family": "yesno",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212168.1094766,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_254"
+  },
+  "case_mathvision_mini_263_1777212173460": {
+    "case_id": "case_mathvision_mini_263_1777212173460",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212173.4607606,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_263"
+  },
+  "case_mathvision_mini_255_1777212181234": {
+    "case_id": "case_mathvision_mini_255_1777212181234",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212181.234664,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_255"
+  },
+  "case_mathvision_mini_242_1777212238008": {
+    "case_id": "case_mathvision_mini_242_1777212238008",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212238.0084507,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_242"
+  },
+  "case_mathvision_mini_270_1777212297254": {
+    "case_id": "case_mathvision_mini_270_1777212297254",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777212297.2540207,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_270"
+  },
+  "case_mathvision_mini_273_1777212321486": {
+    "case_id": "case_mathvision_mini_273_1777212321486",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212321.486814,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_273"
+  },
+  "case_mathvision_mini_285_1777212482328": {
+    "case_id": "case_mathvision_mini_285_1777212482328",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212482.3282163,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_285"
+  },
+  "case_mathvision_mini_284_1777212517658": {
+    "case_id": "case_mathvision_mini_284_1777212517658",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212517.658998,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_284"
+  },
+  "case_mathvision_mini_290_1777212579163": {
+    "case_id": "case_mathvision_mini_290_1777212579163",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212579.1632617,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_290"
+  },
+  "case_mathvision_mini_291_1777212591556": {
+    "case_id": "case_mathvision_mini_291_1777212591556",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212591.5566583,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_291"
+  },
+  "case_mathvision_mini_296_1777212682609": {
+    "case_id": "case_mathvision_mini_296_1777212682609",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777212682.6096625,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_296"
+  },
+  "case_mathvision_mini_293_1777212701270": {
+    "case_id": "case_mathvision_mini_293_1777212701270",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212701.270159,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_293"
+  },
+  "case_mathvision_mini_286_1777212705435": {
+    "case_id": "case_mathvision_mini_286_1777212705435",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212705.435012,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_286"
+  },
+  "case_mathvision_mini_307_1777212795222": {
+    "case_id": "case_mathvision_mini_307_1777212795222",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212795.2222044,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_307"
+  },
+  "case_mathvision_mini_325_1777212833201": {
+    "case_id": "case_mathvision_mini_325_1777212833201",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212833.2015579,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_325"
+  },
+  "case_mathvision_mini_351_1777212897431": {
+    "case_id": "case_mathvision_mini_351_1777212897431",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212897.4314992,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_351"
+  },
+  "case_mathvision_mini_364_1777212968602": {
+    "case_id": "case_mathvision_mini_364_1777212968602",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212968.6025493,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_364"
+  },
+  "case_mathvision_mini_319_1777212988800": {
+    "case_id": "case_mathvision_mini_319_1777212988800",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777212988.8007236,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_319"
+  },
+  "case_mathvision_mini_386_1777213068388": {
+    "case_id": "case_mathvision_mini_386_1777213068388",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213068.38807,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_386"
+  },
+  "case_mathvision_mini_403_1777213077055": {
+    "case_id": "case_mathvision_mini_403_1777213077055",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213077.0555127,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_403"
+  },
+  "case_mathvision_mini_441_1777213282763": {
+    "case_id": "case_mathvision_mini_441_1777213282763",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the answer as A, which was not corrected by subsequent calculation or verification steps. Despite the verification step changing the answer to C, the final prediction still diverged from the correct answer B, indicating a failure in perceptual interpretation of the image-based spatial reasoning task. The error originated in the visual perception phase and propagated through the reasoning chain.",
+    "repair_hints": "验证阶段（verification）的输出与感知和计算阶段的输出不一致，且最终答案被错误地采纳为验证阶段的结果（C），而正确答案是B。这表明验证模块可能在逻辑判断上出现了偏差或对图像理解有误，导致覆盖了正确的共识结果。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213282.7631714,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_441"
+  },
+  "case_mathvision_mini_390_1777213331414": {
+    "case_id": "case_mathvision_mini_390_1777213331414",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213331.4140246,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_390"
+  },
+  "case_mathvision_mini_474_1777213380035": {
+    "case_id": "case_mathvision_mini_474_1777213380035",
+    "task_family": "general",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213380.0355277,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_474"
+  },
+  "case_mathvision_mini_534_1777213505763": {
+    "case_id": "case_mathvision_mini_534_1777213505763",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213505.7637756,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_534"
+  },
+  "case_mathvision_mini_526_1777213562131": {
+    "case_id": "case_mathvision_mini_526_1777213562131",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213562.1311648,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_526"
+  },
+  "case_mathvision_mini_549_1777213567349": {
+    "case_id": "case_mathvision_mini_549_1777213567349",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213567.3496053,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_549"
+  },
+  "case_mathvision_mini_641_1777213627325": {
+    "case_id": "case_mathvision_mini_641_1777213627325",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "The initial perception step incorrectly identified the number of fish with heads pointing toward the ring as 3, which is inconsistent with the correct answer of 6. This suggests a misinterpretation or incomplete visual analysis of the image, likely due to overlooking some fish or misjudging their orientation. The subsequent calculation and verification steps corrected this to 4, but still failed to reach the true count, indicating that the perception error propagated through the reasoning chain without being fully resolved.",
+    "repair_hints": "感知模块（perception）错误地识别了图像中的鱼头朝向，导致初始答案为3，而后续计算和验证模块虽然修正为4，但未能正确捕捉到所有鱼头朝向环的实际情况，最终答案仍与正确答案6存在偏差。",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213627.325065,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_641"
+  },
+  "case_mathvision_mini_556_1777213637633": {
+    "case_id": "case_mathvision_mini_556_1777213637633",
+    "task_family": "general",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777213637.633897,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_556"
+  },
+  "case_mathvision_mini_662_1777213701679": {
+    "case_id": "case_mathvision_mini_662_1777213701679",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213701.679847,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_662"
+  },
+  "case_mathvision_mini_675_1777213740206": {
+    "case_id": "case_mathvision_mini_675_1777213740206",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777213740.2062626,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_675"
+  },
+  "case_mathvision_mini_654_1777213782705": {
+    "case_id": "case_mathvision_mini_654_1777213782705",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213782.706,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_654"
+  },
+  "case_mathvision_mini_739_1777213785950": {
+    "case_id": "case_mathvision_mini_739_1777213785950",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213785.9508913,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_739"
+  },
+  "case_mathvision_mini_706_1777213815544": {
+    "case_id": "case_mathvision_mini_706_1777213815544",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213815.5446348,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_706"
+  },
+  "case_mathvision_mini_773_1777213913004": {
+    "case_id": "case_mathvision_mini_773_1777213913004",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213913.0044827,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_773"
+  },
+  "case_mathvision_mini_813_1777213923647": {
+    "case_id": "case_mathvision_mini_813_1777213923647",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777213923.647133,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_813"
+  },
+  "case_mathvision_mini_819_1777213991470": {
+    "case_id": "case_mathvision_mini_819_1777213991470",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777213991.470406,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_819"
+  },
+  "case_mathvision_mini_823_1777214018822": {
+    "case_id": "case_mathvision_mini_823_1777214018822",
+    "task_family": "position",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777214018.822883,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_823"
+  },
+  "case_mathvision_mini_850_1777214055209": {
+    "case_id": "case_mathvision_mini_850_1777214055209",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214055.2091956,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_850"
+  },
+  "case_mathvision_mini_893_1777214064495": {
+    "case_id": "case_mathvision_mini_893_1777214064495",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214064.4955134,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_893"
+  },
+  "case_mathvision_mini_913_1777214106163": {
+    "case_id": "case_mathvision_mini_913_1777214106163",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214106.163896,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_913"
+  },
+  "case_mathvision_mini_946_1777214130511": {
+    "case_id": "case_mathvision_mini_946_1777214130511",
+    "task_family": "color",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214130.5113726,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_946"
+  },
+  "case_mathvision_mini_951_1777214203648": {
+    "case_id": "case_mathvision_mini_951_1777214203648",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214203.648167,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_951"
+  },
+  "case_mathvision_mini_961_1777214204766": {
+    "case_id": "case_mathvision_mini_961_1777214204766",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214204.7668257,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_961"
+  },
+  "case_mathvision_mini_923_1777214246948": {
+    "case_id": "case_mathvision_mini_923_1777214246948",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214246.9484425,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_923"
+  },
+  "case_mathvision_mini_1039_1777214252360": {
+    "case_id": "case_mathvision_mini_1039_1777214252360",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214252.3603623,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1039"
+  },
+  "case_mathvision_mini_934_1777214269143": {
+    "case_id": "case_mathvision_mini_934_1777214269143",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214269.1430798,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_934"
+  },
+  "case_mathvision_mini_965_1777214286181": {
+    "case_id": "case_mathvision_mini_965_1777214286181",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214286.181775,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_965"
+  },
+  "case_mathvision_mini_1060_1777214306648": {
+    "case_id": "case_mathvision_mini_1060_1777214306648",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214306.6484957,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1060"
+  },
+  "case_mathvision_mini_1050_1777214337543": {
+    "case_id": "case_mathvision_mini_1050_1777214337543",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777214337.5439005,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1050"
+  },
+  "case_mathvision_mini_1137_1777214381519": {
+    "case_id": "case_mathvision_mini_1137_1777214381519",
+    "task_family": "position",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214381.5198317,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1137"
+  },
+  "case_mathvision_mini_1174_1777214448170": {
+    "case_id": "case_mathvision_mini_1174_1777214448170",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214448.1704798,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1174"
+  },
+  "case_mathvision_mini_1203_1777214455452": {
+    "case_id": "case_mathvision_mini_1203_1777214455452",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214455.4522512,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1203"
+  },
+  "case_mathvision_mini_1167_1777214468595": {
+    "case_id": "case_mathvision_mini_1167_1777214468595",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214468.595998,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1167"
+  },
+  "case_mathvision_mini_1211_1777214540291": {
+    "case_id": "case_mathvision_mini_1211_1777214540291",
+    "task_family": "yesno",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214540.2918782,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1211"
+  },
+  "case_mathvision_mini_1226_1777214555107": {
+    "case_id": "case_mathvision_mini_1226_1777214555107",
+    "task_family": "multiple_choice",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214555.1070142,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1226"
+  },
+  "case_mathvision_mini_1215_1777214585638": {
+    "case_id": "case_mathvision_mini_1215_1777214585638",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777214585.6384287,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1215"
+  },
+  "case_mathvision_mini_1284_1777214637167": {
+    "case_id": "case_mathvision_mini_1284_1777214637167",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214637.1672332,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1284"
+  },
+  "case_mathvision_mini_1250_1777214647886": {
+    "case_id": "case_mathvision_mini_1250_1777214647886",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "推理过程中存在逻辑不一致和重复枚举问题。在计算可能的数字组合时，虽然识别了火柴棒数量正确的数字（如1=2, 4=4, 7=3等），但在枚举组合时出现了大量重复和无效判断。例如，将'1+1+4=6'作为有效组合多次列出，但未系统性地去重或验证是否构成合法正整数。此外，错误地认为'0'是可接受的正整数（尽管0不是正整数），并忽略了某些有效组合（如'2+2+2'实际为15根，应排除）。最终答案5明显偏低，表明未能全面覆盖所有可能的数字排列组合，尤其是多数字组合（如六个1、五个1加一个2等）的系统性生成与去重处理缺失。",
+    "repair_hints": "推理过程中未能正确枚举所有可能的数字组合，且在验证阶段重复列出相同组合导致逻辑混乱，最终错误地将多个有效数字组合误判为仅5个不同正整数，而实际上应包括更多合法排列（如111、114等）。",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214647.8866324,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1250"
+  },
+  "case_mathvision_mini_1335_1777214658099": {
+    "case_id": "case_mathvision_mini_1335_1777214658099",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214658.0998526,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1335"
+  },
+  "case_mathvision_mini_1301_1777214694665": {
+    "case_id": "case_mathvision_mini_1301_1777214694665",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214694.6658857,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1301"
+  },
+  "case_mathvision_mini_1388_1777214740969": {
+    "case_id": "case_mathvision_mini_1388_1777214740969",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214740.9693742,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1388"
+  },
+  "case_mathvision_mini_1336_1777214750853": {
+    "case_id": "case_mathvision_mini_1336_1777214750853",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777214750.8534777,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1336"
+  },
+  "case_mathvision_mini_1426_1777214802331": {
+    "case_id": "case_mathvision_mini_1426_1777214802331",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214802.3311436,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1426"
+  },
+  "case_mathvision_mini_1414_1777214805662": {
+    "case_id": "case_mathvision_mini_1414_1777214805662",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777214805.6624992,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1414"
+  },
+  "case_mathvision_mini_1547_1777214877431": {
+    "case_id": "case_mathvision_mini_1547_1777214877431",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214877.4314172,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1547"
+  },
+  "case_mathvision_mini_1399_1777214936553": {
+    "case_id": "case_mathvision_mini_1399_1777214936553",
+    "task_family": "counting",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214936.553842,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1399"
+  },
+  "case_mathvision_mini_1564_1777214945599": {
+    "case_id": "case_mathvision_mini_1564_1777214945599",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1777214945.599694,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "mathvision_mini_1564"
+  },
+  "case_mathvision_mini_1512_1777214948062": {
+    "case_id": "case_mathvision_mini_1512_1777214948062",
+    "task_family": "yesno",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777214948.0623496,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1512"
+  },
+  "case_mathvision_mini_1668_1777215055324": {
+    "case_id": "case_mathvision_mini_1668_1777215055324",
+    "task_family": "counting",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215055.3241878,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1668"
+  },
+  "case_mathvision_mini_1696_1777215092560": {
+    "case_id": "case_mathvision_mini_1696_1777215092560",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215092.560972,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1696"
+  },
+  "case_mathvision_mini_1813_1777215140913": {
+    "case_id": "case_mathvision_mini_1813_1777215140913",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215140.9132802,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1813"
+  },
+  "case_mathvision_mini_1920_1777215220060": {
+    "case_id": "case_mathvision_mini_1920_1777215220060",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215220.0603142,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1920"
+  },
+  "case_mathvision_mini_1861_1777215257864": {
+    "case_id": "case_mathvision_mini_1861_1777215257864",
+    "task_family": "multiple_choice",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215257.8644843,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1861"
+  },
+  "case_mathvision_mini_1915_1777215334323": {
+    "case_id": "case_mathvision_mini_1915_1777215334323",
+    "task_family": "general",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215334.323017,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_1915"
+  },
+  "case_mathvision_mini_2565_1777215429755": {
+    "case_id": "case_mathvision_mini_2565_1777215429755",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215429.7558558,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2565"
+  },
+  "case_mathvision_mini_2474_1777215583823": {
+    "case_id": "case_mathvision_mini_2474_1777215583823",
+    "task_family": "yesno",
+    "failure_signature": "logic_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "检查推理链是否完整",
+      "补充缺失的中间步骤",
+      "重新推导结论"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215583.823753,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2474"
+  },
+  "case_mathvision_mini_2786_1777215594427": {
+    "case_id": "case_mathvision_mini_2786_1777215594427",
+    "task_family": "counting",
+    "failure_signature": "UNKNOWN_FAILURE",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215594.4277842,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2786"
+  },
+  "case_mathvision_mini_2774_1777215633035": {
+    "case_id": "case_mathvision_mini_2774_1777215633035",
+    "task_family": "multiple_choice",
+    "failure_signature": "reasoning_chain_incomplete",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "重新阅读题目",
+      "调用相关工具获取更多信息",
+      "尝试不同角度分析"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1777215633.035571,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "mathvision_mini_2774"
+  }
+}

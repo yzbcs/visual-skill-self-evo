@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "b",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No object matching 'b' is visible in the image; the image shows a cityscape with temples and mountains, but no letter 'b' or object resembling it."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

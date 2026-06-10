@@ -1,0 +1,98 @@
+{
+  "title": "Circle with tangent and secant intersecting at external point",
+  "primitives": [
+    {
+      "type": "point",
+      "id": "A",
+      "x": 120,
+      "y": 240,
+      "label": "A"
+    },
+    {
+      "type": "point",
+      "id": "B",
+      "x": 360,
+      "y": 280,
+      "label": "B"
+    },
+    {
+      "type": "point",
+      "id": "O",
+      "x": 280,
+      "y": 260,
+      "label": "O"
+    },
+    {
+      "type": "point",
+      "id": "P",
+      "x": 280,
+      "y": 420,
+      "label": "P"
+    },
+    {
+      "type": "point",
+      "id": "X",
+      "x": 680,
+      "y": 420,
+      "label": "X"
+    },
+    {
+      "type": "line",
+      "id": "secant",
+      "points": [
+        {
+          "x": 120,
+          "y": 240
+        },
+        {
+          "x": 680,
+          "y": 420
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "tangent",
+      "points": [
+        {
+          "x": 100,
+          "y": 420
+        },
+        {
+          "x": 700,
+          "y": 420
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "label",
+      "id": "label_A",
+      "text": "20",
+      "x": 90,
+      "y": 280
+    },
+    {
+      "type": "label",
+      "id": "label_B",
+      "text": "16",
+      "x": 380,
+      "y": 320
+    },
+    {
+      "type": "relation",
+      "id": "relation_O_on_circle",
+      "subject": "O",
+      "relation": "is_center_of",
+      "object": "circle"
+    },
+    {
+      "type": "relation",
+      "id": "relation_P_tangent_point",
+      "subject": "P",
+      "relation": "is_point_of_tangency_with",
+      "object": "tangent"
+    }
+  ]
+}

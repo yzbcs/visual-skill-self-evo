@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "t",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No object matching 't' is visible in any tile; the image shows a dental clinic with equipment, cabinets, and chairs, but no letter 't' or object resembling it."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

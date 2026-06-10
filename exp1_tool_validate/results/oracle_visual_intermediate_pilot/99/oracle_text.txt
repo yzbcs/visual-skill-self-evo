@@ -1,0 +1,1 @@
+Five plastic pieces stacked. The overlapping relationships show which piece is on top of which. Need to determine the order they were placed on the table.

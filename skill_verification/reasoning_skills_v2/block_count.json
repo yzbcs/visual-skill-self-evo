@@ -1,0 +1,9 @@
+{
+  "name": "方块计数（分层验证）",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": ["solid geometry", "cube", "3d", "pillar", "base", "remove", "cubes", "立体几何方块计数", "挖去小方块问题"],
+  "tools": ["count_blocks_3d"],
+  "action": "解决方块计数问题：1. 识别整体形状的尺寸（如 5x5x5）；2. 使用 count_blocks_3d 工具计算；3. 分别计算整体方块数和挖去的小方块数；4. 剩余 = 整体 - 挖去；5. 验证：数挖去的方块是否在边界上（内部挖的不影响外部可见面）。\n\ncount_blocks_3d(dimensions=(长,宽,高), holes=[(x,y,z)...]) 返回总方块数和剩余方块数。",
+  "example": "count_blocks_3d((5,5,5), [(0,0,0), (4,4,4)]) 返回 remaining=123, total=125"
+}

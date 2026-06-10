@@ -1,0 +1,23 @@
+{
+  "model": "qwen3-vl-flash",
+  "source": "/home/sun/image_skill_thinker/exp1_tool_validate/results/mathvision_mini_subset/full_pilot.jsonl",
+  "ids": [
+    "23"
+  ],
+  "total": 1,
+  "baseline_correct": 0,
+  "tool_success": 1,
+  "accepted": 1,
+  "skill_correct": 1,
+  "helped": 1,
+  "hurt": 0,
+  "runtime_seconds": 0.6,
+  "stats_by_subject": {
+    "combinatorial geometry": {
+      "total": 1,
+      "skill_correct": 1,
+      "helped": 1,
+      "hurt": 0
+    }
+  }
+}

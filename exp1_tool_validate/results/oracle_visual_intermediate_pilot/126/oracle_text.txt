@@ -1,0 +1,1 @@
+Ribbon is folded into multiple layers (visible in the picture). A single vertical cut goes through ALL layers. Each cut layer produces 2 separate pieces. Count total pieces = layers × 2.

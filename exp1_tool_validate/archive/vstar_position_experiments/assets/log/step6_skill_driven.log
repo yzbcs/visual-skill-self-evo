@@ -1,0 +1,133 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+/home/sun/miniconda/lib/python3.13/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+============================================================
+Exp1 v6: Skill-Guided Tool Calling
+============================================================
+Total: 39 questions
+Extracted 39 records, dataset freed
+Model: qwen3-vl-flash, Max turns: 8
+
+[MEM] 基础 RSS: 1487 MB
+
+/home/sun/miniconda/lib/python3.13/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  31%|███       | 61/199 [00:00<00:00, 601.28it/s]Loading weights:  68%|██████▊   | 136/199 [00:00<00:00, 686.97it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 796.15it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+/home/sun/miniconda/lib/python3.13/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/sun/miniconda/lib/python3.13/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/sun/miniconda/lib/python3.13/site-packages/groundingdino/models/GroundingDINO/transformer.py:862: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+ID=  4 [direct_attributes   ] GT=C base=A(X) skill=A(X) BOTH_WRONG  calls=1  18.9s
+  [MEM] RSS: 2692 MB (Δ=+1204 MB)
+ID= 15 [direct_attributes   ] GT=D base=C(X) skill=A(X) BOTH_WRONG  calls=0  8.3s
+  [MEM] RSS: 2692 MB (Δ=+1204 MB)
+ID= 18 [direct_attributes   ] GT=C base=C(O) skill=A(X) HURT  calls=1  12.9s
+  [MEM] RSS: 2691 MB (Δ=+1204 MB)
+ID= 23 [direct_attributes   ] GT=B base=A(X) skill=D(X) BOTH_WRONG  calls=4  28.6s
+  [MEM] RSS: 2727 MB (Δ=+1240 MB)
+ID= 25 [direct_attributes   ] GT=D base=A(X) skill=A(X) BOTH_WRONG  calls=2  25.2s
+  [MEM] RSS: 2675 MB (Δ=+1187 MB)
+ID= 31 [direct_attributes   ] GT=C base=A(X) skill=A(X) BOTH_WRONG  calls=5  57.0s
+  [MEM] RSS: 2713 MB (Δ=+1226 MB)
+ID= 34 [direct_attributes   ] GT=A base=C(X) skill=A(O) HELPED  calls=0  13.8s
+  [MEM] RSS: 2713 MB (Δ=+1226 MB)
+ID= 37 [direct_attributes   ] GT=C base=A(X) skill=A(X) BOTH_WRONG  calls=4  36.5s
+  [MEM] RSS: 2694 MB (Δ=+1207 MB)
+ID= 44 [direct_attributes   ] GT=D base=A(X) skill=D(O) HELPED  calls=0  1.1s
+  [MEM] RSS: 2694 MB (Δ=+1207 MB)
+ID= 45 [direct_attributes   ] GT=D base=B(X) skill=A(X) BOTH_WRONG  calls=0  5.6s
+  [MEM] RSS: 2694 MB (Δ=+1207 MB)
+ID= 51 [direct_attributes   ] GT=A base=A(O) skill=A(O) BOTH_OK  calls=0  2.5s
+  [MEM] RSS: 2694 MB (Δ=+1207 MB)
+ID= 57 [direct_attributes   ] GT=C base=C(O) skill=D(X) HURT  calls=0  1.4s
+  [MEM] RSS: 2694 MB (Δ=+1207 MB)
+ID= 58 [direct_attributes   ] GT=B base=B(O) skill=A(X) HURT  calls=2  19.0s
+  [MEM] RSS: 2727 MB (Δ=+1240 MB)
+ID= 69 [direct_attributes   ] GT=C base=A(X) skill=A(X) BOTH_WRONG  calls=1  15.8s
+  [MEM] RSS: 2716 MB (Δ=+1229 MB)
+ID= 72 [direct_attributes   ] GT=C base=D(X) skill=C(O) HELPED  calls=2  18.0s
+  [MEM] RSS: 2728 MB (Δ=+1240 MB)
+ID= 77 [direct_attributes   ] GT=C base=A(X) skill=A(X) BOTH_WRONG  calls=3  35.6s
+  [MEM] RSS: 2819 MB (Δ=+1332 MB)
+ID= 78 [direct_attributes   ] GT=C base=D(X) skill=A(X) BOTH_WRONG  calls=0  12.4s
+  [MEM] RSS: 2819 MB (Δ=+1332 MB)
+ID= 80 [direct_attributes   ] GT=A base=A(O) skill=A(O) BOTH_OK  calls=1  15.1s
+  [MEM] RSS: 2796 MB (Δ=+1309 MB)
+ID= 81 [direct_attributes   ] GT=A base=A(O) skill=A(O) BOTH_OK  calls=3  28.7s
+  [MEM] RSS: 2777 MB (Δ=+1290 MB)
+ID= 82 [direct_attributes   ] GT=D base=D(O) skill=A(X) HURT  calls=0  10.3s
+  [MEM] RSS: 2777 MB (Δ=+1290 MB)
+ID= 99 [direct_attributes   ] GT=D base=A(X) skill=A(X) BOTH_WRONG  calls=0  21.4s
+  [MEM] RSS: 2777 MB (Δ=+1290 MB)
+ID=110 [direct_attributes   ] GT=D base=D(O) skill=A(X) HURT  calls=0  3.1s
+  [MEM] RSS: 2777 MB (Δ=+1290 MB)
+ID=120 [relative_position   ] GT=B base=B(O) skill=A(X) HURT  calls=4  35.3s
+  [MEM] RSS: 2777 MB (Δ=+1290 MB)
+ID=130 [relative_position   ] GT=B base=B(O) skill=A(X) HURT  calls=4  30.7s
+  [MEM] RSS: 2918 MB (Δ=+1431 MB)
+ID=132 [relative_position   ] GT=B base=A(X) skill=B(O) HELPED  calls=3  30.2s
+  [MEM] RSS: 2882 MB (Δ=+1394 MB)
+ID=135 [relative_position   ] GT=B base=A(X) skill=A(X) BOTH_WRONG  calls=3  24.4s
+  [MEM] RSS: 2914 MB (Δ=+1427 MB)
+ID=138 [relative_position   ] GT=A base=A(O) skill=A(O) BOTH_OK  calls=3  34.5s
+  [MEM] RSS: 2919 MB (Δ=+1432 MB)
+ID=149 [relative_position   ] GT=B base=B(O) skill=B(O) BOTH_OK  calls=3  31.0s
+  [MEM] RSS: 3036 MB (Δ=+1549 MB)
+ID=151 [relative_position   ] GT=B base=A(X) skill=B(O) HELPED  calls=3  31.9s
+  [MEM] RSS: 3055 MB (Δ=+1568 MB)
+ID=152 [relative_position   ] GT=A base=A(O) skill=A(O) BOTH_OK  calls=3  26.8s
+  [MEM] RSS: 3050 MB (Δ=+1563 MB)
+ID=153 [relative_position   ] GT=B base=A(X) skill=B(O) HELPED  calls=3  23.3s
+  [MEM] RSS: 3051 MB (Δ=+1564 MB)
+ID=154 [relative_position   ] GT=A base=B(X) skill=A(O) HELPED  calls=3  30.8s
+  [MEM] RSS: 3056 MB (Δ=+1568 MB)
+ID=156 [relative_position   ] GT=A base=B(X) skill=A(O) HELPED  calls=3  32.3s
+  [MEM] RSS: 3055 MB (Δ=+1568 MB)
+ID=159 [relative_position   ] GT=A base=B(X) skill=B(X) BOTH_WRONG  calls=2  17.8s
+  [MEM] RSS: 3075 MB (Δ=+1588 MB)
+ID=168 [relative_position   ] GT=B base=B(O) skill=A(X) HURT  calls=4  33.1s
+  [MEM] RSS: 3036 MB (Δ=+1548 MB)
+ID=178 [relative_position   ] GT=B base=A(X) skill=B(O) HELPED  calls=3  30.5s
+  [MEM] RSS: 3089 MB (Δ=+1601 MB)
+ID=179 [relative_position   ] GT=A base=A(O) skill=A(O) BOTH_OK  calls=3  29.8s
+  [MEM] RSS: 3196 MB (Δ=+1709 MB)
+ID=184 [relative_position   ] GT=A base=B(X) skill=A(O) HELPED  calls=3  29.4s
+  [MEM] RSS: 3196 MB (Δ=+1709 MB)
+ID=189 [relative_position   ] GT=B base=A(X) skill=A(X) BOTH_WRONG  calls=3  30.8s
+  [MEM] RSS: 3230 MB (Δ=+1743 MB)
+
+============================================================
+COMPARISON
+============================================================
+Baseline (no tools):          15/39 = 38.5%
+v6 Skill-guided:              17/39 = 43.6%  (82 tool calls)
+Helped: 10  Hurt: 8  Net: 2
+[direct_attributes] 22q: baseline=8/22 skill=6/22 calls=29
+[relative_position] 17q: baseline=7/17 skill=11/17 calls=53
+
+Tool call stats:
+  detect_objects: 52
+  compare_positions: 20
+  crop: 5
+  find_color_dominant: 4
+  count_objects: 1
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/full_39_v6_skill.json

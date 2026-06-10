@@ -1,0 +1,8 @@
+{
+  "name": "单位换算",
+  "domain": "mathvista",
+  "skill_type": "reasoning",
+  "trigger": ["distance", "compressed", "spring", "m", "cm", "mm", "kg", "物理"],
+  "tools": ["calculate_with_unit"],
+  "action": "解决物理计算题，**必须严格按以下步骤**：\n1. 用物理公式计算结果（保留更多位数，不要提前约简）\n2. **计算完成后，必须调用** calculate_with_unit 工具换算单位\n   - 参数 value: 计算结果（以米为单位）\n   - 参数 from_unit: 'm'\n   - 参数 to_unit: 'cm'（或题目要求的单位）\n3. 工具返回 converted 值，**用这个值作为最终答案**\n4. 最终答案保留题目要求的精度（precision）\n\n**重要**：\n- 先算出 d = sqrt(m*v²/k) 的数值结果（如 0.01155）\n- **必须**调用 calculate_with_unit(0.01155, 'm', 'cm') 得到 1.155\n- 用工具返回的 1.155 作为答案，不要自己换算\n- 如果题目要求精度1，就回答 1.2\n- **禁止**不调用工具就直接回答"
+}

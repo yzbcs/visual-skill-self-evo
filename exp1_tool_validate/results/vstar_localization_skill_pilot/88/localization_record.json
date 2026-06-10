@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "c",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "The letter 'c' is clearly visible in the center tile (T5), which contains the main subject's torso and the purple comb being used."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The comb is clearly visible in the person's hand, and its color is black."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

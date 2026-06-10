@@ -1,0 +1,1 @@
+4×4 grid. King piece starts at top-left, must reach bottom-right. King moves one square in any direction (8 possible moves). Need to count shortest routes.

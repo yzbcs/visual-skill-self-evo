@@ -1,0 +1,153 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+[  1/114] OK Q23 combinatorial geometry    area=14         reason=ok
+[  2/114] FAIL Q27 topology                                  reason=ValueError: raw/snapped area disagreement: raw=70.60, snappe
+[  3/114] FAIL Q34 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=1373.02, snap
+[  4/114] FAIL Q35 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[419, 452], y=[190, 2
+[  5/114] FAIL Q45 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=93.04, snappe
+[  6/114] FAIL Q46 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=19.71, snappe
+[  7/114] FAIL Q50 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=662.70, snapp
+[  8/114] FAIL Q52 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=225.78, snapp
+[  9/114] FAIL Q53 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=103.65, snapp
+[ 10/114] OK Q55 combinatorics             area=2          reason=ok
+[ 11/114] FAIL Q60 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=341.32, snapp
+[ 12/114] FAIL Q63 topology                                  reason=ValueError: insufficient grid lines: x=[90, 118, 145, 177, 2
+[ 13/114] FAIL Q65 transformation geometry                   reason=ValueError: insufficient grid lines: x=[136, 185, 249, 525, 
+[ 14/114] FAIL Q66 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=260.93, snapp
+[ 15/114] FAIL Q75 combinatorial geometry                    reason=ValueError: non-positive snapped area: 0.0
+[ 16/114] FAIL Q79 combinatorial geometry                    reason=ValueError: insufficient grid lines: x=[92, 166, 196, 290, 3
+[ 17/114] FAIL Q86 combinatorial geometry                    reason=ValueError: insufficient grid lines: x=[77, 118, 135, 156, 1
+[ 18/114] FAIL Q90 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[26, 280], y=[23, 123
+[ 19/114] FAIL Q91 combinatorial geometry                    reason=ValueError: non-positive snapped area: 0.0
+[ 20/114] OK Q92 combinatorics             area=9          reason=ok
+[ 21/114] FAIL Q93 combinatorial geometry                    reason=ValueError: insufficient grid lines: x=[39, 73, 118, 135, 15
+[ 22/114] FAIL Q95 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=135.42, snapp
+[ 23/114] FAIL Q99 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[249, 363, 513, 705, 
+[ 24/114] FAIL Q100 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=263.71, snapp
+[ 25/114] FAIL Q110 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=1263.13, snap
+[ 26/114] FAIL Q118 combinatorics                             reason=ValueError: raw/snapped area disagreement: raw=43.17, snappe
+[ 27/114] FAIL Q123 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=715.54, snapp
+[ 28/114] FAIL Q126 topology                                  reason=ValueError: insufficient grid lines: x=[192], y=[43, 82], un
+[ 29/114] OK Q130 combinatorial geometry    area=245        reason=ok
+[ 30/114] FAIL Q152 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=93.62, snappe
+[ 31/114] FAIL Q157 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=175.00, snapp
+[ 32/114] FAIL Q176 combinatorics                             reason=ValueError: insufficient grid lines: x=[38, 62, 85, 109, 133
+[ 33/114] FAIL Q206 graph theory                              reason=ValueError: non-positive snapped area: 0.0
+[ 34/114] OK Q190 graph theory              area=16         reason=ok
+[ 35/114] FAIL Q210 combinatorics                             reason=ValueError: non-positive snapped area: 0.0
+[ 36/114] FAIL Q217 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=26.19, snappe
+[ 37/114] FAIL Q222 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=202.06, snapp
+[ 38/114] OK Q231 transformation geometry   area=6          reason=ok
+[ 39/114] FAIL Q272 graph theory                              reason=ValueError: insufficient grid lines: x=[85, 218, 328, 463, 5
+[ 40/114] OK Q254 transformation geometry   area=2          reason=ok
+[ 41/114] FAIL Q273 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[83, 115, 130, 151, 1
+[ 42/114] FAIL Q284 combinatorics                             reason=ValueError: raw/snapped area disagreement: raw=69.46, snappe
+[ 43/114] OK Q293 graph theory              area=25         reason=ok
+[ 44/114] FAIL Q292 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=2668.05, snap
+[ 45/114] FAIL Q295 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=284.79, snapp
+[ 46/114] FAIL Q307 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=10.13, snappe
+[ 47/114] FAIL Q357 topology                                  reason=ValueError: raw/snapped area disagreement: raw=266.07, snapp
+[ 48/114] FAIL Q325 topology                                  reason=ValueError: raw/snapped area disagreement: raw=223.63, snapp
+[ 49/114] FAIL Q403 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=67.92, snappe
+[ 50/114] OK Q437 combinatorics             area=9          reason=ok
+[ 51/114] FAIL Q439 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=15.97, snappe
+[ 52/114] FAIL Q441 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=199.78, snapp
+[ 53/114] FAIL Q455 combinatorics                             reason=ValueError: raw/snapped area disagreement: raw=19.40, snappe
+[ 54/114] FAIL Q467 graph theory                              reason=ValueError: insufficient grid lines: x=[253, 851], y=[92, 61
+[ 55/114] FAIL Q474 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[213, 221, 258, 265, 
+[ 56/114] FAIL Q514 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=46.51, snappe
+[ 57/114] OK Q522 graph theory              area=16         reason=ok
+[ 58/114] FAIL Q526 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=62.90, snappe
+[ 59/114] OK Q534 topology                  area=70         reason=ok
+[ 60/114] FAIL Q537 graph theory                              reason=ValueError: insufficient grid lines: x=[208], y=[204, 429], 
+[ 61/114] OK Q544 topology                  area=21         reason=ok
+[ 62/114] FAIL Q549 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[40, 85, 118, 135, 15
+[ 63/114] FAIL Q568 topology                                  reason=ValueError: insufficient grid lines: x=[77, 96, 110, 125, 14
+[ 64/114] FAIL Q589 transformation geometry                   reason=ValueError: insufficient grid lines: x=[118, 135, 156, 176, 
+[ 65/114] FAIL Q628 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=201.07, snapp
+[ 66/114] FAIL Q641 topology                                  reason=ValueError: raw/snapped area disagreement: raw=4.60, snapped
+[ 67/114] FAIL Q662 transformation geometry                   reason=ValueError: non-positive snapped area: 0.0
+[ 68/114] FAIL Q675 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=31.39, snappe
+[ 69/114] FAIL Q706 combinatorics                             reason=ValueError: raw/snapped area disagreement: raw=8.94, snapped
+[ 70/114] FAIL Q739 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=4.57, snapped
+[ 71/114] OK Q742 descriptive geometry      area=6          reason=ok
+[ 72/114] FAIL Q764 combinatorics                             reason=ValueError: raw/snapped area disagreement: raw=19.43, snappe
+[ 73/114] OK Q766 graph theory              area=9          reason=ok
+[ 74/114] FAIL Q771 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=8.96, snapped
+[ 75/114] FAIL Q773 topology                                  reason=ValueError: raw/snapped area disagreement: raw=3.24, snapped
+[ 76/114] FAIL Q785 topology                                  reason=ValueError: non-positive snapped area: 0.5
+[ 77/114] FAIL Q812 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=59.94, snappe
+[ 78/114] FAIL Q813 transformation geometry                   reason=ValueError: insufficient grid lines: x=[118, 135, 156, 177, 
+[ 79/114] OK Q819 graph theory              area=3          reason=ok
+[ 80/114] FAIL Q823 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=198.90, snapp
+[ 81/114] FAIL Q850 graph theory                              reason=ValueError: insufficient grid lines: x=[25, 371], y=[25, 371
+[ 82/114] FAIL Q855 transformation geometry                   reason=ValueError: non-positive snapped area: 0.0
+[ 83/114] FAIL Q861 combinatorial geometry                    reason=ValueError: insufficient grid lines: x=[59, 77, 93, 118, 135
+[ 84/114] FAIL Q870 combinatorics                             reason=ValueError: non-positive snapped area: 0.0
+[ 85/114] FAIL Q893 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[71, 187, 416, 433, 4
+[ 86/114] OK Q946 combinatorial geometry    area=4          reason=ok
+[ 87/114] FAIL Q951 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[37, 47, 54, 64, 77, 
+[ 88/114] FAIL Q961 topology                                  reason=ValueError: insufficient grid lines: x=[74, 105, 188, 201, 2
+[ 89/114] FAIL Q1011 descriptive geometry                      reason=ValueError: insufficient grid lines: x=[236, 337], y=[126, 2
+[ 90/114] FAIL Q1039 topology                                  reason=ValueError: non-positive snapped area: 0.5
+[ 91/114] FAIL Q1050 topology                                  reason=ValueError: non-positive snapped area: 0.0
+[ 92/114] FAIL Q1060 transformation geometry                   reason=ValueError: insufficient grid lines: x=[28, 319], y=[19, 309
+[ 93/114] FAIL Q1203 topology                                  reason=ValueError: insufficient grid lines: x=[71, 118, 135, 156, 1
+[ 94/114] FAIL Q1211 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=1411.84, snap
+[ 95/114] OK Q1222 topology                  area=1          reason=ok
+[ 96/114] FAIL Q1226 topology                                  reason=ValueError: insufficient grid lines: x=[101, 120, 135, 156, 
+[ 97/114] OK Q1246 combinatorics             area=18         reason=ok
+[ 98/114] OK Q1250 combinatorics             area=2          reason=ok
+[ 99/114] OK Q1301 combinatorics             area=20         reason=ok
+[100/114] OK Q1335 combinatorics             area=4          reason=ok
+[101/114] FAIL Q1355 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=27.31, snappe
+[102/114] OK Q1399 combinatorics             area=9          reason=ok
+[103/114] OK Q1414 topology                  area=1          reason=ok
+[104/114] FAIL Q1547 descriptive geometry                      reason=ValueError: raw/snapped area disagreement: raw=18.67, snappe
+[105/114] OK Q1668 transformation geometry   area=4          reason=ok
+[106/114] OK Q1680 topology                  area=20         reason=ok
+[107/114] OK Q1709 combinatorics             area=8          reason=ok
+[108/114] FAIL Q1781 graph theory                              reason=ValueError: raw/snapped area disagreement: raw=1.54, snapped
+[109/114] OK Q1813 combinatorics             area=16         reason=ok
+[110/114] FAIL Q1831 transformation geometry                   reason=ValueError: insufficient grid lines: x=[32, 171], y=[83, 222
+[111/114] FAIL Q1864 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=6.07, snapped
+[112/114] OK Q1915 combinatorics             area=9          reason=ok
+[113/114] FAIL Q1920 transformation geometry                   reason=ValueError: raw/snapped area disagreement: raw=4.08, snapped
+[114/114] FAIL Q2589 combinatorial geometry                    reason=ValueError: raw/snapped area disagreement: raw=2.23, snapped
+
+=== TOOL PASS SUMMARY (6.1s) ===
+Total: 114
+Success: 28
+Failure: 86
+
+--- Tool Success (candidates for VLM) ---
+  Q   23 | WRONG   | pred=    4 gt=  140 | area=14 unit_val=10.0 answer=140.0 snap_err=1.34px
+  Q   55 | CORRECT | pred=    A gt=    A | area=2 unit_val=None answer=None snap_err=17.45px
+  Q   92 | WRONG   | pred=    3 gt=    6 | area=9 unit_val=None answer=None snap_err=2.54px
+  Q  130 | WRONG   | pred=    D gt=    A | area=245 unit_val=None answer=None snap_err=18.44px
+  Q  190 | WRONG   | pred=   -3 gt=    4 | area=16 unit_val=None answer=None snap_err=3.67px
+  Q  231 | WRONG   | pred=    ? gt=    C | area=6 unit_val=None answer=None snap_err=19.40px
+  Q  254 | WRONG   | pred=    ? gt=    B | area=2 unit_val=None answer=None snap_err=33.39px
+  Q  293 | WRONG   | pred=    ? gt=    A | area=25 unit_val=None answer=None snap_err=2.21px
+  Q  437 | WRONG   | pred=   -3 gt=    4 | area=9 unit_val=None answer=None snap_err=1.83px
+  Q  522 | WRONG   | pred=   -3 gt=    3 | area=16 unit_val=None answer=None snap_err=8.15px
+  Q  534 | WRONG   | pred=   -3 gt=    6 | area=70 unit_val=None answer=None snap_err=9.30px
+  Q  544 | WRONG   | pred=    ? gt=    B | area=21 unit_val=None answer=None snap_err=14.82px
+  Q  742 | WRONG   | pred=    ? gt=    D | area=6 unit_val=None answer=None snap_err=17.64px
+  Q  766 | WRONG   | pred=    ? gt=    D | area=9 unit_val=None answer=None snap_err=1.83px
+  Q  819 | WRONG   | pred=   -3 gt=    4 | area=3 unit_val=None answer=None snap_err=31.23px
+  Q  946 | WRONG   | pred=    ? gt=    D | area=4 unit_val=None answer=None snap_err=63.55px
+  Q 1222 | WRONG   | pred=    ? gt=    E | area=1 unit_val=None answer=None snap_err=86.11px
+  Q 1246 | WRONG   | pred=   -3 gt=   10 | area=18 unit_val=None answer=None snap_err=7.22px
+  Q 1250 | WRONG   | pred=   -3 gt=    6 | area=2 unit_val=None answer=None snap_err=4.26px
+  Q 1301 | WRONG   | pred=   -3 gt=    4 | area=20 unit_val=None answer=None snap_err=2.15px
+  Q 1335 | WRONG   | pred=   -3 gt=    2 | area=4 unit_val=None answer=None snap_err=10.11px
+  Q 1399 | WRONG   | pred=   -3 gt=    5 | area=9 unit_val=None answer=None snap_err=2.27px
+  Q 1414 | WRONG   | pred=   -3 gt=    5 | area=1 unit_val=None answer=None snap_err=25.45px
+  Q 1668 | WRONG   | pred=   -3 gt=    5 | area=4 unit_val=None answer=None snap_err=2.24px
+  Q 1680 | WRONG   | pred=    ? gt=    E | area=20 unit_val=None answer=None snap_err=0.85px
+  Q 1709 | WRONG   | pred=   -3 gt=    7 | area=8 unit_val=None answer=None snap_err=1.21px
+  Q 1813 | WRONG   | pred=   -3 gt=    4 | area=16 unit_val=None answer=None snap_err=17.07px
+  Q 1915 | WRONG   | pred=   -3 gt=    4 | area=9 unit_val=None answer=None snap_err=2.18px
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/mathvision_grid_count_pilot/all114_tool_pass/tool_pass_summary.json

@@ -1,0 +1,1 @@
+{"answer": "6", "raw": "ANSWER: 6  \nThe mouse starts at top-left corner (row 1, col 1). It can only move right (\u2192) or down (\u2193), as indicated by arrows. The cheese is at bottom-right (row 3, col 3). To get from (1,1) to (3,3), the mouse must make exactly 2 right moves and 2 down moves in some order \u2014 total of 4 moves, with ", "correct": true}

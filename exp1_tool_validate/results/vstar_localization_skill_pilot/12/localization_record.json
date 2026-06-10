@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "s",
+    "secondary": "",
+    "attribute": "color"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "The letter 's' is clearly visible on the wooden boat's surface in the center tile (T5), appearing as part of a word or marking on the boat's interior."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a pair of slippers on the wooden surface, and their color is visibly blue."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

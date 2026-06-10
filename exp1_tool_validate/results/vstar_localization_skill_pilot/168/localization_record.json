@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "dog on the left or right side",
+    "secondary": "blue bicycle?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No dog is visible in any of the tiles. There is a blue bicycle in T5, but no dog is present on either side of it or elsewhere in the image."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

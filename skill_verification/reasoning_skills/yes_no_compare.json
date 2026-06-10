@@ -1,0 +1,9 @@
+{
+  "name": "Yes/No 比较判断",
+  "domain": "mathvista",
+  "skill_type": "reasoning",
+  "trigger": "比较类 Yes/No 问题（大于/小于/是否更 X）",
+  "action": "回答比较类问题时，必须：1. 分别计算或识别两个比较项的具体数值；2. 明确写出两个值（如：A=15, B=12）；3. 再做比较判断（15 > 12，所以 Yes）；4. 检查判断方向是否正确（不要把大于判断成小于）。注意答案大小写（yes/no vs Yes/No）。",
+  "applicable_questions": ["is sum of", "is greater than", "is less than", "are there fewer", "are there more", "larger than", "smaller than"],
+  "expected_improvement": "修复 Yes/No 比较答反问题"
+}

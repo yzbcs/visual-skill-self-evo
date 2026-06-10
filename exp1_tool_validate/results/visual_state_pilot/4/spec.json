@@ -1,0 +1,40 @@
+{
+  "title": "Digits in Cat Drawing",
+  "primitives": [
+    {
+      "type": "label",
+      "id": "digit0_1",
+      "text": "0",
+      "x": 350,
+      "y": 240
+    },
+    {
+      "type": "label",
+      "id": "digit0_2",
+      "text": "0",
+      "x": 450,
+      "y": 240
+    },
+    {
+      "type": "label",
+      "id": "digit5",
+      "text": "5",
+      "x": 450,
+      "y": 320
+    },
+    {
+      "type": "label",
+      "id": "digit9",
+      "text": "9",
+      "x": 700,
+      "y": 480
+    },
+    {
+      "type": "relation",
+      "id": "digits_found",
+      "subject": "picture",
+      "relation": "contains_digits",
+      "object": "[0, 5, 9]"
+    }
+  ]
+}

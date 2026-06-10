@@ -1,0 +1,8 @@
+{
+  "name": "Yes/No 比较判断",
+  "domain": "mathvista",
+  "skill_type": "reasoning",
+  "trigger": ["greater than", "less than", "is ... bigger", "is ... smaller", "are there fewer", "are there more"],
+  "tools": ["compare_values"],
+  "action": "回答比较类问题时，必须：\n1. 从题目中提取两个比较项的具体数值（如 A=21.8, B=21.37）\n2. 使用 compare_values(a, b, operator) 工具比较\n   - 参数 a: 第一个数值\n   - 参数 b: 第二个数值\n   - 参数 operator: '>' 表示'大于'，'<' 表示'小于'\n3. 工具返回格式：{'result': True/False}\n   - operator='>' 时：result=True 表示 a 大于 b，result=False 表示 a 不大于 b\n   - operator='<' 时：result=True 表示 a 小于 b，result=False 表示 a 不小于 b\n4. 根据 result 回答 Yes/No：\n   - 如果问'A 是否大于 B'，用 compare_values(a, b, '>')，result=True 答 Yes，result=False 答 No\n   - 如果问'A 是否小于 B'，用 compare_values(a, b, '<')，result=True 答 Yes，result=False 答 No\n5. 重要：直接根据 result 回答，不要自己重新比较"
+}

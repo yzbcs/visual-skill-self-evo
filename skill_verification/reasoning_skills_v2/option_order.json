@@ -1,0 +1,9 @@
+{
+  "name": "选项顺序检查",
+  "domain": "vstar-bench",
+  "skill_type": "reasoning",
+  "trigger": "位置类选择题（left/right）",
+  "tools": [],
+  "action": "回答位置类问题时，必须：1. 先读题目的 (A) 和 (B) 选项，确认哪个是 left，哪个是 right（选项顺序不固定）；2. 再判断题目中物体实际的左右位置；3. 选择与实际位置对应的选项。不要假设 (A)=left 或 (B)=right。",
+  "example": "如果 (A) right, (B) left，物体在右边，则选 (A)。"
+}

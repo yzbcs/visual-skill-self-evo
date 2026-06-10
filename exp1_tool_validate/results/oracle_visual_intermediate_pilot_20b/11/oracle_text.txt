@@ -1,0 +1,1 @@
+Original structure: 3×3×2 block = 18 cubes. After removal, visible cubes need counting. Removed cubes = 18 - remaining visible cubes.

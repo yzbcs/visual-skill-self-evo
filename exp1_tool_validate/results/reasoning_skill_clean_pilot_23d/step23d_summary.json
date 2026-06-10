@@ -1,0 +1,448 @@
+{
+  "n_rounds": 3,
+  "n_questions": 9,
+  "parse_none": {
+    "a": 9,
+    "b": 3
+  },
+  "totals": {
+    "rescue": 3,
+    "hurt": 0,
+    "stable_rescue": 1,
+    "stable_hurt": 0
+  },
+  "verdict": "MARGINAL: rescue=1, hurt=0",
+  "per_question": {
+    "90": {
+      "gt": "E",
+      "skill": "stacking_order",
+      "mc": true,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "99": {
+      "gt": "C",
+      "skill": "stacking_order",
+      "mc": true,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "157": {
+      "gt": "B",
+      "skill": "paper_fold_symmetry",
+      "mc": true,
+      "a_n": 3,
+      "b_n": 3,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "231": {
+      "gt": "C",
+      "skill": "paper_fold_symmetry",
+      "mc": true,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "35": {
+      "gt": "3",
+      "skill": "stacking_order",
+      "mc": false,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "92": {
+      "gt": "6",
+      "skill": "grid_path_count",
+      "mc": false,
+      "a_n": 0,
+      "b_n": 3,
+      "b_rescue": 3,
+      "b_hurt": 0,
+      "stable_b_rescue": true,
+      "stable_b_hurt": false
+    },
+    "126": {
+      "gt": "12",
+      "skill": "paper_fold_symmetry",
+      "mc": false,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "11": {
+      "gt": "7",
+      "skill": "counting_in_figure",
+      "mc": false,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    },
+    "41": {
+      "gt": "5",
+      "skill": "counting_in_figure",
+      "mc": false,
+      "a_n": 0,
+      "b_n": 0,
+      "b_rescue": 0,
+      "b_hurt": 0,
+      "stable_b_rescue": false,
+      "stable_b_hurt": false
+    }
+  },
+  "raw_rounds": [
+    {
+      "90": {
+        "a_pred": null,
+        "b_pred": "C",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "To determine the order in which the cards are collected *from top to bottom*, we need to figure out which card is on top, then the one beneath it, etc.\n\nThe image shows five squares labeled 1 through ",
+        "b_raw": "ANSWER: C",
+        "a_parse_none": true,
+        "b_parse_none": false
+      },
+      "99": {
+        "a_pred": "D",
+        "b_pred": "D",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: D",
+        "b_raw": "ANSWER: D",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "157": {
+        "a_pred": "B",
+        "b_pred": "B",
+        "a_correct": true,
+        "b_correct": true,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: B",
+        "b_raw": "ANSWER: B",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "231": {
+        "a_pred": "B",
+        "b_pred": "D",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: B",
+        "b_raw": "ANSWER: D",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "35": {
+        "a_pred": "4",
+        "b_pred": "4",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 4",
+        "b_raw": "ANSWER: 4",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "92": {
+        "a_pred": null,
+        "b_pred": "6",
+        "a_correct": false,
+        "b_correct": true,
+        "b_rescue": true,
+        "b_hurt": false,
+        "a_raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell, and cheese in the bottom-right cell (specifically, the bottom-right cell — but looking at the image, the cheese is in the bottom-r",
+        "b_raw": "ANSWER: 6",
+        "a_parse_none": true,
+        "b_parse_none": false
+      },
+      "126": {
+        "a_pred": "2",
+        "b_pred": "4",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 2",
+        "b_raw": "ANSWER: 4",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "11": {
+        "a_pred": null,
+        "b_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "First, let's count the total number of cubes in Mike's original construction (upper picture).\n\nThe upper picture shows a solid rectangular prism. Let's examine its dimensions:\n\n- It appears to be 3 cu",
+        "b_raw": "To find how many cubes Lily took, we compare the original full cube to the modified one.\n\n**Step 1: Determine original total cubes.**  \nThe top figure is a solid 3×3×2 rectangular prism (3 wide, 3 dee",
+        "a_parse_none": true,
+        "b_parse_none": true
+      },
+      "41": {
+        "a_pred": "0",
+        "b_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 0",
+        "b_raw": "ANSWER: 12",
+        "a_parse_none": false,
+        "b_parse_none": false
+      }
+    },
+    {
+      "90": {
+        "a_pred": null,
+        "b_pred": "C",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "To determine the order in which the cards are collected **from top to bottom**, we need to figure out which card is on top, then the one beneath it, etc.\n\nThe image shows five squares labeled 1 throug",
+        "b_raw": "ANSWER: C",
+        "a_parse_none": true,
+        "b_parse_none": false
+      },
+      "99": {
+        "a_pred": "D",
+        "b_pred": "D",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: D",
+        "b_raw": "ANSWER: D",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "157": {
+        "a_pred": "B",
+        "b_pred": "B",
+        "a_correct": true,
+        "b_correct": true,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: B",
+        "b_raw": "ANSWER: B",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "231": {
+        "a_pred": "B",
+        "b_pred": "D",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: B",
+        "b_raw": "ANSWER: D",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "35": {
+        "a_pred": "4",
+        "b_pred": "4",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 4",
+        "b_raw": "ANSWER: 4",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "92": {
+        "a_pred": null,
+        "b_pred": "6",
+        "a_correct": false,
+        "b_correct": true,
+        "b_rescue": true,
+        "b_hurt": false,
+        "a_raw": "We are given a 3×3 grid (9 cells), with a mouse in the top-left cell, and cheese in the bottom-right cell (specifically, the bottom-right cell — but note: the cheese is drawn in the bottom-right cell,",
+        "b_raw": "ANSWER: 6",
+        "a_parse_none": true,
+        "b_parse_none": false
+      },
+      "126": {
+        "a_pred": "2",
+        "b_pred": "4",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 2",
+        "b_raw": "ANSWER: 4",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "11": {
+        "a_pred": null,
+        "b_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "First, let's count the total number of cubes in Mike's original construction (upper picture).\n\nThe upper picture shows a solid rectangular prism. Let's examine its dimensions:\n\n- It appears to be 3 cu",
+        "b_raw": "To find how many cubes Lily took, we compare the original full cube to the modified one.\n\n**Step 1: Determine total cubes in original construction.**  \nThe top figure is a solid 3×3×2 rectangular pris",
+        "a_parse_none": true,
+        "b_parse_none": true
+      },
+      "41": {
+        "a_pred": "0",
+        "b_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 0",
+        "b_raw": "ANSWER: 12",
+        "a_parse_none": false,
+        "b_parse_none": false
+      }
+    },
+    {
+      "90": {
+        "a_pred": null,
+        "b_pred": "C",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "To determine the order in which the cards are collected **from top to bottom**, we need to figure out which card is on top, then the one beneath it, etc.\n\nThe image shows five squares labeled 1 throug",
+        "b_raw": "ANSWER: C",
+        "a_parse_none": true,
+        "b_parse_none": false
+      },
+      "99": {
+        "a_pred": "D",
+        "b_pred": "D",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: D",
+        "b_raw": "ANSWER: D",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "157": {
+        "a_pred": "B",
+        "b_pred": "B",
+        "a_correct": true,
+        "b_correct": true,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: B",
+        "b_raw": "ANSWER: B",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "231": {
+        "a_pred": "B",
+        "b_pred": "D",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: B",
+        "b_raw": "ANSWER: D",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "35": {
+        "a_pred": "4",
+        "b_pred": "4",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 4",
+        "b_raw": "ANSWER: 4",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "92": {
+        "a_pred": null,
+        "b_pred": "6",
+        "a_correct": false,
+        "b_correct": true,
+        "b_rescue": true,
+        "b_hurt": false,
+        "a_raw": "To solve this, we need to interpret the grid and the movement constraints.\n\nThe image shows a 3×3 grid (since there are 3 rows and 3 columns of squares). The mouse is in the top-left cell (row 1, colu",
+        "b_raw": "ANSWER: 6",
+        "a_parse_none": true,
+        "b_parse_none": false
+      },
+      "126": {
+        "a_pred": "2",
+        "b_pred": "4",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 2",
+        "b_raw": "ANSWER: 4",
+        "a_parse_none": false,
+        "b_parse_none": false
+      },
+      "11": {
+        "a_pred": null,
+        "b_pred": null,
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "First, let's count the total number of cubes in Mike's original construction (upper picture).\n\nThe upper picture shows a solid rectangular prism. Let's examine its dimensions:\n\n- It appears to be 3 cu",
+        "b_raw": "To find how many cubes Lily took, we compare the original full cube to the modified one.\n\n**Step 1: Determine original total cubes.**  \nThe top figure is a solid 3×3×2 rectangular prism (3 wide × 3 de",
+        "a_parse_none": true,
+        "b_parse_none": true
+      },
+      "41": {
+        "a_pred": "0",
+        "b_pred": "12",
+        "a_correct": false,
+        "b_correct": false,
+        "b_rescue": false,
+        "b_hurt": false,
+        "a_raw": "ANSWER: 0",
+        "b_raw": "ANSWER: 12",
+        "a_parse_none": false,
+        "b_parse_none": false
+      }
+    }
+  ]
+}

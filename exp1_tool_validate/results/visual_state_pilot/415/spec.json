@@ -1,0 +1,66 @@
+{
+  "title": "Butterfly covering missing number in subtraction equation",
+  "primitives": [
+    {
+      "type": "label",
+      "id": "equation",
+      "text": "2005 - 205 = 1300 +",
+      "x": 280,
+      "y": 420
+    },
+    {
+      "type": "polygon",
+      "id": "butterfly",
+      "points": [
+        {
+          "x": 760,
+          "y": 320
+        },
+        {
+          "x": 790,
+          "y": 300
+        },
+        {
+          "x": 800,
+          "y": 330
+        },
+        {
+          "x": 790,
+          "y": 360
+        },
+        {
+          "x": 760,
+          "y": 380
+        },
+        {
+          "x": 730,
+          "y": 360
+        },
+        {
+          "x": 720,
+          "y": 330
+        },
+        {
+          "x": 730,
+          "y": 300
+        }
+      ],
+      "label": "butterfly",
+      "fill": "#8B4513"
+    },
+    {
+      "type": "label",
+      "id": "missing_number",
+      "text": "?",
+      "x": 760,
+      "y": 420
+    },
+    {
+      "type": "relation",
+      "id": "cover_relation",
+      "subject": "butterfly",
+      "relation": "covers",
+      "object": "missing_number"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "red car on the left or right side",
+    "secondary": "police car?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No red car is visible in any tile; a white police car is present on the right side (T8-T9), but no red car is detected."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

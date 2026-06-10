@@ -1,0 +1,22 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+
+ROUND 1/1
+  text_only_forced   system_default_answer64      parsed=B     exp=B     OK    finish=stop
+  text_only_forced   user_default_answer64        parsed=B     exp=B     OK    finish=stop
+  text_only_forced   user_no_thinking_answer64    parsed=B     exp=B     OK    finish=stop
+  text_only_forced   user_no_thinking_json128     parsed=B     exp=B     OK    finish=stop
+  image_forced_q90   system_default_answer64      parsed=B     exp=B     OK    finish=stop
+  image_forced_q90   user_default_answer64        parsed=B     exp=B     OK    finish=stop
+  image_forced_q90   user_no_thinking_answer64    parsed=B     exp=B     OK    finish=stop
+  image_forced_q90   user_no_thinking_json128     parsed=B     exp=B     OK    finish=stop
+  real_q90_mc        system_default_answer64      parsed=A     exp=E     PARSE finish=stop
+  real_q90_mc        user_default_answer64        parsed=C     exp=E     PARSE finish=stop
+  real_q90_mc        user_no_thinking_answer64    parsed=C     exp=E     PARSE finish=stop
+  real_q90_mc        user_no_thinking_json128     parsed=C     exp=E     PARSE finish=stop
+  real_q92_numeric   system_default_answer64      parsed=6     exp=6     OK    finish=stop
+  real_q92_numeric   user_default_answer64        parsed=6     exp=6     OK    finish=stop
+  real_q92_numeric   user_no_thinking_answer64    parsed=None  exp=6     NONE  finish=length
+  real_q92_numeric   user_no_thinking_json128     parsed=6     exp=6     OK    finish=stop
+
+Saved: /home/sun/image_skill_thinker/exp1_tool_validate/results/qwen_format_probe_23c/step23c_summary.json

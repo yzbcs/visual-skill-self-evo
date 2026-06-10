@@ -1,0 +1,64 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+/home/sun/miniconda/lib/python3.13/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+============================================================
+Exp1 Step9: Grid Crop 技能实验
+============================================================
+Total: 39 questions
+Extracted 39 records, dataset freed
+Model: qwen3-vl-flash, Max turns: 6
+
+ID=  4 [pose    ] [direct_attributes   ] GT=C base=A(X) grid=A(X) BOTH_WRONG  calls=1  4.3s
+ID= 15 [color   ] [direct_attributes   ] GT=D base=C(X) grid=A(X) BOTH_WRONG  calls=0  2.7s
+ID= 18 [material] [direct_attributes   ] GT=C base=C(O) grid=A(X) HURT  calls=1  4.1s
+ID= 23 [color   ] [direct_attributes   ] GT=B base=A(X) grid=A(X) BOTH_WRONG  calls=2  7.0s
+ID= 25 [color   ] [direct_attributes   ] GT=D base=A(X) grid=A(X) BOTH_WRONG  calls=1  3.8s
+ID= 31 [color   ] [direct_attributes   ] GT=C base=A(X) grid=A(X) BOTH_WRONG  calls=1  12.1s
+ID= 34 [color   ] [direct_attributes   ] GT=A base=C(X) grid=A(O) HELPED  calls=3  14.7s
+ID= 37 [color   ] [direct_attributes   ] GT=C base=A(X) grid={(X) BOTH_WRONG  calls=6  28.4s
+ID= 44 [color   ] [direct_attributes   ] GT=D base=A(X) grid={(X) BOTH_WRONG  calls=6  18.1s
+ID= 45 [color   ] [direct_attributes   ] GT=D base=B(X) grid=A(X) BOTH_WRONG  calls=2  7.1s
+ID= 51 [color   ] [direct_attributes   ] GT=A base=A(O) grid=A(O) BOTH_OK  calls=1  8.7s
+ID= 57 [color   ] [direct_attributes   ] GT=C base=C(O) grid=A(X) HURT  calls=1  4.2s
+ID= 58 [color   ] [direct_attributes   ] GT=B base=B(O) grid=B(O) BOTH_OK  calls=1  5.6s
+ID= 69 [count   ] [direct_attributes   ] GT=C base=A(X) grid=B(X) BOTH_WRONG  calls=1  4.3s
+ID= 72 [color   ] [direct_attributes   ] GT=C base=D(X) grid=A(X) BOTH_WRONG  calls=1  8.1s
+ID= 77 [color   ] [direct_attributes   ] GT=C base=A(X) grid={(X) BOTH_WRONG  calls=6  15.5s
+ID= 78 [color   ] [direct_attributes   ] GT=C base=D(X) grid=D(X) BOTH_WRONG  calls=1  5.5s
+ID= 80 [color   ] [direct_attributes   ] GT=A base=A(O) grid=A(O) BOTH_OK  calls=1  10.1s
+ID= 81 [color   ] [direct_attributes   ] GT=A base=A(O) grid=A(O) BOTH_OK  calls=3  13.4s
+ID= 82 [color   ] [direct_attributes   ] GT=D base=D(O) grid=A(X) HURT  calls=0  8.6s
+ID= 99 [color   ] [direct_attributes   ] GT=D base=A(X) grid=A(X) BOTH_WRONG  calls=3  14.5s
+ID=110 [color   ] [direct_attributes   ] GT=D base=D(O) grid=A(X) HURT  calls=1  3.3s
+ID=120 [position] [relative_position   ] GT=B base=B(O) grid=B(O) BOTH_OK  calls=3  17.2s
+ID=130 [position] [relative_position   ] GT=B base=B(O) grid=B(O) BOTH_OK  calls=2  9.3s
+ID=132 [position] [relative_position   ] GT=B base=A(X) grid=A(X) BOTH_WRONG  calls=3  22.2s
+ID=135 [position] [relative_position   ] GT=B base=A(X) grid=B(O) HELPED  calls=3  21.1s
+ID=138 [position] [relative_position   ] GT=A base=A(O) grid=A(O) BOTH_OK  calls=3  30.4s
+ID=149 [position] [relative_position   ] GT=B base=B(O) grid=B(O) BOTH_OK  calls=2  16.7s
+ID=151 [position] [relative_position   ] GT=B base=A(X) grid=B(O) HELPED  calls=2  19.4s
+ID=152 [position] [relative_position   ] GT=A base=A(O) grid=B(X) HURT  calls=2  13.7s
+ID=153 [position] [relative_position   ] GT=B base=A(X) grid=B(O) HELPED  calls=3  25.3s
+ID=154 [position] [relative_position   ] GT=A base=B(X) grid=A(O) HELPED  calls=2  13.2s
+ID=156 [position] [relative_position   ] GT=A base=B(X) grid=B(X) BOTH_WRONG  calls=3  18.5s
+ID=159 [position] [relative_position   ] GT=A base=B(X) grid=B(X) BOTH_WRONG  calls=2  7.9s
+ID=168 [position] [relative_position   ] GT=B base=B(O) grid=B(O) BOTH_OK  calls=2  9.2s
+ID=178 [position] [relative_position   ] GT=B base=A(X) grid=B(O) HELPED  calls=3  13.8s
+ID=179 [position] [relative_position   ] GT=A base=A(O) grid=A(O) BOTH_OK  calls=3  16.3s
+ID=184 [position] [relative_position   ] GT=A base=B(X) grid=A(O) HELPED  calls=2  13.1s
+ID=189 [position] [relative_position   ] GT=B base=A(X) grid=A(X) BOTH_WRONG  calls=5  19.4s
+
+============================================================
+COMPARISON
+============================================================
+Baseline (no tools):          15/39 = 38.5%
+Step9 Grid Crop:              17/39 = 43.6%  (88 tool calls)
+Helped: 7  Hurt: 5  Net: 2
+[color] 19q: baseline=7/19 grid=5/19 calls=40
+[position] 17q: baseline=7/17 grid=12/17 calls=45
+[material] 1q: baseline=1/1 grid=0/1 calls=1
+[pose] 1q: baseline=0/1 grid=0/1 calls=1
+[count] 1q: baseline=0/1 grid=0/1 calls=1
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/full_39_step9_grid_crop.json

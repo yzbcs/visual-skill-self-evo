@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "yellow trash can on the left or right side",
+    "secondary": "motorcycle?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      5
+    ],
+    "confidence": "high",
+    "reason": "The yellow trash can is clearly visible in tile T5, positioned on the sidewalk next to a black trash can and near the base of a utility pole. It is located to the right of the white van and to the left of the building entrance, placing it in the center-right portion of the image, which corresponds to tile T5."
+  },
+  "verify_result": {
+    "contains_target": false,
+    "sufficient": false,
+    "confidence": "low",
+    "reason": "The crop does not show a motorcycle or a yellow trash can. The visible objects are palm trees, a utility pole, power lines, and part of a building. There is no information to determine the position of a yellow trash can relative to a motorcycle."
+  },
+  "confidence": "low",
+  "use_crop": false
+}

@@ -1,0 +1,1 @@
+Circle with center O, tangent at P. Arc AP = 20, Arc BP = 16. Angle between tangent and secant at external point X. Formula: tangent-secant angle = (arc_AP - arc_BP) / 2.

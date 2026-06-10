@@ -1,0 +1,1 @@
+Cat drawing made entirely of digit characters. Each body part (eyes, nose, ears, whiskers, tail, body) is formed from digit shapes. Need to count how many DISTINCT digit values appear.

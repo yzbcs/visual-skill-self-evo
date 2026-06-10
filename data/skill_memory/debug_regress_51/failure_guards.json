@@ -1,0 +1,48 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.85,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "failure_guard_5db07cb0",
+    "name": "Unnamed Guard",
+    "trigger": "当遇到以下情况时避免错误：The system incorrectly identified the helmet's color as white (option C) instead of red (correct ans",
+    "failure_pattern": "The system incorrectly identified the helmet's color as white (option C) instead of red (correct answer A). The reasoning process indicates a consensus on 'D' (blue), but the final prediction was 'C', suggesting a misperception of the helmet's color—likely due to low contrast, lighting, or confusion with other objects. The perception step returned 'None of the above', indicating the model failed to confidently assign any color, yet still selected 'C' in the final output, revealing a pattern of ambiguous visual interpretation leading to wrong classification.",
+    "action_rule": "",
+    "verification": "",
+    "domain": "visual_reasoning",
+    "memory_type": "failure_guard",
+    "source_patches": [
+      "q51_r2"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "detect_objects",
+        "find_color_dominant",
+        "enhance"
+      ],
+      "when_to_use": "When the object's color is ambiguous or conflicting across reasoning steps",
+      "how_to_use": [
+        "Call detect_objects to locate the helmet and confirm its position relative to other objects",
+        "Use find_color_dominant on the helmet region to get the most representative color",
+        "Apply enhance to improve contrast if lighting is poor, then re-evaluate color"
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "direct_attributes"
+    },
+    "anti_pattern": "The system incorrectly identified the helmet's color as white (option C) instead of red (correct answer A). The reasoning process indicates a consensu",
+    "constraint": "根因：The aggregator incorrectly resolved the conflict between 'calculation' (D) and 'perception' (None of",
+    "rationale": "The system incorrectly identified the helmet's color as white (option C) instead of red (correct answer A). The reasoning process indicates a consensus on 'D' (blue), but the final prediction was 'C', suggesting a misperception of the helmet's color—likely due to low contrast, lighting, or confusion with other objects. The perception step returned 'None of the above', indicating the model failed to confidently assign any color, yet still selected 'C' in the final output, revealing a pattern of ambiguous visual interpretation leading to wrong classification.",
+    "scope": "general",
+    "support_count": 0,
+    "harm_rate": 0.0,
+    "conflict_keys": [],
+    "harmful_count": 0
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "bucket on the left or right side",
+    "secondary": "cyclist?\n(A) right\n(B) left",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      7
+    ],
+    "confidence": "high",
+    "reason": "a white bucket is clearly visible on the sidewalk in tile T7, positioned on the right side of the image (from the viewer's perspective), near the green lamppost and benches."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a bright orange bucket attached to the right side of the tricycle's frame, which is on the right side from the cyclist's perspective (as the cyclist would be seated in front, facing forward)."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

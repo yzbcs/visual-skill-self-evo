@@ -1,0 +1,395 @@
+{
+  "title": "Collinear Points in a 3x4 Grid",
+  "primitives": [
+    {
+      "type": "point",
+      "id": "p1",
+      "x": 120,
+      "y": 160,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p2",
+      "x": 280,
+      "y": 160,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p3",
+      "x": 440,
+      "y": 160,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p4",
+      "x": 600,
+      "y": 160,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p5",
+      "x": 120,
+      "y": 320,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p6",
+      "x": 280,
+      "y": 320,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p7",
+      "x": 440,
+      "y": 320,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p8",
+      "x": 600,
+      "y": 320,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p9",
+      "x": 120,
+      "y": 480,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p10",
+      "x": 280,
+      "y": 480,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p11",
+      "x": 440,
+      "y": 480,
+      "label": "•"
+    },
+    {
+      "type": "point",
+      "id": "p12",
+      "x": 600,
+      "y": 480,
+      "label": "•"
+    },
+    {
+      "type": "line",
+      "id": "row1",
+      "points": [
+        {
+          "x": 120,
+          "y": 160
+        },
+        {
+          "x": 600,
+          "y": 160
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "row2",
+      "points": [
+        {
+          "x": 120,
+          "y": 320
+        },
+        {
+          "x": 600,
+          "y": 320
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "row3",
+      "points": [
+        {
+          "x": 120,
+          "y": 480
+        },
+        {
+          "x": 600,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "col1",
+      "points": [
+        {
+          "x": 120,
+          "y": 160
+        },
+        {
+          "x": 120,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "col2",
+      "points": [
+        {
+          "x": 280,
+          "y": 160
+        },
+        {
+          "x": 280,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "col3",
+      "points": [
+        {
+          "x": 440,
+          "y": 160
+        },
+        {
+          "x": 440,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "col4",
+      "points": [
+        {
+          "x": 600,
+          "y": 160
+        },
+        {
+          "x": 600,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "diag1",
+      "points": [
+        {
+          "x": 120,
+          "y": 160
+        },
+        {
+          "x": 280,
+          "y": 320
+        },
+        {
+          "x": 440,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "diag2",
+      "points": [
+        {
+          "x": 280,
+          "y": 160
+        },
+        {
+          "x": 440,
+          "y": 320
+        },
+        {
+          "x": 600,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "diag3",
+      "points": [
+        {
+          "x": 120,
+          "y": 320
+        },
+        {
+          "x": 280,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "diag4",
+      "points": [
+        {
+          "x": 280,
+          "y": 160
+        },
+        {
+          "x": 440,
+          "y": 320
+        },
+        {
+          "x": 600,
+          "y": 480
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "diag5",
+      "points": [
+        {
+          "x": 120,
+          "y": 480
+        },
+        {
+          "x": 280,
+          "y": 320
+        },
+        {
+          "x": 440,
+          "y": 160
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "line",
+      "id": "diag6",
+      "points": [
+        {
+          "x": 280,
+          "y": 480
+        },
+        {
+          "x": 440,
+          "y": 320
+        },
+        {
+          "x": 600,
+          "y": 160
+        }
+      ],
+      "style": "solid"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_row1",
+      "subject": "p1,p2,p3",
+      "relation": "are collinear",
+      "object": "row1"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_row2",
+      "subject": "p5,p6,p7",
+      "relation": "are collinear",
+      "object": "row2"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_row3",
+      "subject": "p9,p10,p11",
+      "relation": "are collinear",
+      "object": "row3"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_col1",
+      "subject": "p1,p5,p9",
+      "relation": "are collinear",
+      "object": "col1"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_col2",
+      "subject": "p2,p6,p10",
+      "relation": "are collinear",
+      "object": "col2"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_col3",
+      "subject": "p3,p7,p11",
+      "relation": "are collinear",
+      "object": "col3"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_col4",
+      "subject": "p4,p8,p12",
+      "relation": "are collinear",
+      "object": "col4"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_diag1",
+      "subject": "p1,p6,p11",
+      "relation": "are collinear",
+      "object": "diag1"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_diag2",
+      "subject": "p2,p7,p12",
+      "relation": "are collinear",
+      "object": "diag2"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_diag3",
+      "subject": "p5,p10,p12",
+      "relation": "are collinear",
+      "object": "diag3"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_diag4",
+      "subject": "p3,p8,p12",
+      "relation": "are collinear",
+      "object": "diag4"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_diag5",
+      "subject": "p1,p10,p12",
+      "relation": "are collinear",
+      "object": "diag5"
+    },
+    {
+      "type": "relation",
+      "id": "collinear_diag6",
+      "subject": "p2,p11,p12",
+      "relation": "are collinear",
+      "object": "diag6"
+    }
+  ]
+}

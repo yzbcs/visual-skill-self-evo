@@ -1,0 +1,1 @@
+Five cards stacked. Card 5 overlaps cards 1,2. Card 3 overlaps card 2. Card 1 overlaps cards 2,4. Card 4 overlaps cards 2,5. Card 2 is mostly covered. Cards collected top-to-bottom: the topmost card is collected first.

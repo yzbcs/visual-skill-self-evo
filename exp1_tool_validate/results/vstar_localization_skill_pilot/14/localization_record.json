@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "What is the cartoon character on the clock.\n(A) Bugs Bunny\n(B) Mickey Mouse\n(C) SpongeBob\n(D) Donald Duck",
+    "secondary": "",
+    "attribute": "unknown"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      2
+    ],
+    "confidence": "high",
+    "reason": "The clock face in tile T2 clearly shows a cartoon character with large round ears and a red shorts outfit, which is Mickey Mouse. The character's iconic features are unmistakable."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The clock face clearly shows a cartoon character with large round ears, red shorts, and yellow shoes, which is unmistakably Mickey Mouse. The image provides a clear, unobstructed view of the character."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

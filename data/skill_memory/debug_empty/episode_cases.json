@@ -1,0 +1,40 @@
+{
+  "case_debug_q31_run1_1779201513402": {
+    "case_id": "case_debug_q31_run1_1779201513402",
+    "task_family": "direct_attributes",
+    "failure_signature": "perception_error",
+    "failed_trace": "The model misidentified the primary object (a red telephone) and incorrectly assigned its color to a different hue. The model observed a red telephone but failed to match it to any option, then defaulted to speculative reasoning (e.g., 'red may be mistaken for orange in low resolution') or external knowledge (e.g., 'Israel used green phones'), leading to selection of A (green) instead of correctly identifying that the object is red — yet the ground truth is C (orange), suggesting the model may have misperceived red as orange due to lighting, compression, or color blending. This indicates a failure in precise color perception under ambiguous visual conditions.",
+    "repair_hints": "The model incorrectly identified the red object as a telephone but failed to recognize that the question is about 'the telephone'—a specific, singular device—while the image contains no clearly identifiable telephone. The model then defaulted to selecting an option based on flawed reasoning (e.g., misattributing color due to lighting or memory of common phone colors), rather than acknowledging the lack of evidence. The aggregator's consensus (B) and the final prediction (A) both reflect this failure: neither correctly identifies the actual color (orange, as per ground truth), indicating the model misclassified the object’s identity and/or its color due to overreliance on prior knowledge instead of visual evidence.",
+    "repair_actions": [
+      "Analyze the failure case carefully",
+      "Consult repair operators from memory for specific guidance",
+      "Apply the repair actions from matched operators",
+      "Verify the repaired answer matches expected outcome"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": false,
+    "created_at": 1779201513.4024348,
+    "use_count": 0,
+    "utility_score": 0.0,
+    "source_trace_id": "debug_q31_run1"
+  },
+  "case_debug_q110_run2_1779201616242": {
+    "case_id": "case_debug_q110_run2_1779201616242",
+    "task_family": "direct_attributes",
+    "failure_signature": "perception_error",
+    "failed_trace": "",
+    "repair_hints": "",
+    "repair_actions": [
+      "Analyze the failure case carefully",
+      "Consult repair operators from memory for specific guidance",
+      "Apply the repair actions from matched operators",
+      "Verify the repaired answer matches expected outcome"
+    ],
+    "verifier_feedback": "",
+    "success_after_repair": true,
+    "created_at": 1779201616.2421575,
+    "use_count": 0,
+    "utility_score": 0.5,
+    "source_trace_id": "debug_q110_run2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "运动轨迹追踪",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": "涉及物体滚动、旋转、轨迹的几何问题",
+  "action": "解决运动轨迹问题：1. 识别运动物体的形状（如等边三角形）和尺寸；2. 识别路径的形状（如正方形）；3. 分步骤追踪关键点位置：记录物体每个角在每个位置的状态；4. 对于滚动问题，计算每次转过的角度（三角形每次滚动转 60°）；5. 追踪完整一圈或多圈后的最终状态。",
+  "applicable_questions": ["rolled", "rolling", "rotate", "trajectory", "around", "path"],
+  "expected_improvement": "修复运动轨迹推理问题（特别是放弃的题目）"
+}

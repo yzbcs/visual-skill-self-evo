@@ -1,0 +1,41 @@
+{
+  "adapter": "build_adapted_skill.py",
+  "deterministic": true,
+  "zero_api_calls": true,
+  "questions": {
+    "92": {
+      "triggered": true,
+      "task_type": "count_paths",
+      "selected_experiences": [],
+      "reason": "3x3 grid, all paths, right+down moves only; no king-move nuance, no route options",
+      "annotation_type": "grid_path_count",
+      "adapted_skill_line_count": 19
+    },
+    "1301": {
+      "triggered": true,
+      "task_type": "count_shortest_paths",
+      "selected_experiences": [
+        "E1"
+      ],
+      "reason": "King moves, shortest routes. Must use cell/square coordinates, visually count grid dimensions, and expand allowed_moves to all 8 directions (E1).",
+      "annotation_type": "grid_path_count",
+      "adapted_skill_line_count": 58
+    },
+    "739": {
+      "triggered": false,
+      "task_type": "DO_NOT_USE",
+      "selected_experiences": [],
+      "reason": "Q739 is a drawn-route length comparison, not an obstacle-grid path problem. path_on_grid skill does not apply.",
+      "annotation_type": "route_length_comparison",
+      "adapted_skill_line_count": 29
+    },
+    "210": {
+      "triggered": false,
+      "task_type": "DO_NOT_USE",
+      "selected_experiences": [],
+      "reason": "Grid collinear triples problem, not a network path/route question. path_on_grid skill does not apply.",
+      "annotation_type": "grid_collinear",
+      "adapted_skill_line_count": 17
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "target_info": {
+    "primary": "motorcycle on the left or right side",
+    "secondary": "street?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": false,
+    "tiles": [],
+    "confidence": "low",
+    "reason": "No motorcycle is visible in any of the tiles; the image shows a street scene with buildings, potted plants, and people, but no motorcycles are present."
+  },
+  "verify_result": null,
+  "confidence": "low",
+  "use_crop": false
+}

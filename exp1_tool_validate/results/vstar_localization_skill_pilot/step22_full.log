@@ -1,0 +1,367 @@
+/home/sun/miniconda/lib/python3.13/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.1) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+Selected: 75 questions
+  rp_wrong: 17
+  da_wrong: 18
+  rp_correct: 20
+  da_correct: 20
+
+############################################################
+ROUND 1/3
+############################################################
+  Q120 [   rp_wrong] A=Y B=Y (    crop) a=B b=B gt=B
+  Q130 [   rp_wrong] A=N B=N (    crop) a=A b=A gt=B
+  Q132 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q135 [   rp_wrong] A=N B=N (    crop) a=A b=A gt=B
+  Q138 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q149 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q151 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q152 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q153 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q154 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q156 [   rp_wrong] A=Y B=Y (    crop) a=A b=A gt=A
+  Q159 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q168 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q178 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q179 [   rp_wrong] A=Y B=Y (    crop) a=A b=A gt=A
+  Q184 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q189 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 15 [   da_wrong] A=N B=N (fallback) a=C b=C gt=D
+  Q 23 [   da_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 25 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 34 [   da_wrong] A=N B=N (fallback) a=C b=C gt=A
+  Q 37 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q  4 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q 44 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 45 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 51 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 57 [   da_wrong] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 58 [   da_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 69 [   da_wrong] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 72 [   da_wrong] A=N B=N (fallback) a=D b=D gt=C
+  Q 78 [   da_wrong] A=N B=N (fallback) a=D b=D gt=C
+  Q 80 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 81 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 82 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 99 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q115 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q116 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q126 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q128 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q131 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q136 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q141 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q146 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q147 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q148 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q158 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q161 [ rp_correct] A=Y B=N (    crop) a=A b=B gt=A  B-HURT
+  Q162 [ rp_correct] A=N B=N (    crop) a=A b=A gt=B
+  Q164 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q165 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q169 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q172 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q173 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q180 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q190 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q100 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q101 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 11 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 12 [ da_correct] A=Y B=Y (    crop) a=C b=C gt=C
+  Q 13 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 14 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q 17 [ da_correct] A=Y B=Y (fallback) a=D b=D gt=D
+  Q 22 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 33 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 41 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 47 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 54 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 55 [ da_correct] A=Y B=Y (fallback) a=D b=D gt=D
+  Q 56 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q  6 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 61 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 73 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q 88 [ da_correct] A=Y B=Y (    crop) a=C b=C gt=C
+  Q 90 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 97 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+
+############################################################
+ROUND 2/3
+############################################################
+  Q120 [   rp_wrong] A=Y B=Y (    crop) a=B b=B gt=B
+  Q130 [   rp_wrong] A=N B=N (    crop) a=A b=A gt=B
+  Q132 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q135 [   rp_wrong] A=N B=N (    crop) a=A b=A gt=B
+  Q138 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q149 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q151 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q152 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q153 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q154 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q156 [   rp_wrong] A=Y B=Y (    crop) a=A b=A gt=A
+  Q159 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q168 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q178 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q179 [   rp_wrong] A=Y B=Y (    crop) a=A b=A gt=A
+  Q184 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q189 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 15 [   da_wrong] A=N B=N (fallback) a=C b=C gt=D
+  Q 23 [   da_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 25 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 34 [   da_wrong] A=N B=N (fallback) a=C b=C gt=A
+  Q 37 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q  4 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q 44 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 45 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 51 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 57 [   da_wrong] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 58 [   da_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 69 [   da_wrong] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 72 [   da_wrong] A=N B=N (fallback) a=D b=D gt=C
+  Q 78 [   da_wrong] A=N B=N (fallback) a=D b=D gt=C
+  Q 80 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 81 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 82 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 99 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q115 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q116 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q126 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q128 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q131 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q136 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q141 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q146 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q147 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q148 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q158 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q161 [ rp_correct] A=Y B=N (    crop) a=A b=B gt=A  B-HURT
+  Q162 [ rp_correct] A=N B=N (    crop) a=A b=A gt=B
+  Q164 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q165 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q169 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q172 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q173 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q180 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q190 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q100 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q101 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 11 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 12 [ da_correct] A=Y B=Y (    crop) a=C b=C gt=C
+  Q 13 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 14 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q 17 [ da_correct] A=Y B=Y (fallback) a=D b=D gt=D
+  Q 22 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 33 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 41 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 47 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 54 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 55 [ da_correct] A=Y B=Y (fallback) a=D b=D gt=D
+  Q 56 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q  6 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 61 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 73 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q 88 [ da_correct] A=Y B=Y (    crop) a=C b=C gt=C
+  Q 90 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 97 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+
+############################################################
+ROUND 3/3
+############################################################
+  Q120 [   rp_wrong] A=Y B=Y (    crop) a=B b=B gt=B
+  Q130 [   rp_wrong] A=N B=N (    crop) a=A b=A gt=B
+  Q132 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q135 [   rp_wrong] A=N B=Y (    crop) a=A b=B gt=B  B>A
+  Q138 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q149 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q151 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q152 [   rp_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q153 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q154 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q156 [   rp_wrong] A=Y B=Y (    crop) a=A b=A gt=A
+  Q159 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q168 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q178 [   rp_wrong] A=Y B=Y (fallback) a=B b=B gt=B
+  Q179 [   rp_wrong] A=Y B=Y (    crop) a=A b=A gt=A
+  Q184 [   rp_wrong] A=N B=N (fallback) a=B b=B gt=A
+  Q189 [   rp_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 15 [   da_wrong] A=N B=N (fallback) a=C b=C gt=D
+  Q 23 [   da_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 25 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 34 [   da_wrong] A=N B=N (fallback) a=C b=C gt=A
+  Q 37 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q  4 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q 44 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 45 [   da_wrong] A=N B=N (fallback) a=B b=B gt=D
+  Q 51 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 57 [   da_wrong] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 58 [   da_wrong] A=N B=N (fallback) a=A b=A gt=B
+  Q 69 [   da_wrong] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 72 [   da_wrong] A=N B=N (fallback) a=D b=D gt=C
+  Q 78 [   da_wrong] A=N B=N (fallback) a=A b=A gt=C
+  Q 80 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 81 [   da_wrong] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 82 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q 99 [   da_wrong] A=N B=N (fallback) a=A b=A gt=D
+  Q115 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q116 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q126 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q128 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q131 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q136 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q141 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q146 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q147 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q148 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q158 [ rp_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q161 [ rp_correct] A=Y B=N (    crop) a=A b=B gt=A  B-HURT
+  Q162 [ rp_correct] A=N B=N (    crop) a=A b=A gt=B
+  Q164 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q165 [ rp_correct] A=Y B=N (    crop) a=B b=A gt=B  B-HURT
+  Q169 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q172 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q173 [ rp_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q180 [ rp_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q190 [ rp_correct] A=Y B=Y (    crop) a=A b=A gt=A
+  Q100 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q101 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 11 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 12 [ da_correct] A=Y B=Y (    crop) a=C b=C gt=C
+  Q 13 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 14 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q 17 [ da_correct] A=Y B=Y (fallback) a=D b=D gt=D
+  Q 22 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 33 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 41 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 47 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 54 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 55 [ da_correct] A=Y B=Y (fallback) a=D b=D gt=D
+  Q 56 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q  6 [ da_correct] A=Y B=Y (fallback) a=B b=B gt=B
+  Q 61 [ da_correct] A=Y B=Y (fallback) a=A b=A gt=A
+  Q 73 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+  Q 88 [ da_correct] A=Y B=Y (    crop) a=C b=C gt=C
+  Q 90 [ da_correct] A=Y B=Y (fallback) a=C b=C gt=C
+  Q 97 [ da_correct] A=Y B=Y (    crop) a=B b=B gt=B
+
+============================================================
+AGGREGATE (3 rounds, 75 questions)
+============================================================
+
+--- rp_wrong (17 questions) ---
+  QID  GT   A   B  B>A  B-H  crop  b-res  b-hrt
+--------------------------------------------------
+Q 120   B   3   3    0    0     Y              
+Q 130   B   0   0    0    0     Y              
+Q 132   B   0   0    0    0                    
+Q 135   B   0   1    1    0     Y              
+Q 138   A   3   3    0    0                    
+Q 149   B   3   3    0    0                    
+Q 151   B   0   0    0    0                    
+Q 152   A   3   3    0    0                    
+Q 153   B   0   0    0    0                    
+Q 154   A   0   0    0    0                    
+Q 156   A   3   3    0    0     Y              
+Q 159   A   0   0    0    0                    
+Q 168   B   2   2    0    0                    
+Q 178   B   2   2    0    0                    
+Q 179   A   3   3    0    0     Y              
+Q 184   A   1   1    0    0                    
+Q 189   B   0   0    0    0                    
+
+--- da_wrong (18 questions) ---
+  QID  GT   A   B  B>A  B-H  crop  b-res  b-hrt
+--------------------------------------------------
+Q  15   D   0   0    0    0                    
+Q  23   B   0   0    0    0                    
+Q  25   D   0   0    0    0                    
+Q  34   A   0   0    0    0                    
+Q  37   C   0   0    0    0                    
+Q   4   C   0   0    0    0                    
+Q  44   D   0   0    0    0                    
+Q  45   D   0   0    0    0                    
+Q  51   A   3   3    0    0                    
+Q  57   C   3   3    0    0                    
+Q  58   B   0   0    0    0                    
+Q  69   C   3   3    0    0                    
+Q  72   C   0   0    0    0                    
+Q  78   C   0   0    0    0                    
+Q  80   A   3   3    0    0                    
+Q  81   A   3   3    0    0                    
+Q  82   D   0   0    0    0                    
+Q  99   D   0   0    0    0                    
+
+--- rp_correct (20 questions) ---
+  QID  GT   A   B  B>A  B-H  crop  b-res  b-hrt
+--------------------------------------------------
+Q 115   A   3   3    0    0                    
+Q 116   A   3   3    0    0                    
+Q 126   A   3   3    0    0                    
+Q 128   B   3   1    0    2     Y             Y
+Q 131   B   3   3    0    0                    
+Q 136   B   3   3    0    0                    
+Q 141   A   3   3    0    0     Y              
+Q 146   B   3   3    0    0                    
+Q 147   B   3   3    0    0     Y              
+Q 148   B   3   0    0    3     Y             Y
+Q 158   B   3   3    0    0     Y              
+Q 161   A   3   0    0    3     Y             Y
+Q 162   B   0   0    0    0     Y              
+Q 164   A   3   3    0    0                    
+Q 165   B   3   0    0    3     Y             Y
+Q 169   A   3   3    0    0                    
+Q 172   A   3   3    0    0     Y              
+Q 173   B   3   3    0    0                    
+Q 180   A   3   3    0    0                    
+Q 190   A   3   3    0    0     Y              
+
+--- da_correct (20 questions) ---
+  QID  GT   A   B  B>A  B-H  crop  b-res  b-hrt
+--------------------------------------------------
+Q 100   C   3   3    0    0                    
+Q 101   B   3   3    0    0                    
+Q  11   B   3   3    0    0                    
+Q  12   C   3   3    0    0     Y              
+Q  13   A   3   3    0    0                    
+Q  14   B   3   3    0    0     Y              
+Q  17   D   3   3    0    0                    
+Q  22   C   3   3    0    0                    
+Q  33   C   3   3    0    0                    
+Q  41   C   3   3    0    0                    
+Q  47   A   3   3    0    0                    
+Q  54   A   3   3    0    0                    
+Q  55   D   3   3    0    0                    
+Q  56   A   3   3    0    0                    
+Q   6   B   3   3    0    0                    
+Q  61   A   3   3    0    0                    
+Q  73   B   3   3    0    0     Y              
+Q  88   C   3   3    0    0     Y              
+Q  90   C   3   3    0    0                    
+Q  97   B   3   3    0    0     Y              
+
+============================================================
+OVERALL (75 questions × 3 rounds)
+  Crop used: 20/75 questions
+  B rescue instances: 1
+  B hurt instances:   11
+  Stable B rescue:    0
+  Stable B hurt:      4
+
+  rp_wrong:
+    rescue=0, hurt=0, instances: +1/-0
+
+  da_wrong:
+    rescue=0, hurt=0, instances: +0/-0
+
+  rp_correct:
+    rescue=0, hurt=4, instances: +0/-11
+
+  da_correct:
+    rescue=0, hurt=0, instances: +0/-0
+
+Key metrics:
+  baseline-wrong HELPED: 0/35
+  baseline-correct HURT: 4/40
+
+Verdict: STOP: only helped 0/35 wrong, not enough signal
+
+Saved: /home/sun/image_skill_thinker/exp1_tool_validate/results/vstar_localization_skill_pilot/step22_summary.json

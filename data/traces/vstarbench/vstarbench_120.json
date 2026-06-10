@@ -1,0 +1,114 @@
+{
+  "task_id": "vstarbench_120",
+  "task_family": "position",
+  "question": "Is the baby stroller on the left or right side of the person in orange?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+  "proposals": [
+    {
+      "role": "evidence",
+      "operation_sequence": [
+        {
+          "step": 1,
+          "action": "Identify the person wearing orange in the image",
+          "result": "A person in an orange top is visible on the right side of the image",
+          "evidence": "The person's orange clothing is clearly distinguishable and positioned toward the right half of the frame"
+        },
+        {
+          "step": 2,
+          "action": "Locate the baby stroller relative to that person",
+          "result": "The baby stroller is positioned to the left of the person in orange",
+          "evidence": "Visually, the stroller appears on the left side of the person when viewing the image from the viewer’s perspective"
+        }
+      ],
+      "confidence": "medium",
+      "answer": "A",
+      "raw_output": "{\n    \"operation_sequence\": [\n        {\n            \"step\": 1,\n            \"action\": \"Identify the person wearing orange in the image\",\n            \"result\": \"A person in an orange top is visible on the right side of the image\",\n            \"evidence\": \"The person's orange clothing is clearly distinguishable and positioned toward the right half of the frame\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"Locate the baby stroller relative to that person\",\n            \"result\": \"The baby stroller is positioned to the left of the person in orange\",\n            \"evidence\": \"Visually, the stroller appears on the left side of the person when viewing the image from the viewer’s perspective\"\n        }\n    ],\n    \"answer\": \"A\"\n}"
+    },
+    {
+      "role": "conservative",
+      "operation_sequence": [
+        {
+          "step": 1,
+          "action": "检查问题是否提供图像或上下文信息",
+          "result": "问题中未提供任何图像、描述或坐标系信息，仅提出空间关系问题",
+          "evidence": "题干为纯文字提问，无附图或场景描述，无法确定'婴儿车'与'穿橙色衣服的人'的相对位置"
+        },
+        {
+          "step": 2,
+          "action": "评估选项(A)和(B)是否可被唯一确定",
+          "result": "由于缺乏视觉或空间参照，无法判断左右方向；左右是相对于观察者还是人物自身也未说明",
+          "evidence": "在没有明确视角（如'从观察者视角'或'从人物面向方向'）的情况下，'左/右'具有歧义"
+        }
+      ],
+      "confidence": "medium",
+      "answer": "cannot determine",
+      "raw_output": "{\n    \"operation_sequence\": [\n        {\n            \"step\": 1,\n            \"action\": \"检查问题是否提供图像或上下文信息\",\n            \"result\": \"问题中未提供任何图像、描述或坐标系信息，仅提出空间关系问题\",\n            \"evidence\": \"题干为纯文字提问，无附图或场景描述，无法确定'婴儿车'与'穿橙色衣服的人'的相对位置\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"评估选项(A)和(B)是否可被唯一确定\",\n            \"result\": \"由于缺乏视觉或空间参照，无法判断左右方向；左右是相对于观察者还是人物自身也未说明\",\n            \"evidence\": \"在没有明确视角（如'从观察者视角'或'从人物面向方向'）的情况下，'左/右'具有歧义\"\n        }\n    ],\n    \"answer\": \"cannot determine\"\n}"
+    },
+    {
+      "role": "decompose",
+      "operation_sequence": [
+        {
+          "step": 1,
+          "action": "Identify the person wearing orange in the image",
+          "result": "A person in an orange outfit is located in the center-right area of the image",
+          "evidence": "The person's clothing is clearly orange, making them easily distinguishable from others"
+        },
+        {
+          "step": 2,
+          "action": "Locate the baby stroller in the image",
+          "result": "A baby stroller is visible on the left side of the image, near the bottom-left corner",
+          "evidence": "The stroller has a typical design with a canopy, wheels, and a seat, and it is positioned to the left of the central visual focus"
+        },
+        {
+          "step": 3,
+          "action": "Determine the relative position of the stroller with respect to the person in orange",
+          "result": "From the viewer’s perspective, the stroller is to the left of the person in orange",
+          "evidence": "When comparing their horizontal positions in the image, the stroller appears further left than the person in orange"
+        }
+      ],
+      "confidence": "medium",
+      "answer": "A",
+      "raw_output": "{\n    \"operation_sequence\": [\n        {\n            \"step\": 1,\n            \"action\": \"Identify the person wearing orange in the image\",\n            \"result\": \"A person in an orange outfit is located in the center-right area of the image\",\n            \"evidence\": \"The person's clothing is clearly orange, making them easily distinguishable from others\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"Locate the baby stroller in the image\",\n            \"result\": \"A baby stroller is visible on the left side of the image, near the bottom-left corner\",\n            \"evidence\": \"The stroller has a typical design with a canopy, wheels, and a seat, and it is positioned to the left of the central visual focus\"\n        },\n        {\n            \"step\": 3,\n            \"action\": \"Determine the relative position of the stroller with respect to the person in orange\",\n            \"result\": \"From the viewer’s perspective, the stroller is to the left of the person in orange\",\n            \"evidence\": \"When comparing their horizontal positions in the image, the stroller appears further left than the person in orange\"\n        }\n    ],\n    \"answer\": \"A\"\n}"
+    }
+  ],
+  "aggregator_output": {
+    "consensus_answer": "A",
+    "confidence": 0.6666666666666666,
+    "has_disagreement": false,
+    "disagreement_reason": "",
+    "reasoning_summary": "evidence, decompose 达成共识：A",
+    "voting_result": {
+      "counts": {
+        "A": 2,
+        "cannot determine": 1
+      },
+      "total_voters": 3
+    },
+    "reasoning_chain_issues": []
+  },
+  "tool_calls": [],
+  "final_answer": "B",
+  "ground_truth": "B",
+  "outcome": "success",
+  "failure_signature": null,
+  "reasoning_trace": [
+    {
+      "role": "evidence",
+      "answer": "A",
+      "steps": [],
+      "observation": ""
+    },
+    {
+      "role": "conservative",
+      "answer": "cannot determine",
+      "steps": [],
+      "observation": ""
+    },
+    {
+      "role": "decompose",
+      "answer": "A",
+      "steps": [],
+      "observation": ""
+    }
+  ],
+  "timestamp": "2026-05-19T17:20:46.962566"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "拓扑连通性判断",
+  "domain": "mathvision-mini",
+  "skill_type": "reasoning",
+  "trigger": ["岛屿", "区域连通性", "绳子段数问题", "frog", "island", "water", "connected regions", "topology", "maze", "entry", "exit", "turn left", "string", "piece of string", "piece of string?"],
+  "tools": ["count_string_pieces", "match_to_options"],
+  "action": "解决拓扑连通性问题：1. 识别图像中的所有区域或岛屿；2. 标记每个区域的边界；3. 检查区域之间是否通过边或角相连；4. 追踪从起点到终点的连通路径；5. 追踪绳子每个端点，记录分支数。\n\n对于绳子问题：使用 count_string_pieces(image_path) 工具分析图像中绳子的段数。\n\n重要：这个工具返回整张图的绳子段数。如果图像包含多个图形（如I,II,III,IV,V），需要根据题目要求分析每个图形。\n\n题目问的是\"Which of the following is made using more than one piece of string?\"，选项如\"III, IV and V\"表示III、IV、V这三个图形是由多段绳子构成的。\n\n使用 match_to_options(value, options) 工具匹配答案选项。",
+  "example": "count_string_pieces('/path/to/image.png') 返回绳子段数"
+}

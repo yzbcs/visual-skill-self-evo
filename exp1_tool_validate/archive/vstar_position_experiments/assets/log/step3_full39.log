@@ -1,0 +1,103 @@
+============================================================
+Exp1 v2 Full: 39 Wrong Questions
+============================================================
+Total wrong questions: 39
+Initializing tools (GPU)...
+Model: qwen-vl-max
+
+final text_encoder_type: /home/sun/image_skill_thinker/GroundingDINO/weights/AI-ModelScope/GroundingDINO/bert-base-uncased
+ID=  4 [direct_attributes   ] GT=C base=A(X) enh=A(X) BOTH_WRONG  tool=27.4s  type=pose
+ID= 15 [direct_attributes   ] GT=D base=C(X) enh=D(O) HELPED  tool=2.2s  type=color
+ID= 18 [direct_attributes   ] GT=C base=D(X) enh=D(X) BOTH_WRONG  tool=1.8s  type=material
+ID= 23 [direct_attributes   ] GT=B base=A(X) enh=C(X) BOTH_WRONG  tool=1.6s  type=color
+ID= 25 [direct_attributes   ] GT=D base=A(X) enh=B(X) BOTH_WRONG  tool=2.0s  type=color
+ID= 31 [direct_attributes   ] GT=C base=B(X) enh=B(X) BOTH_WRONG  tool=2.0s  type=color
+ID= 34 [direct_attributes   ] GT=A base=C(X) enh=C(X) BOTH_WRONG  tool=2.0s  type=color
+ID= 37 [direct_attributes   ] GT=C base=A(X) enh=D(X) BOTH_WRONG  tool=2.1s  type=color
+ID= 44 [direct_attributes   ] GT=D base=A(X) enh=D(O) HELPED  tool=2.1s  type=color
+ID= 45 [direct_attributes   ] GT=D base=A(X) enh=A(X) BOTH_WRONG  tool=2.2s  type=color
+ID= 51 [direct_attributes   ] GT=A base=C(X) enh=A(O) HELPED  tool=1.9s  type=color
+ID= 57 [direct_attributes   ] GT=C base=D(X) enh=C(O) HELPED  tool=0.3s  type=color
+ID= 58 [direct_attributes   ] GT=B base=B(O) enh=A(X) HURT  tool=1.8s  type=color
+ID= 69 [direct_attributes   ] GT=C base=B(X) enh=B(X) BOTH_WRONG  tool=2.5s  type=count
+ID= 72 [direct_attributes   ] GT=C base=D(X) enh=B(X) BOTH_WRONG  tool=1.8s  type=color
+ID= 77 [direct_attributes   ] GT=C base=C(O) enh=A(X) HURT  tool=1.8s  type=color
+ID= 78 [direct_attributes   ] GT=C base=A(X) enh=D(X) BOTH_WRONG  tool=2.2s  type=color
+ID= 80 [direct_attributes   ] GT=A base=D(X) enh=A(O) HELPED  tool=2.1s  type=color
+ID= 81 [direct_attributes   ] GT=A base=C(X) enh=A(O) HELPED  tool=2.2s  type=color
+ID= 82 [direct_attributes   ] GT=D base=B(X) enh=B(X) BOTH_WRONG  tool=2.1s  type=color
+ID= 99 [direct_attributes   ] GT=D base=A(X) enh=C(X) BOTH_WRONG  tool=4.4s  type=color
+ID=110 [direct_attributes   ] GT=D base=A(X) enh=A(X) BOTH_WRONG  tool=2.1s  type=color
+ID=120 [relative_position   ] GT=B base=A(X) enh=B(O) HELPED  tool=3.5s  type=position
+ID=130 [relative_position   ] GT=B base=A(X) enh=A(X) BOTH_WRONG  tool=3.3s  type=position
+ID=132 [relative_position   ] GT=B base=A(X) enh=B(O) HELPED  tool=3.3s  type=position
+ID=135 [relative_position   ] GT=B base=A(X) enh=B(O) HELPED  tool=3.1s  type=position
+ID=138 [relative_position   ] GT=A base=B(X) enh=A(O) HELPED  tool=3.5s  type=position
+ID=149 [relative_position   ] GT=B base=A(X) enh=B(O) HELPED  tool=3.5s  type=position
+ID=151 [relative_position   ] GT=B base=A(X) enh=B(O) HELPED  tool=1.8s  type=position
+ID=152 [relative_position   ] GT=A base=B(X) enh=B(X) BOTH_WRONG  tool=3.7s  type=position
+ID=153 [relative_position   ] GT=B base=A(X) enh=A(X) BOTH_WRONG  tool=2.9s  type=position
+ID=154 [relative_position   ] GT=A base=B(X) enh=A(O) HELPED  tool=3.7s  type=position
+ID=156 [relative_position   ] GT=A base=B(X) enh=A(O) HELPED  tool=3.9s  type=position
+ID=159 [relative_position   ] GT=A base=B(X) enh=B(X) BOTH_WRONG  tool=3.8s  type=position
+ID=168 [relative_position   ] GT=B base=A(X) enh=A(X) BOTH_WRONG  tool=3.7s  type=position
+ID=178 [relative_position   ] GT=B base=A(X) enh=A(X) BOTH_WRONG  tool=5.3s  type=position
+ID=179 [relative_position   ] GT=A base=B(X) enh=A(O) HELPED  tool=5.3s  type=position
+ID=184 [relative_position   ] GT=A base=A(O) enh=A(O) BOTH_OK  tool=3.3s  type=position
+ID=189 [relative_position   ] GT=B base=A(X) enh=A(X) BOTH_WRONG  tool=5.2s  type=position
+
+============================================================
+SUMMARY: 39 questions
+============================================================
+Baseline:  3/39 = 7.7%
+Enhanced:  16/39 = 41.0%
+Helped: 15  Hurt: 2  Net: 13
+
+[direct_attributes] 22 questions:
+  Baseline: 2/22  Enhanced: 6/22  Helped: 6
+
+[relative_position] 17 questions:
+  Baseline: 1/17  Enhanced: 10/17  Helped: 9
+
+Detailed results:
+    4  GT=C  base=A(X)  enh=A(X)  BOTH_WRONG
+   15  GT=D  base=C(X)  enh=D(O)  HELPED
+   18  GT=C  base=D(X)  enh=D(X)  BOTH_WRONG
+   23  GT=B  base=A(X)  enh=C(X)  BOTH_WRONG
+   25  GT=D  base=A(X)  enh=B(X)  BOTH_WRONG
+   31  GT=C  base=B(X)  enh=B(X)  BOTH_WRONG
+   34  GT=A  base=C(X)  enh=C(X)  BOTH_WRONG
+   37  GT=C  base=A(X)  enh=D(X)  BOTH_WRONG
+   44  GT=D  base=A(X)  enh=D(O)  HELPED
+   45  GT=D  base=A(X)  enh=A(X)  BOTH_WRONG
+   51  GT=A  base=C(X)  enh=A(O)  HELPED
+   57  GT=C  base=D(X)  enh=C(O)  HELPED
+   58  GT=B  base=B(O)  enh=A(X)  HURT
+   69  GT=C  base=B(X)  enh=B(X)  BOTH_WRONG
+   72  GT=C  base=D(X)  enh=B(X)  BOTH_WRONG
+   77  GT=C  base=C(O)  enh=A(X)  HURT
+   78  GT=C  base=A(X)  enh=D(X)  BOTH_WRONG
+   80  GT=A  base=D(X)  enh=A(O)  HELPED
+   81  GT=A  base=C(X)  enh=A(O)  HELPED
+   82  GT=D  base=B(X)  enh=B(X)  BOTH_WRONG
+   99  GT=D  base=A(X)  enh=C(X)  BOTH_WRONG
+  110  GT=D  base=A(X)  enh=A(X)  BOTH_WRONG
+  120  GT=B  base=A(X)  enh=B(O)  HELPED
+  130  GT=B  base=A(X)  enh=A(X)  BOTH_WRONG
+  132  GT=B  base=A(X)  enh=B(O)  HELPED
+  135  GT=B  base=A(X)  enh=B(O)  HELPED
+  138  GT=A  base=B(X)  enh=A(O)  HELPED
+  149  GT=B  base=A(X)  enh=B(O)  HELPED
+  151  GT=B  base=A(X)  enh=B(O)  HELPED
+  152  GT=A  base=B(X)  enh=B(X)  BOTH_WRONG
+  153  GT=B  base=A(X)  enh=A(X)  BOTH_WRONG
+  154  GT=A  base=B(X)  enh=A(O)  HELPED
+  156  GT=A  base=B(X)  enh=A(O)  HELPED
+  159  GT=A  base=B(X)  enh=B(X)  BOTH_WRONG
+  168  GT=B  base=A(X)  enh=A(X)  BOTH_WRONG
+  178  GT=B  base=A(X)  enh=A(X)  BOTH_WRONG
+  179  GT=A  base=B(X)  enh=A(O)  HELPED
+  184  GT=A  base=A(O)  enh=A(O)  BOTH_OK
+  189  GT=B  base=A(X)  enh=A(X)  BOTH_WRONG
+
+Saved to /home/sun/image_skill_thinker/exp1_tool_validate/results/full_39_v2.json

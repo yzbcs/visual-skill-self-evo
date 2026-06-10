@@ -1,0 +1,23 @@
+{
+  "target_info": {
+    "primary": "baby stroller on the left or right side",
+    "secondary": "person in orange?\n(A) left\n(B) right",
+    "attribute": "position"
+  },
+  "locate_result": {
+    "found": true,
+    "tiles": [
+      4
+    ],
+    "confidence": "high",
+    "reason": "Tile T4 (top-left quadrant) contains a person in orange and a baby stroller on the left side near the dock area."
+  },
+  "verify_result": {
+    "contains_target": true,
+    "sufficient": true,
+    "confidence": "high",
+    "reason": "The image clearly shows a person in orange sitting on a bench, and to their right, there is a baby stroller. The stroller is positioned on the right side of the person in orange."
+  },
+  "confidence": "high",
+  "use_crop": true
+}

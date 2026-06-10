@@ -1,0 +1,659 @@
+{
+  "verdict": "PARTIAL: JSON valid but solver/answer wrong — check extraction details",
+  "q92_match": 3,
+  "q739_valid": 3,
+  "q739_match": 0,
+  "results": {
+    "92": {
+      "qid": "92",
+      "gt": "6",
+      "valid_n": 3,
+      "match_n": 3,
+      "n_rounds": 3,
+      "results": [
+        {
+          "round": 1,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "all",
+            "grid": {
+              "rows": 3,
+              "cols": 3
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ],
+            "allowed_moves": [
+              "right",
+              "down"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "6",
+          "matches_gt": true,
+          "path_set": "all"
+        },
+        {
+          "round": 2,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "all",
+            "grid": {
+              "rows": 3,
+              "cols": 3
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ],
+            "allowed_moves": [
+              "right",
+              "down"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "6",
+          "matches_gt": true,
+          "path_set": "all"
+        },
+        {
+          "round": 3,
+          "json_valid": true,
+          "spec": {
+            "task": "count_paths",
+            "path_set": "all",
+            "grid": {
+              "rows": 3,
+              "cols": 3
+            },
+            "start": [
+              1,
+              1
+            ],
+            "target": [
+              3,
+              3
+            ],
+            "allowed_moves": [
+              "right",
+              "down"
+            ],
+            "blocked_cells": [],
+            "blocked_edges": []
+          },
+          "solver_answer": "6",
+          "matches_gt": true,
+          "path_set": "all"
+        }
+      ]
+    },
+    "739": {
+      "qid": "739",
+      "gt": "B",
+      "valid_n": 3,
+      "match_n": 0,
+      "n_rounds": 3,
+      "results": [
+        {
+          "round": 1,
+          "json_valid": true,
+          "spec": {
+            "task": "shortest_path",
+            "path_set": "shortest",
+            "grid": {
+              "rows": 3,
+              "cols": 4
+            },
+            "start": [
+              3,
+              1
+            ],
+            "target": [
+              1,
+              4
+            ],
+            "allowed_moves": [
+              "right",
+              "down",
+              "left",
+              "up"
+            ],
+            "blocked_cells": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "candidate_routes": {
+              "A": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "B": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "C": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "D": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          "check": {
+            "bfs_shortest": null,
+            "route_lengths": {
+              "A": 5,
+              "B": 5,
+              "C": 5,
+              "D": 5
+            },
+            "predicted_route": "A"
+          },
+          "predicted": "A",
+          "matches_gt": false
+        },
+        {
+          "round": 2,
+          "json_valid": true,
+          "spec": {
+            "task": "shortest_path",
+            "path_set": "shortest",
+            "grid": {
+              "rows": 3,
+              "cols": 4
+            },
+            "start": [
+              3,
+              1
+            ],
+            "target": [
+              1,
+              4
+            ],
+            "allowed_moves": [
+              "right",
+              "down",
+              "left",
+              "up"
+            ],
+            "blocked_cells": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "candidate_routes": {
+              "A": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "B": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "C": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "D": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          "check": {
+            "bfs_shortest": null,
+            "route_lengths": {
+              "A": 5,
+              "B": 5,
+              "C": 5,
+              "D": 5
+            },
+            "predicted_route": "A"
+          },
+          "predicted": "A",
+          "matches_gt": false
+        },
+        {
+          "round": 3,
+          "json_valid": true,
+          "spec": {
+            "task": "shortest_path",
+            "path_set": "shortest",
+            "grid": {
+              "rows": 3,
+              "cols": 4
+            },
+            "start": [
+              3,
+              1
+            ],
+            "target": [
+              1,
+              4
+            ],
+            "allowed_moves": [
+              "right",
+              "down",
+              "left",
+              "up"
+            ],
+            "blocked_cells": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "candidate_routes": {
+              "A": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "B": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "C": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "D": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          "check": {
+            "bfs_shortest": null,
+            "route_lengths": {
+              "A": 5,
+              "B": 5,
+              "C": 5,
+              "D": 5
+            },
+            "predicted_route": "A"
+          },
+          "predicted": "A",
+          "matches_gt": false
+        }
+      ]
+    }
+  }
+}

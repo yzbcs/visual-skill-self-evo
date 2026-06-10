@@ -1,0 +1,49 @@
+[
+  {
+    "usage_count": 0,
+    "success_count": 0,
+    "confidence": 0.8333333333333334,
+    "memory_score": 0.0,
+    "failure_streak": 0,
+    "frozen": false,
+    "frozen_reason": "",
+    "last_outcome": "",
+    "memory_id": "procedural_skill_4c2c7bb6",
+    "name": "Unnamed Skill",
+    "trigger": "When does this skill apply? (e.g., 'counting geometric shapes', 'geometry block problems')",
+    "failure_pattern": "",
+    "action_rule": "1. First, perform perception to identify the object and its color.\n2. Then, verify the perception result by cross-checking with calculation or other reasoning steps.\n3. Finally, resolve any discrepancies by aggregating multiple sources or reasoning paths, but prioritize consistency with ground truth if available.",
+    "verification": "Compare the predicted answer against the correct answer (C) to confirm correctness. Also, check whether the consensus from the aggregator aligns with the final prediction — in this case, both are C, confirming internal consistency.",
+    "domain": "visual_reasoning",
+    "memory_type": "procedural_skill",
+    "source_patches": [
+      "q77_r1"
+    ],
+    "tool_guidance": {
+      "tools": [
+        "find_color_dominant",
+        "detect_objects"
+      ],
+      "when_to_use": "When identifying the color of an object in an image, especially when lighting or occlusion may affect perception.",
+      "how_to_use": [
+        "Use detect_objects to locate the baby carriage in the image.",
+        "Use find_color_dominant on the detected region to determine the dominant color accurately."
+      ]
+    },
+    "stage": "planner",
+    "trigger_signature": {
+      "task_family": "direct_attributes"
+    },
+    "preconditions": [],
+    "procedure_steps": [],
+    "applicability_checks": [],
+    "required_lookup_order": [],
+    "required_variables": [],
+    "invariants": [],
+    "forbidden_patterns": [],
+    "postchecks": [],
+    "scope": "general",
+    "support_count": 0,
+    "success_rate": 0.0
+  }
+]

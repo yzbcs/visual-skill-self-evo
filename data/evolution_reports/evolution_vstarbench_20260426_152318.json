@@ -1,0 +1,60 @@
+{
+  "benchmark": "vstarbench",
+  "task_ids": [
+    "vstarbench_4",
+    "vstarbench_15",
+    "vstarbench_31",
+    "vstarbench_37",
+    "vstarbench_45"
+  ],
+  "total_rounds": 3,
+  "rounds": [
+    {
+      "round_num": 1,
+      "total": 5,
+      "success": 1,
+      "failed": 4,
+      "accuracy": 0.2,
+      "skill_count": 2,
+      "used_skills_count": 0,
+      "batch_id": "vstarbench_evo_round1_20260426_150945",
+      "duration_seconds": 275.8716604709625,
+      "task_results": "..."
+    },
+    {
+      "round_num": 2,
+      "total": 5,
+      "success": 1,
+      "failed": 4,
+      "accuracy": 0.2,
+      "skill_count": 3,
+      "used_skills_count": 0,
+      "batch_id": "vstarbench_evo_round2_20260426_151421",
+      "duration_seconds": 248.55772638320923,
+      "task_results": "..."
+    },
+    {
+      "round_num": 3,
+      "total": 5,
+      "success": 1,
+      "failed": 4,
+      "accuracy": 0.2,
+      "skill_count": 4,
+      "used_skills_count": 0,
+      "batch_id": "vstarbench_evo_round3_20260426_151829",
+      "duration_seconds": 288.45850110054016,
+      "task_results": "..."
+    }
+  ],
+  "initial_skill_count": 1,
+  "final_skill_count": 4,
+  "final_accuracy": 0.2,
+  "best_round": 1,
+  "best_accuracy": 0.2,
+  "skill_progression": [
+    2,
+    3,
+    4
+  ],
+  "created_at": "2026-04-26T15:09:45.215989"
+}

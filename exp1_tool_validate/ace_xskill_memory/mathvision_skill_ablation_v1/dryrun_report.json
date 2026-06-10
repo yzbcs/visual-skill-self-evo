@@ -1,0 +1,29 @@
+{
+  "total_records": 57,
+  "total_samples": 19,
+  "groups_per_sample": 3,
+  "expected_records": 57,
+  "records_match": true,
+  "skill_applicable_count": 7,
+  "needs_probe_count": 6,
+  "probe_results_available": [
+    "92",
+    "1301",
+    "766",
+    "1564",
+    "1787",
+    "823"
+  ],
+  "errors": [],
+  "validation_passed": true,
+  "checks": {
+    "all_have_prompt_hash": true,
+    "all_have_image_hash": true,
+    "no_image1_in_prompts": true,
+    "A_group_no_skill": true,
+    "B_group_has_skill": true,
+    "C_group_has_skill": true,
+    "C_group_has_tool_when_probe": true,
+    "no_answer_leakage": true
+  }
+}

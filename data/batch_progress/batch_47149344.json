@@ -1,0 +1,44 @@
+{
+  "batch_id": "batch_47149344",
+  "total": 2,
+  "completed": 2,
+  "failed": 1,
+  "start_time": "2026-04-25T20:10:44.512197",
+  "last_update": "2026-04-25T20:13:04.941041",
+  "results": [
+    {
+      "task_id": "mathvista_40",
+      "question": "Subtract all brown blocks. Subtract all large blue rubber things. How many objects are left?",
+      "ground_truth": "7",
+      "task_family": "counting",
+      "image_path": "/home/sun/skillthinker/data/benchmarks/mathvista/images/40.jpg",
+      "status": "success",
+      "answer": "7",
+      "error": "",
+      "is_correct": true,
+      "used_repair": true,
+      "repaired_answer": "7",
+      "trace_id": "task_604324",
+      "created_at": "2026-04-25T20:08:27.473129",
+      "started_at": "2026-04-25T20:10:44.512339",
+      "completed_at": "2026-04-25T20:12:14.097256"
+    },
+    {
+      "task_id": "mathvista_101",
+      "question": "Which shape is most erect?",
+      "ground_truth": "",
+      "task_family": "geometry",
+      "image_path": "/home/sun/skillthinker/data/benchmarks/mathvista/images/101.jpg",
+      "status": "failed",
+      "answer": "Linear",
+      "error": "",
+      "is_correct": false,
+      "used_repair": false,
+      "repaired_answer": null,
+      "trace_id": "task_241437",
+      "created_at": "2026-04-25T20:08:27.473146",
+      "started_at": "2026-04-25T20:12:14.097771",
+      "completed_at": "2026-04-25T20:13:04.940744"
+    }
+  ]
+}

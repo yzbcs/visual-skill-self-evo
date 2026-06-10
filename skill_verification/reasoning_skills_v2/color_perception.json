@@ -1,0 +1,9 @@
+{
+  "name": "颜色感知增强",
+  "domain": "vstar-bench",
+  "skill_type": "perception",
+  "trigger": "物体颜色判断（黑色、白色、黄色、红色等）",
+  "tools": ["enhance_saturation", "enhance_contrast", "suppress_highlight"],
+  "action": "判断物体颜色时：1. 如果颜色暗淡、不鲜艳，先用 enhance_saturation 增强；2. 如果相近颜色难以分辨（如深灰vs浅灰），用 enhance_contrast；3. 如果有金属反光或过曝，用 suppress_highlight；4. 综合增强后的图像判断物体真实颜色。\n\n处理顺序：enhance_saturation -> enhance_contrast -> suppress_highlight",
+  "example": "暗黄色物体 -> enhance_saturation(2.0) -> 变成明亮黄色 -> 更容易判断为黄色而非黑色"
+}
